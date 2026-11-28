@@ -1,5 +1,82 @@
 [
   {
+    "id": "19835f48c532",
+    "title": "The market says we will create gods and they will be our slaves, Yuval Noah Harari tells Microsoft AI CEO Mustafa Suleyman",
+    "summary": "The market says we will create gods and they will be our slaves, Yuval Noah Harari tells Microsoft AI CEO Mustafa Suleyman Dealroom",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaEVuTGV5aXJBbHpWWjJ2R2NTNlZlbkdBMkRaeFhucG1jd01EallTV2hmSXNvbEFub3dTSnNvLTlINk1EOWxucEJudHloUGRNQ0hwX1Foa3VsZXJRLUdlWjRLU2JLbmNmMzZ0aVBzSmRxSXhPREV2cHluVmdYZmItSGdIZC1aUVhPNmotN3ZkR1NmME0ybC1wOGY5OS12UmpLWHVqSC1PV2l4TkJGc1NYeEJybWZNb1FFcWFLWDd2Z3N2Y3JJZ0puWlo2SFlneGVremNhVmM1My1EMnV3UVVKUl9WTi1jVUZRdG9F?oc=5",
+    "source": "Dealroom",
+    "language": "en",
+    "published": "2026-11-28T22:16:47+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari",
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-11-28",
+    "title_es": "El mercado dice que crearemos dioses y ellos serán nuestros esclavos, le dice Yuval Noah Harari al director ejecutivo de inteligencia artificial de Microsoft, Mustafa Suleyman",
+    "summary_es": "El mercado dice que crearemos dioses y ellos serán nuestros esclavos, le dice Yuval Noah Harari al director ejecutivo de inteligencia artificial de Microsoft, Mustafa Suleyman Dealroom"
+  },
+  {
+    "id": "0702df94726f",
+    "title": "Letitia James forms AI safety unit with six New York laws to enforce",
+    "summary": "Letitia James forms AI safety unit with six New York laws to enforce PPC Land",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVk5Jc2Npc3F2Vl9kRGpVbmlUbElCb2pIeTVVeFI3dF9RdW80YWYyN2NKQUdYSlEtTndIYllodGZ0Y0RVZjN2MlFac3E0LXNqV3dDT3dkYjRMQndfVjFPT2RSRmlNeUoyeFVBZ2hoaWZRLTRoekNEbkp3aVhaRUg5bnlfNHJhOVRTSzZ0Q3g3Yw?oc=5",
+    "source": "PPC Land",
+    "language": "en",
+    "published": "2026-11-28T21:15:45+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-11-28",
+    "title_es": "Letitia James forma una unidad de seguridad de IA con seis leyes de Nueva York que hacer cumplir",
+    "summary_es": "Letitia James forma una unidad de seguridad de IA con seis leyes de Nueva York para hacer cumplir PPC Land"
+  },
+  {
+    "id": "5131262b635f",
+    "title": "Yann LeCun: tres estudios reavivan la apuesta por JEPA",
+    "summary": "Yann LeCun: tres estudios reavivan la apuesta por JEPA El Ecosistema Startup",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT3RnMUZvRUxzT3VhVy1mWmZaUVVoQU9OU3JMYU1ha2NpWjEzblBhSXVqbUVxSmpscmVfRy1zWlRJVHgtVmJCc0FjTkhuVGZPb1JRY0h5eHFnY0ZTek1BZ2w0NkNfcFB2T0wyZ1FZVTFSckp3TzVpaURIWE14VTk4Z0NuYnVKQTBJR1hWag?oc=5",
+    "source": "El Ecosistema Startup",
+    "language": "es",
+    "published": "2026-11-28T17:33:27+00:00",
+    "feed_name": "Yann LeCun (Español)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-11-28",
+    "title_es": "Yann LeCun: tres estudios reavivan la apuesta por JEPA",
+    "summary_es": "Yann LeCun: tres estudios reavivan la apuesta por JEPA El Ecosistema Startup"
+  },
+  {
+    "id": "20271977e1b7",
+    "title": "EU AI Act: 2 December deadline for older generative systems",
+    "summary": "EU AI Act: 2 December deadline for older generative systems CEO Magazyn",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yNVNkSE8tXzJ0Y2FBcnBxSkU3aXNzaDZ4UHctVmdSdmVidUZPSGhKbFdUMG1WMDBlcVBwVkZ4UjRSS1ZmWjlXbHFodXpUY1hlSy05cVRIM1poWk1QY1liYmhib0xUaWhyMVNIblpXRmh4ZGJNRTBOZ25HbmhiWDg?oc=5",
+    "source": "CEO Magazyn",
+    "language": "en",
+    "published": "2026-11-28T15:47:49+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-11-28",
+    "title_es": "Ley de IA de la UE: fecha límite del 2 de diciembre para sistemas generativos más antiguos",
+    "summary_es": "Ley de IA de la UE: fecha límite del 2 de diciembre para sistemas generativos más antiguos CEO Magazyn"
+  },
+  {
     "id": "d48c76b2d88d",
     "title": "Inside Anthropic's culture clash: True believers, Effective Altruists, and IPO hopefuls",
     "summary": "Inside Anthropic's culture clash: True believers, Effective Altruists, and IPO hopefuls Fortune",
