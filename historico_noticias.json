@@ -1,5 +1,353 @@
 [
   {
+    "id": "99eefb5c7ab5",
+    "title": "Gleb Tsipursky: Broadband's AI Safety Test Must Start With a Failed Stop Command",
+    "summary": "Gleb Tsipursky: Broadband's AI Safety Test Must Start With a Failed Stop Command Broadband Breakfast",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQjl6dndDeEhESFlqWUxmS2t2Qno1a0tYOE1XM1hwcE1fN25rckhab0k1N0xacFhrS1JEek85SjNOdmdlSG5WcjBRZHZBdG1mSTlKUWtJUUY4UXhLb1ZrT3NVNHhpZ3hCelpRTUptNmFlZkV3cEhxaGR3T1Q0UWI4YXJyTmVTSGJCc09mWU1hdGMyUVl1M0hmZzZOa1NHWEFnQ1hmX3h6TFg2YW5sMnY0?oc=5",
+    "source": "Broadband Breakfast",
+    "language": "en",
+    "published": "2026-12-01T00:59:33+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-01",
+    "title_es": "Gleb Tsipursky: La prueba de seguridad de la IA de la banda ancha debe comenzar con un comando de parada fallido",
+    "summary_es": "Gleb Tsipursky: La prueba de seguridad de la IA de la banda ancha debe comenzar con un desayuno de banda ancha con comando de parada fallido"
+  },
+  {
+    "id": "ad1cfc771216",
+    "title": "AI safety group urges lawmakers to press Huang on Nvidia chip diversions",
+    "summary": "AI safety group urges lawmakers to press Huang on Nvidia chip diversions The Hill",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDVPMVZzUm00c1JfV3M2OFNYOVhCWk1hbFZyQUlIYTRDWEVfQXFNeHY2ODZMWi1laFhYOGVKZENEc0pMdm9RS3g5RXVzOEtkX2hyWU1EbGR4SHRoTWZzbXd2LURYZW1iWmZKeGtjYUEwQktZT3NsQ1g3aEQ1Rk1aMi1DYjZocknSAYwBQVVfeXFMT2xiMnFQMktFQ2c0VG9NRllZUnhCeWlNNkZfQ0hZV1dXX2w1SnYzb1lfZzhlMnp5OHNEdlJrNm5iZGVrdHNnTVdCQnllMlY2WmExV3RpbzU3T2hDZDNHZmc1c2lRNzRfUnd3Qk9Vck95emNjRlZpQmNTOC1IcGtOYmU5VDJuYkVPRlNmR2E?oc=5",
+    "source": "The Hill",
+    "language": "en",
+    "published": "2026-11-30T22:47:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-01",
+    "title_es": "El grupo de seguridad de IA insta a los legisladores a presionar a Huang sobre los desvíos de chips de Nvidia",
+    "summary_es": "El grupo de seguridad de IA insta a los legisladores a presionar a Huang sobre los desvíos de chips de Nvidia The Hill"
+  },
+  {
+    "id": "2d74e76c857f",
+    "title": "SageMaker FLOPs Meter: EU AI Act Fine-Tune Tracking",
+    "summary": "SageMaker FLOPs Meter: EU AI Act Fine-Tune Tracking explainx.ai",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaUZPNGpVeWJpTmdya2N3MTExUEhtRFE3MGFsN0dRNXpFYVg4Sm9hUk5XZ2RQRmd6LUpHY1dKMENZdTZTaTBldUxBQ1gxajdPMUZsVkd4dVBtM2NaZUxrcjZTVUdDWTF6NzRUV1R2VjYxcERKaXpWTWN0S1I2WE16NDZjTGx2ZkRzMkt6RW5vZw?oc=5",
+    "source": "explainx.ai",
+    "language": "en",
+    "published": "2026-11-30T22:27:08+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-01",
+    "title_es": "Medidor de FLOP de SageMaker: Seguimiento de ajuste fino de la Ley de IA de la UE",
+    "summary_es": "Medidor de FLOP de SageMaker: seguimiento preciso de la Ley de IA de la UE explicax.ai"
+  },
+  {
+    "id": "0d01a4993975",
+    "title": "Reflection releases open AI safety benchmark and two model safeguards",
+    "summary": "Reflection releases open AI safety benchmark and two model safeguards Superpower Daily",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGZqV2FRbkZubHdFUnpERUwySjZhbHJISVJwR1RXXy1VcjVFT2dIRDBpUnR2Q1lnXzNwdkVxQk1kUFdGTUp1Q1loQy1sOHdGMmE0MmhKU3lCSzZUVHhvQURDbmhaNGFWZ3NWZjA5U1hjaTE0aVZZMnlERFBNa1dMUUZxLVRhSHlmV1pMX3cwS3hLSmdZbW1TbE1EdnpOUjMyT3NDWEpR?oc=5",
+    "source": "Superpower Daily",
+    "language": "en",
+    "published": "2026-11-30T22:23:59+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-01",
+    "title_es": "Reflection publica un punto de referencia de seguridad de IA abierto y dos modelos de protección",
+    "summary_es": "Reflection publica un punto de referencia de seguridad de IA abierto y dos modelos de protección Superpower Daily"
+  },
+  {
+    "id": "9879be0bc220",
+    "title": "Live Action Technical Briefing: AI Governance, DWP Incident Dynamics, and Autonomous Bio-Cyber Risk Mitigation + Video",
+    "summary": "Live Action Technical Briefing: AI Governance, DWP Incident Dynamics, and Autonomous Bio-Cyber Risk Mitigation + Video Howl.Link",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9kZEt1OXQwOVIzbW9CQ0RCdVpWZXZCZjhzSnlaUHF2cmpJQjVSdnNZX0Y5ek5CNzZLNzVr?oc=5",
+    "source": "Howl.Link",
+    "language": "en",
+    "published": "2026-11-30T21:59:55+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-01",
+    "title_es": "Informe técnico de acción en vivo: Gobernanza de la IA, dinámica de incidentes de DWP y mitigación autónoma del riesgo biocibernético + vídeo",
+    "summary_es": "Informe técnico de acción en vivo: Gobernanza de la IA, dinámica de incidentes de DWP y mitigación autónoma del riesgo biocibernético + vídeo Howl.Link"
+  },
+  {
+    "id": "95854861deb4",
+    "title": "UK’s Burnham calls for G20 accord on AI safety framework",
+    "summary": "UK’s Burnham calls for G20 accord on AI safety framework InnovationAus.com",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdU8xcGJKLVRvUFRZTjZWV0dMQy1LVnhfdGgzdndIUDRLblphb1BBZ2RCQ29GYUhiWjU5cFFyNHh3cTkwWVhtUHUyM1UwOG5Ya19pNUVJX0NsV0FxUG9CTVpMOS0tYlBvZU1XNWpQNG1JVVFLV3JGOXV3MUp2czJYeWpBU3FVU1hmc0NPWTlhOA?oc=5",
+    "source": "InnovationAus.com",
+    "language": "en",
+    "published": "2026-11-30T21:00:28+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-01",
+    "title_es": "Burnham del Reino Unido pide un acuerdo del G20 sobre el marco de seguridad de la IA",
+    "summary_es": "Burnham del Reino Unido pide un acuerdo del G20 sobre el marco de seguridad de la IA InnovationAus.com"
+  },
+  {
+    "id": "8c3a0d182263",
+    "title": "Nudify AI systems banned under EU AI Act starting 2 December 2026",
+    "summary": "Nudify AI systems banned under EU AI Act starting 2 December 2026 Digital Watch Observatory",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOckZFWVJRR0xhVWFMOG5tWUVWNU83ZmJSZk1BQzN0NXZtMFRMZ2VVcWxmd1I4dERSTUVZV01zYVBjdUZiX0tOUDdlc29HMUQxT3U4SFFTaEFXTnpxb1ZuQTRoWF9vTm1WWnpvSnpkbEtGQUFTR3lTMEQ3bEhhSG50Mw?oc=5",
+    "source": "Digital Watch Observatory",
+    "language": "en",
+    "published": "2026-11-30T20:33:27+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-01",
+    "title_es": "Los sistemas de IA Nudify prohibidos según la Ley de IA de la UE a partir del 2 de diciembre de 2026",
+    "summary_es": "Los sistemas de IA Nudify prohibidos según la Ley de IA de la UE a partir del 2 de diciembre de 2026 Digital Watch Observatory"
+  },
+  {
+    "id": "b0ba7d8a17e4",
+    "title": "Sam Altman Echoes Dario Amodei’s Call For Shared AI Safety Standards",
+    "summary": "Sam Altman Echoes Dario Amodei’s Call For Shared AI Safety Standards Forbes",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVElCY2dKYnk0eGp5d3FBOC1sNUowNklwY083Z2t2TFZhN0Y2aDl1TDJpY3RqTmFWckpHQ0x4RXUyd3o5NEJfV2ZZV1lJTjFCZUJreFVCZHVGekNVSXduWmNCWFlDWjVYWWRUWUFYY3ltbVR1THg5VWpSWXdKQzVhRUZkUzlzQ2l2TVRVa0lDNEdKbTI4aEF1OWk4T3cwYkt5QmdPdEszejhJQXEwUGx1cHYzZm5oSEEyUWxyMjJaYWplWFl4RmR5MEwyMA?oc=5",
+    "source": "Forbes",
+    "language": "en",
+    "published": "2026-11-30T20:19:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-01",
+    "title_es": "Sam Altman se hace eco del llamado de Dario Amodei a favor de estándares de seguridad compartidos para la IA",
+    "summary_es": "Sam Altman se hace eco del llamado de Dario Amodei a favor de estándares de seguridad compartidos para la IA Forbes"
+  },
+  {
+    "id": "741ea55a191e",
+    "title": "OpenAI calls for shared AI safety standards as Anthropic tightens safeguards",
+    "summary": "OpenAI calls for shared AI safety standards as Anthropic tightens safeguards Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUzRwcXBqVmU1WWUzYmlBNzA1ZjNxSjJZTGxTVnBNUWNYXzBzcklRWXl0WEFURlNFWU1aNDZ5eXBrRlpHbXFNNmRMSFFtbWIxTmlKRW5BUVdWS00tT0VMVXFnSG1aRjcyNnVGZTRNSU9jcGk1cDhJeWtLV25MWGRPN3lmeFUyWmtpWGZzYXYxbExkVmdQUmlvWEw3V1BTYm02R3NfQWwycU1wUkQzS09SV2F6d0NBMTcyMjhNaFR5dWtVeTFVZzhLNUdORk85UQ?oc=5",
+    "source": "Investing.com",
+    "language": "en",
+    "published": "2026-11-30T19:34:35+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-01",
+    "title_es": "OpenAI pide estándares compartidos de seguridad de IA mientras Anthropic refuerza las salvaguardias",
+    "summary_es": "OpenAI pide estándares compartidos de seguridad de IA mientras Anthropic refuerza sus salvaguardias Investing.com"
+  },
+  {
+    "id": "4f03c3e2950b",
+    "title": "Anthropic CEO recommends 60-day AI safety wait but adopts just 14 days as self-improving models loom",
+    "summary": "Anthropic CEO recommends 60-day AI safety wait but adopts just 14 days as self-improving models loom Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd1kwV2Zza0xnZGNiRkZ1SE9WWm14bDdsVFdfRHNMMGhnSXRDelNzX1VsZzdacEN2TnFBSzlVc0JGN040ZUZVd2YyQzZBLUx5Ry05Q2VRZDJUOWI3c2pGMXIzSVhSTDZfNXdHYmVoV2YzSnp5VmpEQ3EwUXppS3V4ZF9PLXV0UWlabVNSeUdwOUhyd3A4T21FN3Q3WQ?oc=5",
+    "source": "Yahoo Finance",
+    "language": "en",
+    "published": "2026-11-30T19:30:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-01",
+    "title_es": "El CEO de Anthropic recomienda una espera de seguridad de IA de 60 días, pero adopta solo 14 días a medida que se avecinan modelos de mejora personal",
+    "summary_es": "El CEO de Anthropic recomienda una espera de seguridad de IA de 60 días, pero adopta solo 14 días mientras se avecinan modelos de mejora personal Yahoo Finanzas"
+  },
+  {
+    "id": "9fae24d7bfb6",
+    "title": "Anthropic CEO Dario Amodei says new AI models need a 60-day safety wait — but the company will only wait 14 days",
+    "summary": "Anthropic CEO Dario Amodei says new AI models need a 60-day safety wait — but the company will only wait 14 days MoneyWise.com",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkcwNGNDcWczclo5V1g3T25JdVNIWllzaUFDcU9LSVJCNXJBbEY0RkR2NWxYaW9IbzMwR285NG9sc1BNVjNrUDhQTlk0SFA2WHdRWDhLbmtHdnVHcmpDcHBOdnZjNDQ2MGZpa3JicDhydTRTYXhERjFOaWZQRTlfNHRLaVZmNWZ5eWY3N0NITQ?oc=5",
+    "source": "MoneyWise.com",
+    "language": "en",
+    "published": "2026-11-30T18:49:28+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-01",
+    "title_es": "El director ejecutivo de Anthropic, Dario Amodei, dice que los nuevos modelos de IA necesitan una espera de seguridad de 60 días, pero la empresa solo esperará 14 días",
+    "summary_es": "El director ejecutivo de Anthropic, Dario Amodei, dice que los nuevos modelos de IA necesitan una espera de seguridad de 60 días, pero la compañía solo esperará 14 días MoneyWise.com"
+  },
+  {
+    "id": "f1e6c5a9db9e",
+    "title": "Why AI Governance Needs To Go Beyond Compliance",
+    "summary": "Why AI Governance Needs To Go Beyond Compliance Forbes",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnBkQnhxUFRKY1ZDdDc2aXF3RVlUUnhZamljc25EM2QySF9RaXBacVJ6R2Q4U2ZkRG1vRUV3Yk1JbDZ0dU5CaVZOWWxGMlpsZXhYSFp1Vl90YndhbTAydUpnREZIU21oSUlLdUlzRVJIVFR5RUZHSkVWcDV0Y2tJMEM4S1NQVHdzemoyWjgyYjJja0NidFZFd3ktME05b28?oc=5",
+    "source": "Forbes",
+    "language": "en",
+    "published": "2026-11-30T17:31:46+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-01",
+    "title_es": "Por qué la gobernanza de la IA debe ir más allá del cumplimiento",
+    "summary_es": "Por qué la gobernanza de la IA debe ir más allá del cumplimiento Forbes"
+  },
+  {
+    "id": "f6e02b8c6fa8",
+    "title": "EU AI Act transparency rules: what UK businesses need to know",
+    "summary": "EU AI Act transparency rules: what UK businesses need to know Blake Morgan",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SVWdST0hSemJfZko1aU9VS09QQnA5ODhvcmF4bVFZZl8tSzh2RWtwTFltRjZkSjdlZC1hek5BNW1DcnpLMEJ0a09WUFJld3YySktRQndiV0l5aTE4ZDh4YmRtbndqR2dWRVUw?oc=5",
+    "source": "Blake Morgan",
+    "language": "en",
+    "published": "2026-11-30T16:47:48+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-01",
+    "title_es": "Normas de transparencia de la Ley de IA de la UE: lo que las empresas del Reino Unido deben saber",
+    "summary_es": "Normas de transparencia de la Ley de IA de la UE: lo que las empresas del Reino Unido deben saber Blake Morgan"
+  },
+  {
+    "id": "4a00a6d9d50b",
+    "title": "Famed AI Researcher Compares Today's Models to Human 4-Year-Olds, Claims We'll Never Reach AGI on Text Alone",
+    "summary": "Famed AI Researcher Compares Today's Models to Human 4-Year-Olds, Claims We'll Never Reach AGI on Text Alone ExtremeTech",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbVhZZGdkQVd0dmRobkExRlVuU2xGQ0Vtb0QtX296dEFVY1RzdUU0a2lQc2g4aGFlczMtRjB5QWxtY3VHZ3l1M2JSUlFFMmZlV2NjQkRFQU9leUUtcEFvQ0xtQUh5VHM2ZExiVTB4YXVwWmZpMUpOMnFWLWJoc0g0cGRQVDc2Mmh5MmFVeEhSTHZZMUVqVFAyZDdWV0tla3g1V3F0RUg5emxYRFQ0?oc=5",
+    "source": "ExtremeTech",
+    "language": "en",
+    "published": "2026-11-30T16:30:01+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-01",
+    "title_es": "Un famoso investigador de inteligencia artificial compara los modelos actuales con niños humanos de 4 años y afirma que nunca alcanzaremos el AGI solo con texto",
+    "summary_es": "Famoso investigador de IA compara los modelos actuales con niños humanos de 4 años y afirma que nunca alcanzaremos el AGI solo con texto ExtremeTech"
+  },
+  {
+    "id": "08ab6c8bfbaa",
+    "title": "AMD compra World Labs y nombra a Fei-Fei Li científica jefe",
+    "summary": "AMD compra World Labs y nombra a Fei-Fei Li científica jefe Revista C-Level",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS2U1UXB0YkE1a2YzRnpKcWprdEZmY3U1M3Rvak1Eek13S2N0U2tEaFBUNVIzVDJhNUxoMDVCOHd3UV8taFJENGVtQlJpN2RrY3FXVVNoNkJ4Sll2a3lwdUpDZHQtVTlxOWJLc0RKa2ZWNVNMV0FyNzFuOThmVE5ZdUJYMnRsNGthNFRJ?oc=5",
+    "source": "Revista C-Level",
+    "language": "es",
+    "published": "2026-11-30T16:21:44+00:00",
+    "feed_name": "Fei-Fei Li (Español)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-01",
+    "title_es": "AMD compra World Labs y nombra a Fei-Fei Li científica jefe",
+    "summary_es": "AMD compra World Labs y nombra a Fei-Fei Li científica jefe Revista C-Level"
+  },
+  {
+    "id": "31df23db990a",
+    "title": "The truth about global AI governance",
+    "summary": "The truth about global AI governance The Independent Uganda",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHcVhtbUFyR3h2U2xoTDYzNHFPaXNGcEoydmdVR2t0MjhPbEd0NHJ0ZmhrVmEtS0ZYLXktSXA4TFhJZHd4Y2oxczJzTWFlRnpBS0JzZWI2UHNqVEJ3T0p5YWMya1BOcWQxUkJuNU5tVFQ1aDlCS1E?oc=5",
+    "source": "The Independent Uganda",
+    "language": "en",
+    "published": "2026-11-30T15:00:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-01",
+    "title_es": "La verdad sobre la gobernanza global de la IA",
+    "summary_es": "La verdad sobre la gobernanza global de la IA The Independent Uganda"
+  },
+  {
+    "id": "c51c9b5e3662",
+    "title": "AI Governance Benchmark Launches 2026 ISO/IEC 42001 & EU AI Act Startup Readiness Toolkit",
+    "summary": "AI Governance Benchmark Launches 2026 ISO/IEC 42001 & EU AI Act Startup Readiness Toolkit Ventura County Star",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOWRSeW0yWWRZUGppUVlCbG9tNFJ4UmYweThMWURsTHA4QU1vVHRtTEp2MlRIQmNxNFBva1lDcHFGcEltVVBmdnJoTnlOR0xZdGRDLU5JbGhUSFlUdFZEMGdSZ2pLNGNSV0ZKXzlreHpWTGNYY3NXc0ZWb0tTV3Rpb1RfRkE0REJXd3V0cGRNeE9faTFObDV1VVJXZG1jTUxUN3lQWFNBMG8tMG1seFhlYjNuc0w0VmllOUhGR2wwQU1uMGJGWl9lNzNsdVZGMXlXdlFUYg?oc=5",
+    "source": "Ventura County Star",
+    "language": "en",
+    "published": "2026-11-30T13:46:02+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-01",
+    "title_es": "AI Governance Benchmark lanza el kit de herramientas de preparación para la puesta en marcha de la norma ISO/IEC 42001 de 2026 y la Ley de IA de la UE",
+    "summary_es": "AI Governance Benchmark lanza el kit de herramientas de preparación para empresas emergentes ISO/IEC 42001 y la Ley de IA de la UE para 2026 Ventura County Star"
+  },
+  {
+    "id": "f58c96d06727",
+    "title": "TeamViewer achieves ISO/IEC 42001 certification, reinforcing its commitment to responsible AI governance",
+    "summary": "TeamViewer achieves ISO/IEC 42001 certification, reinforcing its commitment to responsible AI governance PR Newswire",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRzQxYjR2dFVHVXBTb0UtcEh0MGZtX3FaazZmakVHWlR4eXBSelhXQ0JaamZsT19hcUhMUEgzTEl3d0tWdGxaUFI1Yl9NX2hETENNSEFQNEwxdlpoUWpubmh3elJyWDMzVW1XV2VLa0l4NXFPcG5RSDB1bTBNLTVtb05hWHRTYXpwV0FiU0hTVXNrcVpJV3VyYXdYOW9LZ2dvdktFbGtwNkJ1YzExYjZsWEdJTHBPbkloVmdlT3pMejJVTUVRM0g4OVNwUDZSZWpudHB1MVhKRjRCZ29MaXk3RzUzUk96Z3dZckVfamhPb3M1QkNuNXluQXBR?oc=5",
+    "source": "PR Newswire",
+    "language": "en",
+    "published": "2026-11-30T13:00:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-01",
+    "title_es": "TeamViewer logra la certificación ISO/IEC 42001, reforzando su compromiso con la gobernanza responsable de la IA",
+    "summary_es": "TeamViewer logra la certificación ISO/IEC 42001, reforzando su compromiso con la gobernanza responsable de la IA PR Newswire"
+  },
+  {
+    "id": "604ccb66c1e0",
+    "title": "Who is Mustafa Suleyman? DeepMind co-founder, Microsoft AI CEO - أراجيك",
+    "summary": "Who is Mustafa Suleyman? DeepMind co-founder, Microsoft AI CEO أراجيك - Arageek",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CN0lidUhSU3paNnFPNUFvX2JFQ3liS0YyOEp2OTNwNW1jdlh6WFgyU0pXSWhiTjNFWnJtQ2tvX1VJa0tycUlfRmh0a2NnNi1waTlzcGNURVZWdk0?oc=5",
+    "source": "Arageek",
+    "language": "en",
+    "published": "2026-11-28T08:00:00+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-01",
+    "title_es": "¿Quién es Mustafa Suleyman? Cofundador de DeepMind, director ejecutivo de IA de Microsoft - Arageek",
+    "summary_es": "¿Quién es Mustafa Suleyman? Cofundador de DeepMind, director ejecutivo de IA de Microsoft"
+  },
+  {
     "id": "57bdb15815db",
     "title": "Fei-Fei Li ve inevitable el uso de la IA en futuras guerras",
     "summary": "Fei-Fei Li ve inevitable el uso de la IA en futuras guerras CriptoTendencia",
