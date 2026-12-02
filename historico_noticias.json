@@ -1,5 +1,387 @@
 [
   {
+    "id": "f07aeccc4dfb",
+    "title": "Microsoft AI CEO Warns Against Uncontrolled AI Development",
+    "summary": "Microsoft AI CEO Warns Against Uncontrolled AI Development cwibc.co.id",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zVkJBbkdqZjNncEZMaWNFMTFmSWVrMUZmdHJQRDh3emQ4UW1acXpzM2p2aWpxc2gxRXI1Ynk1T2JhVzBKcnp5dWZNbEpzelR0ZE1ESGFwTmMtdEh3R3VvT05YY2NWZw?oc=5",
+    "source": "cwibc.co.id",
+    "language": "en",
+    "published": "2026-12-02T00:53:08+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-02",
+    "title_es": "El CEO de Microsoft AI advierte contra el desarrollo incontrolado de la IA",
+    "summary_es": "El director ejecutivo de IA de Microsoft advierte contra el desarrollo incontrolado de la IA cwibc.co.id"
+  },
+  {
+    "id": "71da38a1a7a4",
+    "title": "Anthropic's Dario Amodei calls for AI safety legislation with 5 key features",
+    "summary": "Anthropic's Dario Amodei calls for AI safety legislation with 5 key features Mashable",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUFCNFF5Rk9YTTd3MW1mMFZBbWo4RHoxRE9HdDZnMVBLbFdJUGRfQUVPU0NWYWxVMW1uU3loYUlLQi1zak91aXVTTkFPMnF3bHprQ3hBNTBRY1dRaHFHYjlkT0F6QTB6UkJ4VHB3WEczdTNOYXNvU0s4SU5fWUFGc2NZdnVaUUEwSUVWWg?oc=5",
+    "source": "Mashable",
+    "language": "en",
+    "published": "2026-12-01T23:53:35+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-02",
+    "title_es": "Dario Amodei de Anthropic pide una legislación de seguridad de la IA con cinco características clave",
+    "summary_es": "Dario Amodei de Anthropic pide una legislación de seguridad de IA con 5 características clave Mashable"
+  },
+  {
+    "id": "232f7c9def0a",
+    "title": "Mustafa Suleyman says when AI development should stop",
+    "summary": "Mustafa Suleyman says when AI development should stop NeoTeo",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcGxpZi10U1VndHhoRjVNRUJrSnI1RUdPV3Rra3BkdC1tdllDQVU2azVxSnhVM0FTNXdtblpiNlhuNWR4cTg1WldEZndOMmxTQTNOTFNKb3V1amtfTWliMzM3M19KSW4xZ2dldWo1cm5NLVlKR2QwVHJDdE1WcG9PYVdEci1wdw?oc=5",
+    "source": "NeoTeo",
+    "language": "en",
+    "published": "2026-12-01T22:15:41+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-02",
+    "title_es": "Mustafa Suleyman dice cuándo debería detenerse el desarrollo de la IA",
+    "summary_es": "Mustafa Suleyman dice cuándo debería detenerse el desarrollo de la IA en NeoTeo"
+  },
+  {
+    "id": "65bd6d177653",
+    "title": "Suleyman: cuándo frenar el desarrollo de modelos de IA",
+    "summary": "Suleyman: cuándo frenar el desarrollo de modelos de IA NeoTeo",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTlg0UEFtbmkxSFl0NTBFckRsN1ZfTWlRaVMtSVppWkNTMm5TQUdTbzMxa0VpTHB6Z1ZuRW1CTHlSRnR5cU9EeVZ1UGlsWk1nV3RGYzdzc0FMemtucnBGS2RHSHhocUxDb1k4YWdva1ZwZWRGbFpRY2RoMTFsbGIyY3VjRDRfUEIxWldHWnFJRjlPNFZFY3pN?oc=5",
+    "source": "NeoTeo",
+    "language": "es",
+    "published": "2026-12-01T22:15:21+00:00",
+    "feed_name": "Mustafa Suleyman (Español)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-02",
+    "title_es": "Suleyman: cuándo frenar el desarrollo de modelos de IA",
+    "summary_es": "Suleyman: cuándo frenar el desarrollo de modelos de IA NeoTeo"
+  },
+  {
+    "id": "1c627a5695df",
+    "title": "Aussie firms urged to put AI governance first",
+    "summary": "Aussie firms urged to put AI governance first AFR",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOGFQc2lMWnREUE8wZHhDb0lVX0tmdXFKQS1JSHplcTRpcUdEVUlQd3pwbjBRMFpUYnlZRU1SNGhueDlNbV94c2twLTNOTlAyTG1NWUhEZ3ExQ2JhRTFhTE1aRkFUaVJLb24xMEVmSGZfR1B4aXpTWXFhYzFLS2RCdF8zdEJUVlc4UmFlTmZXZ2dMX29EdXlv?oc=5",
+    "source": "AFR",
+    "language": "en",
+    "published": "2026-12-01T22:15:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-02",
+    "title_es": "Se insta a las empresas australianas a dar prioridad a la gobernanza de la IA",
+    "summary_es": "Se insta a las empresas australianas a dar prioridad a la gobernanza de la IA AFR"
+  },
+  {
+    "id": "a08d70aec579",
+    "title": "Anthropic calls for law on frontier AI safety rules",
+    "summary": "Anthropic calls for law on frontier AI safety rules SecurityBrief Australia",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZHZKV2tva1FTRXh0MHFkbEVzdXlJMU9EUjUyNmc0VHJSSWtvbWZCQ0RDdDMxdDdrVnV0SHVlLXhLUk5fVGtxalpLeXFqb0hrd19sbi1paTNSLVdvQlQ4RklOY01DQUxRZFNad2ZqLXpzamhJUFVDMnR0UzJ2U2dZZ3lSQTNRVlNkalhfUjNwNA?oc=5",
+    "source": "SecurityBrief Australia",
+    "language": "en",
+    "published": "2026-12-01T21:45:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-02",
+    "title_es": "Anthropic pide una ley sobre las normas de seguridad de la IA en la frontera",
+    "summary_es": "Anthropic pide una ley sobre las reglas de seguridad de la IA fronteriza SecurityBrief Australia"
+  },
+  {
+    "id": "6fd1526e5243",
+    "title": "EU AI Act marking deadline: What Dec. 2 requires",
+    "summary": "EU AI Act marking deadline: What Dec. 2 requires NeoTeo",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc1R1VWlDS1MyeHROYUVBbDR6WWg0N1MtVHMySFlpTml1Y1l2QzhHcThpSDVWa2RXc1VERkNoWUpfYmxhMy1EcV9LTmxOTTRaaV9aTXlWVkZNdXI5NVI4cTNLbEQ4Y0FRaU9kWThzNkxHREFpdVYxNHFhay10aTczd3dHdXBOWjRyZU41bw?oc=5",
+    "source": "NeoTeo",
+    "language": "en",
+    "published": "2026-12-01T21:37:31+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-02",
+    "title_es": "Fecha límite para la Ley de IA de la UE: lo que requiere el 2 de diciembre",
+    "summary_es": "Fecha límite para la Ley de IA de la UE: lo que requiere el 2 de diciembre NeoTeo"
+  },
+  {
+    "id": "2cab31758fc8",
+    "title": "Poland Dec 2 EU AI Act Rules: KRiBSI Enforcement",
+    "summary": "Poland Dec 2 EU AI Act Rules: KRiBSI Enforcement CASRAI",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMTV2VGh2UlZRYTBIVkJ6MlFmVy1wVzlmMkc2UjBWRVprS0RuSkVSU01VMUJSal9xT0NNRDhkNWJVT1dLXzdlbmluNGliT3lyRXhwSGZ4MFhhck9zY1dRMk14cnZiejFvS0tVMm9SRkNvUXprNHl3QTBBeWd2bkR6ZGRub1B2UldI?oc=5",
+    "source": "CASRAI",
+    "language": "en",
+    "published": "2026-12-01T20:43:33+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-02",
+    "title_es": "Polonia 2 de diciembre Normas de la Ley de IA de la UE: aplicación de KRiBSI",
+    "summary_es": "Polonia 2 de diciembre Normas de la Ley de IA de la UE: Aplicación de KRiBSI CASRAI"
+  },
+  {
+    "id": "7f7336d50b17",
+    "title": "Business at the speed of AI: Governance, risks and exposure",
+    "summary": "Business at the speed of AI: Governance, risks and exposure NH Business Review",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PV1pzUFJwUmdTWEViQU5CLTVjcDdMYmdFTW9BT01udjM5V05hdDVfemdScnNsbnQ3NGx4RGE1Yl9aeXNRdHFaWUM4eWFRcVBtOHc?oc=5",
+    "source": "NH Business Review",
+    "language": "en",
+    "published": "2026-12-01T20:23:46+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-02",
+    "title_es": "Negocios a la velocidad de la IA: gobernanza, riesgos y exposición",
+    "summary_es": "Negocios a la velocidad de la IA: gobernanza, riesgos y exposición NH Business Review"
+  },
+  {
+    "id": "aeb89f83daaf",
+    "title": "The AI governance gap: Why enterprise control must extend to the endpoint",
+    "summary": "The AI governance gap: Why enterprise control must extend to the endpoint CIO",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT091ejIyYlhYVF9VNmFfaTBINXJhX2ZaamlIanFuSzV2RTBJYkNnN1k4cUNybkFOdTFkenFrSTU5RFc2dU56UWc1VzRUbUxoN0c3ME04VkhwNXVMR0p3b2tnc1VOM2pGQThNSC1JT3JvOUhFb1A3TnhhRTN6TXpoNHVpY3FPZ2hhZVgzNWF4VjF1TGYxaTdrMUpCSDBVb09rR0g3N3FoYUM2dU9mY0UzM3MxMA?oc=5",
+    "source": "CIO",
+    "language": "en",
+    "published": "2026-12-01T20:08:42+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-02",
+    "title_es": "La brecha en la gobernanza de la IA: por qué el control empresarial debe extenderse hasta el punto final",
+    "summary_es": "La brecha en la gobernanza de la IA: por qué el control empresarial debe extenderse al CIO del endpoint"
+  },
+  {
+    "id": "bf3bd0d32adf",
+    "title": "Watch Sacks Questions Anthropic's Approach to AI Safety",
+    "summary": "Watch Sacks Questions Anthropic's Approach to AI Safety Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTDhXdHRBYXMzQ3RPbU9iVXg4TVBCWnR6eGZnZUwyaFZDamNZZmdZbTNtdE1vSjdkdWNpZEFpVkpRX1JMUVZBSkg0UE9lcjg2amZPS1FsU2JBc2ZqS25tOUNac3U1V0QwUzItSElCYm5TT0dXbjhQWXU5bTFhUXhvUXVSSkpveTZYU00tUE5zSkROSVc2Ym8tbTEwRTdBTDVlV1hIa2ZCZw?oc=5",
+    "source": "Bloomberg.com",
+    "language": "en",
+    "published": "2026-12-01T19:09:53+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-02",
+    "title_es": "Vea cómo Sacks cuestiona el enfoque de Anthropic sobre la seguridad de la IA",
+    "summary_es": "Vea cómo Sacks cuestiona el enfoque de Anthropic sobre la seguridad de la IA Bloomberg.com"
+  },
+  {
+    "id": "b3b2f7154682",
+    "title": "El director de IA de Microsoft, Mustafa Suleyman, afirma que la empresa no desarrollará sistemas que eludan el control humano",
+    "summary": "El director de IA de Microsoft, Mustafa Suleyman, afirma que la empresa no desarrollará sistemas que eludan el control humano news.lavx.hu",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTGx0VW9SMjJ5YlpWT29UX0llMmd1a05oSGZERjhtQ3lIZnVLX2pKcmI0WE1YanFJNTVaVGVqYUluU2l0ZGVYYnJNQjRVT1FMV0JCaHNPV0JQV2Y5Z0szYUF1X1oyNUd2XzNuZFVEbW9zTmFqRl9GemdxZ1NfVUNIZkZndWdNQkltUEdaa25DLVVrQ28zS2x4UjlGTUZmeG1NQXhsaGU2VXFjVHZsM3JfRmc0UkhHYjNSc0p5Ny1ySVh6UWdpY3dNazlyb1E4UFREc2g4SHI2Y0laZjBGYld3OEJELUpWU0ZBOWVJ?oc=5",
+    "source": "news.lavx.hu",
+    "language": "es",
+    "published": "2026-12-01T19:04:03+00:00",
+    "feed_name": "Mustafa Suleyman (Español)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "sociedad",
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-02",
+    "title_es": "El director de IA de Microsoft, Mustafa Suleyman, afirma que la empresa no desarrollará sistemas que eludan el control humano",
+    "summary_es": "El director de IA de Microsoft, Mustafa Suleyman, afirma que la empresa no desarrollará sistemas que eludan el control humano news.lavx.hu"
+  },
+  {
+    "id": "6657506a102d",
+    "title": "Microsoft AI chief Mustafa Suleyman says company will not build systems that evade human control",
+    "summary": "Microsoft AI chief Mustafa Suleyman says company will not build systems that evade human control news.lavx.hu",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMWpDMEZrOXFFU3IzUGYtNlo2MTFpZXRnZmF5eDN4VVJMN3VybGRESW0wN0ZOX3U4RkZpaU5yYzAzNjJuSVNJbVl6MWZjSkplWm51Wkh5S042T1dVRlFOVlhtbUMwX0w3aWl2bm5fc0hzN2FGTFhfcDI0WXpWZWk1VUFqeFV3TjhYZUpQOVBNRXBOMm5UaTk2NVZVVGRUQ3l3bVp0N3gzZ3lfcURZaXYwS3B0VnNXV1ZfMF90SDlDMnlNY1E?oc=5",
+    "source": "news.lavx.hu",
+    "language": "en",
+    "published": "2026-12-01T19:04:03+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-02",
+    "title_es": "El jefe de inteligencia artificial de Microsoft, Mustafa Suleyman, dice que la empresa no construirá sistemas que evadan el control humano",
+    "summary_es": "El jefe de inteligencia artificial de Microsoft, Mustafa Suleyman, dice que la empresa no construirá sistemas que evadan el control humano news.lavx.hu"
+  },
+  {
+    "id": "65439d4ec55b",
+    "title": "The Brand Builders: Dario and Daniela Amodei Risk $200M on AI Safety",
+    "summary": "The Brand Builders: Dario and Daniela Amodei Risk $200M on AI Safety DesignRush",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWVN0NTJnM1BiWElYWm1oWmxpNUtrczJuYzR4Mm94WmdRUXZ6OU1xZTlEQ2IySTF0WVoySDczMEVaMmM3dl9kT0FqX2s1OHpVcGVzWXBwRkpVaUJPZ1VManl3WVBfLWdIaGt5V2ZWWkwxMGxwY1liSjdBQnI0YmVqbFJB?oc=5",
+    "source": "DesignRush",
+    "language": "en",
+    "published": "2026-12-01T18:43:50+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-02",
+    "title_es": "The Brand Builders: Dario y Daniela Amodei arriesgan 200 millones de dólares en seguridad de la IA",
+    "summary_es": "The Brand Builders: Dario y Daniela Amodei arriesgan 200 millones de dólares en seguridad de IA DesignRush"
+  },
+  {
+    "id": "d7780679eb33",
+    "title": "Ex-Anthropic employee warns of AI safety’s must-win trap",
+    "summary": "Ex-Anthropic employee warns of AI safety’s must-win trap Digg",
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8wb0xQSlNkMGRIcjJVcjdtUzlSeXVHZ21tYUZEUlJYZW54Ujg4YktYUGE0Rk9YMEtNSHNhR2RhRzVxdw?oc=5",
+    "source": "Digg",
+    "language": "en",
+    "published": "2026-12-01T18:29:45+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-02",
+    "title_es": "Ex empleado de Anthropic advierte sobre la trampa de la seguridad de la IA que hay que ganar",
+    "summary_es": "Ex empleado de Anthropic advierte sobre la trampa que la seguridad de la IA debe ganar Digg"
+  },
+  {
+    "id": "d58911fb3e56",
+    "title": "US-China AI safety deal by what date Odds & Prediction Market Analysis",
+    "summary": "US-China AI safety deal by what date Odds & Prediction Market Analysis CryptoSlate",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU1JPQTNUMVZRUy1qRklqcWpHdjduYlFSb0I0NUI4UTI0djR2aHpSTmRVLXdiNzZEaEQtT3dNWnhsc0EzQkg2Z2Z4d01sLVZSRnRLTjVmY040djBibHNxbWROdUtlVFRiVVMxbFpFQjNsVzNjaFRDd0JyWFM2aVJYMkk1SEFjTkU?oc=5",
+    "source": "CryptoSlate",
+    "language": "en",
+    "published": "2026-12-01T17:47:18+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-02",
+    "title_es": "Acuerdo de seguridad de IA entre Estados Unidos y China para qué fecha Probabilidades y predicciones Análisis de mercado",
+    "summary_es": "Acuerdo de seguridad de IA entre Estados Unidos y China para qué fecha Probabilidades y predicciones Análisis de mercado CryptoSlate"
+  },
+  {
+    "id": "22d6628b35c5",
+    "title": "Anthropic delays Claude releases over AI safety concerns",
+    "summary": "Anthropic delays Claude releases over AI safety concerns WQAD",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTGs1b3FmbDd2MDBwLVhINW1pak1RbG91TnpLYThLQ0NRbkZJQ3J3Nmw2LTFReTg2TGNGdFhLWl8tSE1BcUhTWDRHLVVOd2ZVamFHS0llWS04T0RZdlpORTlvNTJWazBTZEdtUkNJVnR4REMzb2lEYjdlMXBuTEdMTThRZmpGcTFzUi1SRmJzNjMtMjhFazB1aWdFTXhfYlQyRDdZTzhBQS1CV3lweXhabmcxbkJqeGsxM3IxQnhsSWRBRFZCR290eQ?oc=5",
+    "source": "WQAD",
+    "language": "en",
+    "published": "2026-12-01T17:45:10+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-02",
+    "title_es": "Anthropic retrasa los lanzamientos de Claude por preocupaciones de seguridad de la IA",
+    "summary_es": "Anthropic retrasa los lanzamientos de Claude por preocupaciones sobre la seguridad de la IA WQAD"
+  },
+  {
+    "id": "9ea9564f8ee3",
+    "title": "Yann LeCun says AI can’t read its way to human-level intelligence",
+    "summary": "Yann LeCun says AI can’t read its way to human-level intelligence Digg",
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBqemVTZDh0SEVmVXp6ekJJS1UwVHV4ejVfa0NCZFhiR2Fkalo4ZVlmS2ZGWFZWQW9MUVluZWFhSy15UQ?oc=5",
+    "source": "Digg",
+    "language": "en",
+    "published": "2026-12-01T14:59:17+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-02",
+    "title_es": "Yann LeCun dice que la IA no puede llegar a la inteligencia a nivel humano",
+    "summary_es": "Yann LeCun dice que la IA no puede leer su camino hacia la inteligencia a nivel humano Digg"
+  },
+  {
+    "id": "44dec8693fcb",
+    "title": "Fei-Fei Li: How She Taught AI to See and Why Understanding the World Is Harder｜The Builders with Walter Isaacson",
+    "summary": "Fei-Fei Li: How She Taught AI to See and Why Understanding the World Is Harder｜The Builders with Walter Isaacson finance.biggo.com",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45THBVNlRKdnRzaGFrWFFMMFF6VzJhTWhWYmtobi1RN1RPV05ScWlNcW4xYURISTNxdXV5a3UwemFCd3hrcExEeGM3cHM0Z19wc3VPX1dWVHFYVk02eGhB?oc=5",
+    "source": "finance.biggo.com",
+    "language": "en",
+    "published": "2026-12-01T12:16:44+00:00",
+    "feed_name": "Fei-Fei Li (English)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-02",
+    "title_es": "Fei-Fei Li: Cómo enseñó a la IA a ver y por qué comprender el mundo es más difícil ｜ The Builders con Walter Isaacson",
+    "summary_es": "Fei-Fei Li: Cómo enseñó a la IA a ver y por qué comprender el mundo es más difícil｜The Builders con Walter Isaacson Finance.biggo.com"
+  },
+  {
+    "id": "8d4b8641ddac",
+    "title": "Fei-Fei Li says AI is entering warfare, and \"human-centered\" means managing the blade, not banning it",
+    "summary": "Fei-Fei Li says AI is entering warfare, and \"human-centered\" means managing the blade, not banning it BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRTTN4Um5iMlNBaTN2UHB5d0Rua0FHRTdvcUoyYndWS04yZktEZWFXdHZNU1oteFQwd0ZaVVgyM1B6THhlVUZ2bkhXV3RvOVJGZGxyOVhkdlhDMDA?oc=5",
+    "source": "BigGo Finance",
+    "language": "en",
+    "published": "2026-12-01T12:08:00+00:00",
+    "feed_name": "Fei-Fei Li (English)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-02",
+    "title_es": "Fei-Fei Li dice que la IA está entrando en la guerra y que \"centrada en el ser humano\" significa gestionar la espada, no prohibirla",
+    "summary_es": "Fei-Fei Li dice que la IA está entrando en la guerra y que \"centrada en el ser humano\" significa gestionar la espada, no prohibirla BigGo Finance"
+  },
+  {
     "id": "99eefb5c7ab5",
     "title": "Gleb Tsipursky: Broadband's AI Safety Test Must Start With a Failed Stop Command",
     "summary": "Gleb Tsipursky: Broadband's AI Safety Test Must Start With a Failed Stop Command Broadband Breakfast",
