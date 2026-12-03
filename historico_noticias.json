@@ -1,5 +1,401 @@
 [
   {
+    "id": "8b3e688e7a19",
+    "title": "MOI showcases AI governance tools, honors hackathon winners",
+    "summary": "MOI showcases AI governance tools, honors hackathon winners Taipei Times",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wVjc5QzdDYVBMUVp6VS1PTEp6Q3FOdjgtaVJHMnhXZVFLVmN5TzN2QzFnMjhxZnVjVUM4SGFYNGp4akNpZEVYbzgxbEVGNDhZYmQwOWxGNk4wTmk4YlFKQURWc0NHbGFUZ0x5TDlzckZIU1J0QTJNSVhn?oc=5",
+    "source": "Taipei Times",
+    "language": "en",
+    "published": "2026-12-03T05:43:33+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-03",
+    "title_es": "MOI muestra herramientas de gobernanza de IA y rinde homenaje a los ganadores del hackathon",
+    "summary_es": "MOI muestra herramientas de gobernanza de IA y honra a los ganadores del hackathon Taipei Times"
+  },
+  {
+    "id": "4e8d43b66cf8",
+    "title": "Microsoft AI CEO Pushes Back on Overbuild Fears: “Things Are Just Getting Started”",
+    "summary": "Microsoft AI CEO Pushes Back on Overbuild Fears: “Things Are Just Getting Started” TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLTZuc01ldkVwTVhmdWpxVzAzT3RDeVM4NXRLazgwc0twTGF2aW1sQ052TFB4clpZSW9kc3d0SEZTOXIxc0gtSjFaZHhoSjVwV0dZbEJtWE4tTzZmQ2dUN0h0UkM5MEVEZGVJWU1SRExOOUtkTjRGSFNJQ3Y2REtlTDJKVFRxVnRRd3ZadXVEczZzcHpSbUQzS0tPZzRQQi1fZUFFOG1qWmE0UXRyU1FwQmM4WnFJdHNO?oc=5",
+    "source": "TIKR.com",
+    "language": "en",
+    "published": "2026-12-03T05:29:12+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-03",
+    "title_es": "El CEO de Microsoft AI rechaza los temores de sobreconstrucción: “Las cosas apenas están comenzando”",
+    "summary_es": "El CEO de Microsoft AI rechaza los temores de sobreconstrucción: “Las cosas apenas están comenzando” TIKR.com"
+  },
+  {
+    "id": "07207f39ab57",
+    "title": "Exclusive: Centre Plans AI Safety Fund, Safeguards For Children's Dependence On Chatbots",
+    "summary": "Exclusive: Centre Plans AI Safety Fund, Safeguards For Children's Dependence On Chatbots NDTV",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMjdOTFQxVGhXUkkwUGFwZFZnQXVoQlRsUFE0XzNFd0RBY25LaXE1WGhCVVNuM3l4VS13Y2gtT0ZZcjhUZmtJOUE1WWNfODh6NXMtZ3FsX2hHeTNBX1B1Mmg4QXFrSDdPdU4zYzZOUjZkQkRyejZhRDAwYU9Nai00QnZfYjQtYjhsMnp5UXdHZmRQTnZubFhkdkRzQldCZTNWWktueEZGN2hNaFlsQm1GSXQ1Y3ZXN2w5MVNZaXVzMGc1VEZo0gHMAUFVX3lxTE5kWDJudkgzaVNuUXhMRi1vemwyOHR0YUdJNjEwelhZNzgtN292NkFKcFRlSVNzZHRJTV9MamQxNm5GbHhpYmEtQ0F1QTY2bGZ0d2FwQW43QmtndXUyR003NW1VUVFkTzh5Vkhrb3RoZjVRcFRKUWNPNkE3QTlxeUNkeVJNLXVLYUFQRTN5bGFOcjlzYWlZcG1jMllSS3EyY2pzcVl3WEZVWWM5dnhOYVFyLW1QVlB2MzlaM3ZBOHhDUmVHcU9NZ1BlcXBtaw?oc=5",
+    "source": "NDTV",
+    "language": "en",
+    "published": "2026-12-03T04:05:45+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-03",
+    "title_es": "Exclusivo: El centro planea un fondo de seguridad de IA y salvaguardias para la dependencia de los niños de los chatbots",
+    "summary_es": "Exclusivo: El centro planea un fondo de seguridad de IA y salvaguardias para la dependencia de los niños de los chatbots NDTV"
+  },
+  {
+    "id": "2afbc24bbcd9",
+    "title": "Lisa Su welcomes Fei-Fei Li and the World Labs team to AMD, with rocket emojis but few specifics",
+    "summary": "Lisa Su welcomes Fei-Fei Li and the World Labs team to AMD, with rocket emojis but few specifics Digg",
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE56ZDR0UnJNVmRiek9VOXdIUnBiazFTSWVDRzN3cFRoTzQtZ3ljQXNPWW01RzRoTkFrVlZvbUdndFpYZw?oc=5",
+    "source": "Digg",
+    "language": "en",
+    "published": "2026-12-02T23:21:08+00:00",
+    "feed_name": "Fei-Fei Li (English)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-03",
+    "title_es": "Lisa Su da la bienvenida a AMD a Fei-Fei Li y al equipo de World Labs, con emojis de cohetes pero pocos detalles",
+    "summary_es": "Lisa Su da la bienvenida a AMD a Fei-Fei Li y al equipo de World Labs, con emojis de cohetes pero pocos detalles Digg"
+  },
+  {
+    "id": "df3cc29b560f",
+    "title": "Reps. Sara Jacobs, Celeste Maloy, Don Beyer Release Discussion Draft Text of Bold, Bipartisan AI Safety Legislation",
+    "summary": "Reps. Sara Jacobs, Celeste Maloy, Don Beyer Release Discussion Draft Text of Bold, Bipartisan AI Safety Legislation Jacobs, Sara (.gov)",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQT1NLZTFtLU9GWks2Q09oUjJLem5xMHdweWhjZS1Jajg3SG1BdkZubWpHSjBpVTdiY2pHZFMwSThtb0ZOa1hmWDZIUThEZHBTNHpHQTlhWDF1LW1sbUhPbnRUUTVTcFVBNzA4cXZ1Z1hOTkhyTjhlVGU5aGoxUGxUcTNnUHpQRU5TUzBPZ3Qzb1RSS3VGTHVlY1AzWDl6VXd2My1ZeERsMWRBbHpybFBTNW1SSG1QV01SY3Rzb1NIWWlWdloxblBCTGxmdVh1dzU4Y0owT1lISXBxSmt4bXpyb05GWFpSQmdWeTJ2RFphX2dFQQ?oc=5",
+    "source": "Jacobs, Sara (.gov)",
+    "language": "en",
+    "published": "2026-12-02T22:52:04+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-03",
+    "title_es": "Los representantes Sara Jacobs, Celeste Maloy y Don Beyer publican el borrador de texto de una legislación audaz y bipartidista sobre seguridad de la IA",
+    "summary_es": "Los representantes Sara Jacobs, Celeste Maloy y Don Beyer publican el borrador de discusión del texto de una legislación bipartidista y audaz sobre seguridad de la IA Jacobs, Sara (.gov)"
+  },
+  {
+    "id": "d4cf64cc8043",
+    "title": "AI Proves 167-Year-Old Math Problem, But Who Proves AI Safety?",
+    "summary": "AI Proves 167-Year-Old Math Problem, But Who Proves AI Safety? 조선일보",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcW53VHNHdExhZWREUXppRjBWZ2l3X2ptUjhESWNkODN4akxRVmFrVzc5bVZyM0dJVG9yb2dWbXE2YUNGdW9IX1dJcHloNnREc0R2eUxMWnpOT2YzbUdzc05EZC04UkUwN2o5aGZOQTBzUXFSdGMzc0VPQ0ppdVZNZFgzemt5VExB?oc=5",
+    "source": "조선일보",
+    "language": "en",
+    "published": "2026-12-02T22:04:55+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-03",
+    "title_es": "La IA demuestra un problema matemático de 167 años, pero ¿quién demuestra la seguridad de la IA?",
+    "summary_es": "La IA demuestra un problema matemático de 167 años, pero ¿quién demuestra la seguridad de la IA? Chosun Ilbo"
+  },
+  {
+    "id": "a6d2d4b284cd",
+    "title": "Mustafa Suleyman, CEO de Microsoft AI, señala a los centros de llamadas: «La IA ya está dejando a algunas personas sin trabajo»",
+    "summary": "Mustafa Suleyman, CEO de Microsoft AI, señala a los centros de llamadas: «La IA ya está dejando a algunas personas sin trabajo» La Razón",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVE1WOEE0Snl6VURVUkh3QmljRXQ5UnpoOVlLTzJZeGNnQXVNendHcndUUHRhckk5cnlnd3JtS0dYeWtvNUhOa1pJQUVfdGgxY0F4TGVnRW1vN0dCekMyS19GVjhjSjh2VTVBSGdmU2NKb3h0OVdEMGpBZ09leS15ZklsRjNTT1VkM2Rya0xYdzB1U1hRLU1sNlRkTUdPTERvYkI1U2N3ajNXU0prbWJWY1hiWkdMQ3lIQjNIbkcyUWpNWjdueGY1MExwWjZBVVAzNEQtQVlTb3EtT0ZndkExWE01VUZveS1BV1VhRTJNRmpDSEJrRDFSeURBTWxSRjZRWDJhR0FPRm9kdnNIQ2pGYzk3TGhmdkF3YnNLRW1B?oc=5",
+    "source": "La Razón",
+    "language": "es",
+    "published": "2026-12-02T22:00:00+00:00",
+    "feed_name": "Mustafa Suleyman (Español)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "sociedad",
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-03",
+    "title_es": "Mustafa Suleyman, CEO de Microsoft AI, señala a los centros de llamadas: «La IA ya está dejando a algunas personas sin trabajo»",
+    "summary_es": "Mustafa Suleyman, CEO de Microsoft AI, señala a los centros de llamadas: «La IA ya está dejando a algunas personas sin trabajo» La Razón"
+  },
+  {
+    "id": "68da57d5692e",
+    "title": "Sanders calls AI a national emergency and asks Congress to pause advanced systems",
+    "summary": "Sanders calls AI a national emergency and asks Congress to pause advanced systems Startup Fortune",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWFFLU091Y0lDUWZieVB3ZV81bkw0aVlod3lUWkg1WHdjcVMxSUlZZXJtOUpuNGVWeXhrVnBnZDNZam5Jbm9zZjZYMEV4Z2dubnBraEdCcHZ2dmtKRVMzdVVZakFYSXhjMTRwSUZnRlVoQWp4WF80OVdGUjlYcDJHR0YzMEFkZkt2U3NpZ29LMl9CcHQ4VXU1Uzd4RHJGWkJWSkFKY3RyVF9yNDRSV1E?oc=5",
+    "source": "Startup Fortune",
+    "language": "en",
+    "published": "2026-12-02T21:12:34+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-03",
+    "title_es": "Sanders llama a la IA una emergencia nacional y pide al Congreso pausar los sistemas avanzados",
+    "summary_es": "Sanders llama a la IA una emergencia nacional y pide al Congreso pausar los sistemas avanzados Startup Fortune"
+  },
+  {
+    "id": "40899673c480",
+    "title": "AI safety laws",
+    "summary": "AI safety laws LAist",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRkg3UVNsRXBmd2p5WWNUX2VqN2dHZFpFS2c4MllTUkwtZ2JXRk5OMDNBdlBZQ18xWGw5YnR2d19TWk1LRDhzQzdMdGRGT0ZKWUh4ZldTdlNuTUhELV8wVWpZYmNhTTEtUFFfRWQyMjFXcjh4emtPcGtmY3BNN3l1dXNaMGJBc20yU1dMajR4VjNPRGxwSjdUWDNVMVotSzBPeEZsNXBVQ1NRRy1jTU1FZEdn?oc=5",
+    "source": "LAist",
+    "language": "en",
+    "published": "2026-12-02T20:19:02+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-03",
+    "title_es": "Leyes de seguridad de la IA",
+    "summary_es": "Leyes de seguridad de la IA LAist"
+  },
+  {
+    "id": "f764a0990c5c",
+    "title": "Singapore CIOs put AI governance first as 97% face infrastructure strain from AI",
+    "summary": "Singapore CIOs put AI governance first as 97% face infrastructure strain from AI Plataforma Media",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBna3hZQ0JPVndJYTJUUHh6Y0pQNVBFTWhVYTM4cG9tZF9FZndHQV9hWkRBYm14LVcwZHhLeF8tdXN0YUlPUExmZVNSNXM1OXNmODNkNlRqcks4R1ZtMTJybWZGSmFFSFNpUGdnMThVTVc0SjRUVUU4?oc=5",
+    "source": "Plataforma Media",
+    "language": "en",
+    "published": "2026-12-02T20:10:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-03",
+    "title_es": "Los CIO de Singapur dan prioridad a la gobernanza de la IA, ya que el 97 % se enfrenta a tensiones en la infraestructura debido a la IA",
+    "summary_es": "Los CIO de Singapur dan prioridad a la gobernanza de la IA, ya que el 97% enfrenta tensiones en la infraestructura debido a AI Plataforma Media"
+  },
+  {
+    "id": "3d983557e59c",
+    "title": "Bridgetown AI Safety Summit Calls for Increased Investment in Capacity",
+    "summary": "Bridgetown AI Safety Summit Calls for Increased Investment in Capacity SDG Knowledge Hub",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQjNVX0lUNVNIU3hMYTZ0OTg5NnVjVmZpSVp3SnhTWlNObWlMSTkwNUlNQjVkYTRzdnZMXzFUdTJDT1pEUWUwdkVQLXNRNExBNGNJaVkzWVQtNUxOMmhDTkczdFJzMUpUNVQ5N2hnN0VUakNpcWluQ2FjTGRvb2pZa2VjTDNaYVNJQ1BwSGEzT3BLNEVUNnYzX1JyUjU2Zw?oc=5",
+    "source": "SDG Knowledge Hub",
+    "language": "en",
+    "published": "2026-12-02T19:55:46+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-03",
+    "title_es": "La Cumbre de Seguridad de la IA de Bridgetown pide una mayor inversión en capacidad",
+    "summary_es": "La Cumbre de Seguridad de la IA de Bridgetown pide una mayor inversión en capacidad SDG Knowledge Hub"
+  },
+  {
+    "id": "83258e119440",
+    "title": "Post shared by Microsoft AI CEO quotes him predicting ‘Western millionaire’ living standards in a decade",
+    "summary": "Post shared by Microsoft AI CEO quotes him predicting ‘Western millionaire’ living standards in a decade Digg",
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1Ed3ZmYVlLSlFqalo4RFdOemRscXp2a1lOTkFhNG93eF9NQzVkUlFiUGZEWnZHcFc0ZlMzNl9CS0xJUQ?oc=5",
+    "source": "Digg",
+    "language": "en",
+    "published": "2026-12-02T19:55:19+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-03",
+    "title_es": "Una publicación compartida por el CEO de Microsoft AI lo cita prediciendo los niveles de vida de los “millonarios occidentales” en una década",
+    "summary_es": "Una publicación compartida por el CEO de Microsoft AI lo cita prediciendo los niveles de vida de los “millonarios occidentales” en una década Digg"
+  },
+  {
+    "id": "5e6a108ea70b",
+    "title": "Reps. Jacobs, Maloy, and Beyer Unveil Discussion Draft of Broad AI Safety Legislation",
+    "summary": "Reps. Jacobs, Maloy, and Beyer Unveil Discussion Draft of Broad AI Safety Legislation C-SPAN",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQREVRbU94ZXZNYmpjZllYZ3lYVjBmMXpYZjhCN1V1b0lxUTgtcEE3Q2JHQWdZMGxrZEF5ZzBNbkhoTXRnUlpWcmdSR3RMVjZfMkRBVDZ3Wm9HZEtfa0tMdndFTzdzb1ZoUFo5ZlVwV0pwR3JPNzhpTENSZGlCbTYzU29ZQklrd1lNSEZhU1VBSFBqZTFzUkNqaERzOVlObkNvbkdPZWRFLTRBTnlkMzltQzNreDl6UnpVcDZzVTNBamxnQlR3YlhjWXdaUDJNbWJMelE?oc=5",
+    "source": "C-SPAN",
+    "language": "en",
+    "published": "2026-12-02T19:44:58+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-03",
+    "title_es": "Los representantes Jacobs, Maloy y Beyer presentan un borrador de discusión de una legislación amplia sobre seguridad de la IA",
+    "summary_es": "Los representantes Jacobs, Maloy y Beyer presentan el borrador de discusión de la legislación amplia sobre seguridad de la IA C-SPAN"
+  },
+  {
+    "id": "243971547ca8",
+    "title": "ExtraHop Advances AI Safety Controls for Enterprise Agents with NVIDIA",
+    "summary": "ExtraHop Advances AI Safety Controls for Enterprise Agents with NVIDIA VMblog",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTWZBbTZLWG9rY3d2ZXA4UDNkR1hhMGk1Z25LV2ZEekE4R2ZPcFVZUW1WRmJfRGJLNXVCVk11V29GS290U25vZklhMnZPNDFtUzR5b2NJZjJULXdnanhuQUI5bnItanVBalcyRnljN2lTN1pLMkx6TXhiZlRCcDZPWElwQVBXYU5ncGFNcjg3R2VZUHRXcmZ4S0VhWQ?oc=5",
+    "source": "VMblog",
+    "language": "en",
+    "published": "2026-12-02T19:12:06+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-03",
+    "title_es": "ExtraHop avanza en los controles de seguridad de IA para agentes empresariales con NVIDIA",
+    "summary_es": "ExtraHop avanza en los controles de seguridad de IA para agentes empresariales con NVIDIA VMblog"
+  },
+  {
+    "id": "755aceb323bb",
+    "title": "Jeff Dean's Discovery Loop Closes $1.2 Billion Seed Round Backed by Alphabet",
+    "summary": "Jeff Dean's Discovery Loop Closes $1.2 Billion Seed Round Backed by Alphabet BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1COXNmS0I1UmhnaG9pRGlpOHExMHU1QlM4SjRtLS1KR0lzUHppVkI5NjdPM2FDY1VVTGVQMXhnYlBxT3FaTlFudklnWWxucXVfbEFSOEw2MG1Ob051MFRQWkJHRWRld2lYSHZiaFVtYXRJWlVoeGc?oc=5",
+    "source": "BigGo Finance",
+    "language": "en",
+    "published": "2026-12-02T18:35:00+00:00",
+    "feed_name": "Fei-Fei Li (English)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-03",
+    "title_es": "Discovery Loop de Jeff Dean cierra una ronda inicial de 1.200 millones de dólares respaldada por Alphabet",
+    "summary_es": "Discovery Loop de Jeff Dean cierra una ronda inicial de 1.200 millones de dólares respaldada por Alphabet BigGo Finance"
+  },
+  {
+    "id": "1dffaf572b05",
+    "title": "Notes from the AI Governance Center: Finding the middle road",
+    "summary": "Notes from the AI Governance Center: Finding the middle road IAPP",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObk5udW5CZHVwTTdvUHQzaXNzdEU5UndaamJsLU9RcDY5Mk0yeTJfTGF6aTM5WEtJUXkyeTJPOUNhLWxOMVhmVV9FOGxfdUF3R19XZ1dXWF8zeXNPUFZjMTVMZkNReHo5OXVsWEhsczE3dFo1ZUpBamVKSWhfeFVmaFU0TGFhUGt0dHQ0?oc=5",
+    "source": "IAPP",
+    "language": "en",
+    "published": "2026-12-02T18:06:59+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-03",
+    "title_es": "Notas del Centro de Gobernanza de IA: Encontrar el camino intermedio",
+    "summary_es": "Notas del AI Governance Center: Encontrar el camino intermedio IAPP"
+  },
+  {
+    "id": "7889c03f5cad",
+    "title": "HKUST, Tsinghua, and NUS Convene 2026 International AI Cooperation and Governance Forum in Hong Kong",
+    "summary": "HKUST, Tsinghua, and NUS Convene 2026 International AI Cooperation and Governance Forum in Hong Kong CASRAI",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNWhnVDctT2lYa1ZMcUR3WEFrTzlSeDRPcTFOMWxXUnJUeE9YTnc5S21UMnhVYzJkY2NtZksyMXM0bWJwLWlrYS1QTkVxbmdSTWNxYkwwOFFFaW95cUxYazdDcDRTaEE1MmRiRFd1YmFSWkhBRUl6VW01cFNULVoxODVMUE1VZC1V?oc=5",
+    "source": "CASRAI",
+    "language": "en",
+    "published": "2026-12-02T17:54:59+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-03",
+    "title_es": "HKUST, Tsinghua y NUS convocan el Foro Internacional de Gobernanza y Cooperación en IA 2026 en Hong Kong",
+    "summary_es": "HKUST, Tsinghua y NUS convocan el Foro Internacional de Gobernanza y Cooperación en IA 2026 en Hong Kong CASRAI"
+  },
+  {
+    "id": "2199e6058f52",
+    "title": "AICPA and CIMA Advance Trust in AI with Appointment of Amy Pawlicki to Lead AI Alignment and Coordination",
+    "summary": "AICPA and CIMA Advance Trust in AI with Appointment of Amy Pawlicki to Lead AI Alignment and Coordination CPA Practice Advisor",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTmN6ZUFjX05xOXBVQTIxZXNOZTF2MHFhVWdueWFOd2ZjOS1Id04xaG9ZRTBGNjBGNmhuWWFIOEd5aGpUY0t1UGNKa1JnWnpKWUhwYW12ZDNfXzRURW1CVEVQTVAzWkExUnUxZk9OM2Q5aEN4aFNGWTZYWXpSaDQxVWRvaURkcFBNSGcxRm5ETlBRMThGWU1xWGl1YTd1MEZtMlNqYy1jSWg2dy05T0plLU5ybno3MnhqUUxyUUF2YVk3VlBnbXJwd2Ryd1hKdlBwMXJ0dzVfbHNXMk05NHd0a0pBYlRUaGVqNkFETWFCenQ?oc=5",
+    "source": "CPA Practice Advisor",
+    "language": "en",
+    "published": "2026-12-02T17:42:01+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-03",
+    "title_es": "AICPA y CIMA aumentan la confianza en la IA con el nombramiento de Amy Pawlicki para liderar la alineación y coordinación de la IA",
+    "summary_es": "AICPA y CIMA aumentan la confianza en la IA con el nombramiento de Amy Pawlicki como asesora líder de prácticas de CPA para la alineación y coordinación de la IA"
+  },
+  {
+    "id": "8d26652831ee",
+    "title": "Newsom plans to fast-track AI safety laws in final weeks in office",
+    "summary": "Newsom plans to fast-track AI safety laws in final weeks in office NBC Bay Area",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdXg4b2hRV2xyWGRqSUF0cWFfX0NtYTlZUFNtSFQzdkZZRXVaMF92akt4aVJzQ3JiYWdCRjBHek91cWY3V2lnSEt1dFpydllpZzFZRUh2NVF3QzlZLWVTRzdXa1UzNWhxQl9pTTh6dFphSUVlY2ZLR3BEejJ5X0lhSlNKQzQ2dWRRa1BDdWlvaDJjZ9IBmgFBVV95cUxOVXI4MEl4M2NKeUpwUWw0eUs4OEVZUnNtODY2b1JramJxYzFqVEdmMTNSLTJSb3dfZ2pMR3FrMkYwN01SS0NpUUJjdHc2SHFNZksxTk5XRXl1V2k5ajFCaC0yaThkclkxdTk3RThoVHZJWXZ2a1lQc2FtYmFsdk9oWTM4c2xteEZlbGdEaWtKbHFjRlNQVTJ4NGt3?oc=5",
+    "source": "NBC Bay Area",
+    "language": "en",
+    "published": "2026-12-02T16:46:46+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-03",
+    "title_es": "Newsom planea acelerar las leyes de seguridad de IA en las últimas semanas de su mandato",
+    "summary_es": "Newsom planea acelerar las leyes de seguridad de IA en sus últimas semanas en el cargo NBC Bay Area"
+  },
+  {
+    "id": "4bb71077598d",
+    "title": "Microsoft signs AI safety pact with US teachers’ unions",
+    "summary": "Microsoft signs AI safety pact with US teachers’ unions Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YRHB4T1A2SWdmUFpEYkxjd1l3Z1E1R3U0b2xHVWNuQ0RxTnh3SEc5WC1UOWpKYnA1dmstX2g0a0pkQWdza2dSMGowdVNSRnN4VWo5RkZ5Qm1uYjlxTHJoMGFjMi0xZ0J0UFFDZjZuMExNV0ZEVlJn?oc=5",
+    "source": "Crypto Briefing",
+    "language": "en",
+    "published": "2026-12-02T16:10:25+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-03",
+    "title_es": "Microsoft firma un pacto de seguridad de la IA con los sindicatos de docentes de EE. UU.",
+    "summary_es": "Microsoft firma un pacto de seguridad de la IA con los sindicatos de docentes de EE. UU. Crypto Briefing"
+  },
+  {
+    "id": "a8b071ed6ce1",
+    "title": "Nobel de Economía Daron Acemoglu advierte riesgos de la IA para el empleo y la democracia",
+    "summary": "Nobel de Economía Daron Acemoglu advierte riesgos de la IA para el empleo y la democracia Nuevo Poder",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ19pMVBjSWNhMFY5c0t5Uk9oUVdjcXY5V3pNbnRyOG41RFltTjM3cWJ4bmpTdF8teXpZZUtxYkhWa3BBb1NTcXAtazFYSVYyaEgtQTlWUHlmWFltTDEyU3ZuT0VZN0ZQWUhfdWJLQ1lSZVVPSnUxOVZFVHh3OGFxQ1Yxb3gzbkhEUGNsOFAtR1B2Q0picEZ4eHU1ckVkWnF4U3lYcUJGSUhuVnQ2ZVp5b2pRS1c4dXM?oc=5",
+    "source": "Nuevo Poder",
+    "language": "es",
+    "published": "2026-12-02T11:32:00+00:00",
+    "feed_name": "Daron Acemoglu (Español)",
+    "thinkers": [
+      "Daron Acemoglu"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-03",
+    "title_es": "Nobel de Economía Daron Acemoglu advierte riesgos de la IA para el empleo y la democracia",
+    "summary_es": "Nobel de Economía Daron Acemoglu advierte riesgos de la IA para el empleo y la democracia Nuevo Poder"
+  },
+  {
     "id": "f07aeccc4dfb",
     "title": "Microsoft AI CEO Warns Against Uncontrolled AI Development",
     "summary": "Microsoft AI CEO Warns Against Uncontrolled AI Development cwibc.co.id",
