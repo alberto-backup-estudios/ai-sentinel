@@ -1,5 +1,334 @@
 [
   {
+    "id": "12a7e1cac5c6",
+    "title": "NY RAISE Act Takes Effect Jan. 1: Who It Covers",
+    "summary": "NY RAISE Act Takes Effect Jan. 1: Who It Covers Best Lawyers",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1gwV1FwQWk4VXpxUGppd3E1aFN0QTVhNjJtZFN2dDA2YnVxTm9TT014VWVoZ1JyVFQ5bjRPQkF3MmZDUWJjYkYyUFE3ZDhudGxQU0xTNmg0WG84TFJMS3ZJVnhHeFV5b0pocTA4djZRaGV5ejlwZDBBVG02c3oxQ3FZc085UFdybFFhU2gzalE2VVE?oc=5",
+    "source": "Best Lawyers",
+    "language": "en",
+    "published": "2026-12-04T20:03:45+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-04",
+    "title_es": "La Ley NY RAISE entra en vigor el 1 de enero: a quién cubre",
+    "summary_es": "La Ley NY RAISE entra en vigor el 1 de enero: a quién cubre Best Lawyers"
+  },
+  {
+    "id": "7e03923c07bf",
+    "title": "Yann LeCun on Self-Supervised Learning and the Mathematical Foundations of Modern Artificial Intelligence",
+    "summary": "Yann LeCun on Self-Supervised Learning and the Mathematical Foundations of Modern Artificial Intelligence Rebellion Research",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdnV2SEt6S3p1YTR4d0dMNnlKeVg3MERHX2t2emxXRlZ1YWV1VHV0UjYyaTVHT3JvS2lNcC03WVFuZkxSU3hHU0VSSVVBMV9hLVlNU1gtTXpPMmVoT2NadmNWaHBSbkpJLVNpaVJIXzBzZnB6UVdia0pHcXFDbXBfX19kVDJ6M281NnY4djR2Y0YySWowSGhSSHJvZ0Ezb1pSSDl1T01rSmJ2SVZROUx5Uk8xdmZvUzJYalJRb0FtWFQzdGRlVG92X2F4R0g3VzdDR013Wndn?oc=5",
+    "source": "Rebellion Research",
+    "language": "en",
+    "published": "2026-12-04T18:40:46+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-04",
+    "title_es": "Yann LeCun sobre el aprendizaje autosupervisado y los fundamentos matemáticos de la inteligencia artificial moderna",
+    "summary_es": "Yann LeCun sobre el aprendizaje autosupervisado y los fundamentos matemáticos de la investigación de la rebelión de la inteligencia artificial moderna"
+  },
+  {
+    "id": "ab0a7a194e37",
+    "title": "European Commission eyes formal EU AI Act enforcement against OpenAI and Anthropic, Bloomberg says",
+    "summary": "European Commission eyes formal EU AI Act enforcement against OpenAI and Anthropic, Bloomberg says MLQ.ai",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdk1MUkl6V1lVQ3dfTGJVYVEtZVc4QjlHVnVZanFCYnNsU0g4RHVWQjJRTDlfa3hpUEpCbVJOSVhGY0hHaEVMUV9RNkFWWkRwZ29teDJmNDN4SjhfZVRMYmE0RmNoSTAyR0owRzF0VFlONEQyQW1ja0ptYWZVMkdTZGh6U1ZKUkJ0N3V3VUZKbWFiWGp0aUxJS01zSE1GQjJiaGhhVmw3eGM1RjRQQnhLWlhVX0toRHd4dkE?oc=5",
+    "source": "MLQ.ai",
+    "language": "en",
+    "published": "2026-12-04T18:31:59+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-04",
+    "title_es": "La Comisión Europea contempla la aplicación formal de la Ley de IA de la UE contra OpenAI y Anthropic, dice Bloomberg",
+    "summary_es": "La Comisión Europea contempla la aplicación formal de la Ley de IA de la UE contra OpenAI y Anthropic, dice Bloomberg MLQ.ai"
+  },
+  {
+    "id": "f4194d29b622",
+    "title": "UK secures latest AI safety pledges from major frontier model developers",
+    "summary": "UK secures latest AI safety pledges from major frontier model developers IAPP",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmxkWjRzT2d4V19TWUwxODdzenptNUVOSm9KcFdmSkU2RUxfb2JVVUFJRk5ZVzdVQUxfN0labGVhNTVmYlF1V3FZUFB6TDE3RlF3QkxYck5WbWlUNTRpYm52NFd0SlhxeUdsX3Q1eHl5T1NNMGFyWHJLdV9tV180X2huRmQ4ZmtZRFczX19hU0s2LWRxZGhUX2paYmg?oc=5",
+    "source": "IAPP",
+    "language": "en",
+    "published": "2026-12-04T18:24:11+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-04",
+    "title_es": "El Reino Unido obtiene los últimos compromisos de seguridad de la IA de los principales desarrolladores de modelos fronterizos",
+    "summary_es": "El Reino Unido obtiene los últimos compromisos de seguridad de la IA de los principales desarrolladores de modelos fronterizos, IAPP"
+  },
+  {
+    "id": "e7e53ad5b90b",
+    "title": "House to Examine AI Safety as States Move to Regulate Technology",
+    "summary": "House to Examine AI Safety as States Move to Regulate Technology Legis1",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Db3F4ODN1WVNTQ3lEWDZKb0FyTUlJQndmdzAyQjloeUpTcE1QR0VERkpmdmNDaE14VWRzanVSem1YWkVrNlA0WUVMMXEtV0hRTTctQzBqaGhVa0VHWTNUc0p5Y1JoLXBmNlE2UV9XYXlnU2wzRC1LOA?oc=5",
+    "source": "Legis1",
+    "language": "en",
+    "published": "2026-12-04T17:46:45+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-04",
+    "title_es": "La Cámara examinará la seguridad de la IA a medida que los estados avanzan para regular la tecnología",
+    "summary_es": "La Cámara examinará la seguridad de la IA a medida que los estados avanzan para regular la tecnología Legis1"
+  },
+  {
+    "id": "21bbf94ad6ab",
+    "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
+    "summary": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’ The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXVCc1VUZEw2eWJabDhxaXMySmRhckExVTBvYm5SZ0MyR2FMcl9wdHJTeWRySVI5LTFOOUp4R3BlSExhdnNFbWxmem02bHJUUlpxWG1FUF9TVGlMOHpBd04wTU1YNTdGSGc5YkxwaXJOWHhyMkR1cnpjMFdGMGFQWE9vX2ZLV1E2eThHTFpkb1NxYVF0cDVuTzZlMmxHel84RmM2TGRzMA?oc=5",
+    "source": "The Guardian",
+    "language": "en",
+    "published": "2026-12-04T16:52:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-04",
+    "title_es": "Los estados de EE.UU. luchan por la seguridad de la IA mientras el gobierno de Trump se niega: “Cuando las cosas van mal, ya es demasiado tarde”",
+    "summary_es": "Los estados de EE.UU. luchan por la seguridad de la IA mientras el gobierno de Trump se niega: “Cuando las cosas van mal, ya es demasiado tarde” The Guardian"
+  },
+  {
+    "id": "7d930b2f4e2d",
+    "title": "La cumbre de Shenzhen y la pulseada por la gobernanza de la IA",
+    "summary": "La cumbre de Shenzhen y la pulseada por la gobernanza de la IA DangDai",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV3dUWEhrajFVRWh5N3hkMFB0b0hMLTJnSXliRFFRWVhnbjNhNWNoOVR3bC05VjE5QkJmYmRMZUFBcVFqbFZxbEVYUmpqelpDLWRvLVU2U1ZqN0ZRXzNldnROQUJ3M1JtWFBFQlpZdzVpQ0RxZGJiVFJsV2RWYUktTjgyQmE2ZkE2c2d0bFVwYkVYLVBvQi1naEhB?oc=5",
+    "source": "DangDai",
+    "language": "es",
+    "published": "2026-12-04T15:48:03+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-04",
+    "title_es": "La cumbre de Shenzhen y la pulseada por la gobernanza de la IA",
+    "summary_es": "La cumbre de Shenzhen y la pulseada por la gobernanza de la IA DangDai"
+  },
+  {
+    "id": "1f25f9bfb549",
+    "title": "AI Governance Doesn’t End at Go-Live: The Evidence Health Systems Should Keep",
+    "summary": "AI Governance Doesn’t End at Go-Live: The Evidence Health Systems Should Keep Healthcare IT Today",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbUVyUzNVWkdPSDhjUTQ2c2ttT3ppUTJNMlVCTkE3NUFwYVZJLUZMM25GQ2RpM2NPdkhkZ2Q5ZVFKQ2dXdU80dF9EMno0ZjlqVmFxaS02ZlV5U3RpYmxVUXlFaDNSXzFfbnRja3VjRGpvb2tsT1dUa2N2aVhhY09SY2Znd3pGYXhiRHlJZ2hlaU0yQU80dERuN1N1WV90SmxNaE1mSnZVNm5sQXRkRk1ITllVaWNkZkJhNjBZNlFB?oc=5",
+    "source": "Healthcare IT Today",
+    "language": "en",
+    "published": "2026-12-04T15:34:54+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-04",
+    "title_es": "La gobernanza de la IA no termina con la puesta en funcionamiento: la evidencia que los sistemas de salud deben conservar",
+    "summary_es": "La gobernanza de la IA no termina con la puesta en marcha: la evidencia Los sistemas de salud deberían mantener la TI sanitaria hoy"
+  },
+  {
+    "id": "5785506e34fa",
+    "title": "My AGI safety research: 2026 review, ’27 plans",
+    "summary": "Previous: 2025 , 2024 , 2022 “Our greatest fear should not be of failure, but of succeeding at something that doesn't really matter.” – attributed to DL Moody JASON: “We can get mythical animals? Maybe I’ll get a [robustly positive AI x-risk intervention].” ELEANOR: “[Robustly positive AI x-risk interventions] are real.” JASON: “That’s the spiri...",
+    "link": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
+    "source": "Alignment Forum (Técnico)",
+    "language": "en",
+    "published": "2026-12-04T15:11:24+00:00",
+    "feed_name": "Alignment Forum (Técnico)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-04",
+    "title_es": "Mi investigación de seguridad de AGI: revisión de 2026, planes del 27",
+    "summary_es": "Anterior: 2025, 2024, 2022 “Nuestro mayor temor no debería ser el fracaso, sino el éxito en algo que realmente no importa”. – atribuido a DL Moody JASON: \"¿Podemos conseguir animales míticos? Tal vez obtenga una [intervención de riesgo x de IA rotundamente positiva]\". ELEANOR: “[Las intervenciones de riesgo x de IA rotundamente positivas] son ​​reales”. JASON: “Ese es el espíritu..."
+  },
+  {
+    "id": "c91fd70f1765",
+    "title": "Francisco Guzmán, presidente de la ACTI: “Necesitamos una ley de inteligencia artificial que sea pro crecimiento y pro empleo”",
+    "summary": "Francisco Guzmán, presidente de la ACTI: “Necesitamos una ley de inteligencia artificial que sea pro crecimiento y pro empleo” Diario Financiero",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLXNRM3NGbkUzSUszV2s0Yk4yZUZWNEMyZDNZT1RZTjAydnhhVjB6NWhJd3k2eTZ5QzJqQmpMZExPaDZaWUZvVzNudHVQdUloLVhjbzM2VGU3T28xOTdTc3JTaWlVeVExNmVMV25tdXYxdkRIdDFTU2E0TUVkRGF3aElDY3VjSkVFLTZoU2VvTWtRQTlCNVFNZUF3a21tY0pCX3c?oc=5",
+    "source": "Diario Financiero",
+    "language": "es",
+    "published": "2026-12-04T14:19:00+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "sociedad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-04",
+    "title_es": "Francisco Guzmán, presidente de la ACTI: “Necesitamos una ley de inteligencia artificial que sea pro crecimiento y pro empleo”",
+    "summary_es": "Francisco Guzmán, presidente de la ACTI: “Necesitamos una ley de inteligencia artificial que sea pro crecimiento y pro empleo” Diario Financiero"
+  },
+  {
+    "id": "5fedee2554d5",
+    "title": "AI safety: King Charles III brings tech leaders together to address risks",
+    "summary": "AI safety: King Charles III brings tech leaders together to address risks The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNl95amp4RXliLVRoNWhLVzZ1X013bW1VTU9JZi1kMGMyLWR1b3Y1WmdIdldzbkJzWEN5WDFBN0tlUVh5blVITDNiU1NPdDU3U09UNVlIUTFGNnBzcUh0TkpzdDExcGdFYmlINTh1UkxLLVRmaTBfbmlTZjVTZ2JNdGNxSkxhVGNlcXBrRzI4VHNzRzh5ajJGdklNM1g5Q2lJMTlyVC1KdHRtWVVfR0ZHa2RQaEdCYVA4b09fNXpCX21iLTdFSmtJVFFjVXlIZEM3SEdXSjFoRUFaR1XSAeABQVVfeXFMTUhLRUx4REZoMEtIMWR3SGxQaXNJZXpnMEZJSGJQQkZIcmx0THNwMWJDeVlmbWVaMlhVUFpiTDhYV3JRS2dKdXVhUFBHRUVZaHBLODFoaFJJVWNVMkFxVVlZSzBYUzQ4T3BYWHFrMmlfNk50VUpPYlN0bFlFclc4YWRBY1VHTlFmZno2TVQyNXo4V0lwd3NhNEpIdzFPWFNGdUpabmZOT1hIeHlseS10SG5TYVpCN2tZaXhacmF6N2x1ZDgzNDBmQTBXZjQ4U0JRWHRTU09iV0k5STZuUUVvTlQ?oc=5",
+    "source": "The Times of India",
+    "language": "en",
+    "published": "2026-12-04T13:54:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-04",
+    "title_es": "Seguridad de la IA: el rey Carlos III reúne a los líderes tecnológicos para abordar los riesgos",
+    "summary_es": "Seguridad de la IA: el rey Carlos III reúne a los líderes tecnológicos para abordar los riesgos The Times of India"
+  },
+  {
+    "id": "eadfd3116021",
+    "title": "Higgsfield y World Labs: video IA que mezcla lo real",
+    "summary": "Higgsfield y World Labs: video IA que mezcla lo real El Ecosistema Startup",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeHdsRVlPWGRkeEZhc2FUNEQ3MElMa2RoZTFJOHZkYm9ORFkxTmh2NzdlZFZ4cEY1QW9QMXhlZW1zUmZYT01VaTFjN1JQcElFZVhaeVFCa3Rwd0lNb1ZNckFkemFKcnNDNm9vRWJ3LTZhcDFfdHhrcVYtanpPT2U0MnJmMDM4OFYzOWc?oc=5",
+    "source": "El Ecosistema Startup",
+    "language": "es",
+    "published": "2026-12-04T12:09:24+00:00",
+    "feed_name": "Fei-Fei Li (Español)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-04",
+    "title_es": "Higgsfield y World Labs: video IA que mezcla lo real",
+    "summary_es": "Higgsfield y World Labs: video IA que mezcla lo real El Ecosistema Startup"
+  },
+  {
+    "id": "da76fe48f401",
+    "title": "Wealth Management AI Is Universal. Governance Is Not.",
+    "summary": "Wealth Management AI Is Universal. Governance Is Not. The Futurum Group",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRTYzc2tDaUVCUXhfQWhSZ0lNVlV5WDd2VW5CX3pGMWpNRFV0NzVsT3hhSC1ScDVyeFJnYTg0Y0dKeXNoeUlKbnRJbHF0Z1ZnaWlxUXVOODh4S0NndVA2SDRYczc2SGliTjJqMzVGTkJXbWVoN3FsbEx4cUNYVzBYektrdnFCdWRnOW1xdy14TQ?oc=5",
+    "source": "The Futurum Group",
+    "language": "en",
+    "published": "2026-12-04T12:09:19+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-04",
+    "title_es": "La IA de gestión patrimonial es universal. La gobernanza no lo es.",
+    "summary_es": "La IA de gestión patrimonial es universal. La gobernanza no lo es. El grupo Futurum"
+  },
+  {
+    "id": "0ad4864ac1fe",
+    "title": "AI Chips Update - Enhancing AI Safety: ALICE and NVIDIA Collaborate on Datasets",
+    "summary": "AI Chips Update - Enhancing AI Safety: ALICE and NVIDIA Collaborate on Datasets Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOEVUbGtCMjZqLVlqaEJtalc5dzV6bnNkS3FmZTJmNTB3S2MtekRIOTJEZkZLdXdmYVNBSVBoS2pjZW1WaWtHQzV5b2MzaWotc2ZIeDVpSEhrblhhcmpqdnY5NVp4SUowNzdON295c0xnSGNzWG5xYXZaNUZ6ZW1hXzlGdjFiYTkxaUFwakhuSlZGTkZ2S2c0?oc=5",
+    "source": "Yahoo Finance",
+    "language": "en",
+    "published": "2026-12-04T11:40:26+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-04",
+    "title_es": "Actualización de chips de IA: mejora de la seguridad de la IA: ALICE y NVIDIA colaboran en conjuntos de datos",
+    "summary_es": "Actualización de chips de IA: mejora de la seguridad de la IA: ALICE y NVIDIA colaboran en conjuntos de datos Yahoo Finanzas"
+  },
+  {
+    "id": "89de0c4477e8",
+    "title": "Novedades sobre chips de IA: mejora de la seguridad de la IA: ALICE y NVIDIA colaboran en la creación de conjuntos de datos",
+    "summary": "Novedades sobre chips de IA: mejora de la seguridad de la IA: ALICE y NVIDIA colaboran en la creación de conjuntos de datos Simply Wall St",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUHloNnhvZThvSmoxakZfTVpHTU0wSlVuckJjSlotMHdsV2xvMkRBamlVMTZINngwZ3JwOWFTOVFTcnBtQlhhVll5M3ZYclpmTXIxN3pSNGRlUlZzbWJBcTVLUUZ1aVFmWndDNEg5YUlyRkRqVm1qSzFHLXJlbmVaUVhkVUxRcWQxZm5tUnA2OUpMcGhzaTktSDF1VlVGRDdkRzlkc3E2a2FINDRrWHVpOHFCd3ZDcGNNeHdsSjFrMHI0Wlg2YjFWX2l0T0VGMDktdTRV0gHTAUFVX3lxTE5QeWg2eG9lOG9KajFqRl9NWkdNTTBKVW5yQmNKWi0wd2xXbG8yREFqaVUxNkg2eDBncnA5YVM5UVNycG1CWGFWWXkzdlhyWmZNcjE3elI0ZGVSVnNtYkFxNUtRRnVpUWZad0M0SDlhSXJGRGpWbWpLMUctcmVuZVpRWGRVTFFxZDFmbm1ScDY5SkxwaHNpOS1IMXVWVUZEN2RHOWRzcTZrYUg0NGtYdWk4cUJ3dkNwY014d2xKMWswcjRaWDZiMVZfaXRPRUYwOS11NFU?oc=5",
+    "source": "Simply Wall St",
+    "language": "es",
+    "published": "2026-12-04T11:10:25+00:00",
+    "feed_name": "Seguridad y Riesgo Existencial (Español)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-04",
+    "title_es": "Novedades sobre chips de IA: mejora de la seguridad de la IA: ALICE y NVIDIA colaboran en la creación de conjuntos de datos",
+    "summary_es": "Novedades sobre chips de IA: mejora de la seguridad de la IA: ALICE y NVIDIA colaboran en la creación de conjuntos de datos Simply Wall St"
+  },
+  {
+    "id": "68e4808c4c62",
+    "title": "High risk or play on? How smart stadium AI is classified under the EU AI Act",
+    "summary": "High risk or play on? How smart stadium AI is classified under the EU AI Act LawInSport",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSC1mMWZnaU8tYlJEME1KWjFIUURuLV96SmVKOWZQRGJqMnpOMjJiNy1tZFdBQ3dpcl9oLWpoRVdVT3ZDcVN5RmdpSmMtUXZma2JIUjRJZ2NkdEhuOWJjeHpOTW12dV9NOXVkTVVnQWRNWXpKT0QzcE54UTM4bEUyOFFYMjlfV29TNkdWOExhd214dG1BNlF6X2VQR2tTZWExUFVJeS1tSDJIaFV6QlV2YzNZOW8?oc=5",
+    "source": "LawInSport",
+    "language": "en",
+    "published": "2026-12-04T10:25:29+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-04",
+    "title_es": "¿Alto riesgo o seguir jugando? Cómo se clasifica la IA de estadios inteligentes según la Ley de IA de la UE",
+    "summary_es": "¿Alto riesgo o seguir jugando? Cómo se clasifica la IA de estadios inteligentes según la Ley de IA de la UE LawInSport"
+  },
+  {
+    "id": "18fa6450452d",
+    "title": "Egypt joins Africa AI Academy 2026 to advance responsible AI governance",
+    "summary": "Egypt joins Africa AI Academy 2026 to advance responsible AI governance Tech Review Africa",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0lWRHhGdjBValRVN1A0WEVlZkVic09McWRXcm0tTWZENXFzS1RhQ0NaLTBwTWdmRTh0UHVjbElBVWRxRWFxX2EwNVk2cjQyN0tjRDdWcUViVWJ3UVNLdzJ4OFEwNE93Z19tZTk0QjFDLVNpTEhzeDF2cFlUSXY1Q3dZbHJXWmR1OFZtNWo1bVQ2X1F0akRIeDNCNXQwNkpxRzRGUVhja0U1cmtnT2RF?oc=5",
+    "source": "Tech Review Africa",
+    "language": "en",
+    "published": "2026-12-04T09:59:08+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-04",
+    "title_es": "Egipto se une a la Academia Africana de IA 2026 para promover la gobernanza responsable de la IA",
+    "summary_es": "Egipto se une a Africa AI Academy 2026 para promover la gobernanza responsable de la IA Tech Review Africa"
+  },
+  {
+    "id": "495ce98eecdf",
+    "title": "IP26131 | Military AI Governance: One UN Forum to Rule It All? - S. Rajaratnam School of International Studies (RSIS)",
+    "summary": "IP26131 | Military AI Governance: One UN Forum to Rule It All? S. Rajaratnam School of International Studies (RSIS)",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnNmTFNVaGgwOTgwQXkzYjUwT0UweHIwYjhoSlBFSVFDM1hWbXh2SVY1c25Kckp4anpJTXB6RkU4Q25HV1U5UUV0cVJlT2ZfVHh0Vm5iTC1xbTlmYkl4VjBQX1doaDY1NUE3OTRTcjJZOElLNDVLeUpPeTRZZXN3TE93bXRPM3dPeWJYVU5raDR1RmRzWXloS0pta1Bxakw4M21v?oc=5",
+    "source": "AI Governance & Policy (Global)",
+    "language": "en",
+    "published": "2026-12-04T09:09:02+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-04",
+    "title_es": "IP26131 | Gobernanza militar de la IA: ¿un foro de la ONU para gobernarlo todo? - Escuela de Estudios Internacionales S. Rajaratnam (RSIS)",
+    "summary_es": "IP26131 | Gobernanza militar de la IA: ¿un foro de la ONU para gobernarlo todo? Escuela de Estudios Internacionales S. Rajaratnam (RSIS)"
+  },
+  {
     "id": "31a046fc7299",
     "title": "El Nikkei cae un 2,7 % por las dudas sobre la seguridad de la IA y las preguntas a Huang",
     "summary": "El Nikkei cae un 2,7 % por las dudas sobre la seguridad de la IA y las preguntas a Huang ABC",
