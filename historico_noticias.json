@@ -1,5 +1,192 @@
 [
   {
+    "id": "513d396c05f7",
+    "title": "Bipartisan House proposal looks to create frontier AI safety requirements",
+    "summary": "Bipartisan House proposal looks to create frontier AI safety requirements Nextgov/FCW",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZmFiNEpGTnZUdUtmWERMckdHdkV5aFlFMjBRdGRPblhLZXc1UW9rcTdIdTVxWkpsMEdtSnFfVDFWZ2ZvdndEaUE0cG5XTmhKcjJjSlZXU244d05NUjNlTkRsYmo0T2ZJa0ctcEtqY0VXam0wQUpvSkpUTmsyTGh2a1BybDFja1VUUlhMN1ZWMG1oNXVETnlIc3hhYkxydi1zVXNjSXdmQlp6YkhKR0tyMWxTSlg0cWxBLXo3VkJWN05yR0FRUDA0TERMYld5OWc?oc=5",
+    "source": "Nextgov/FCW",
+    "language": "en",
+    "published": "2026-12-04T22:52:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-05",
+    "title_es": "La propuesta bipartidista de la Cámara busca crear requisitos de seguridad fronterizos para la IA",
+    "summary_es": "La propuesta bipartidista de la Cámara busca crear requisitos de seguridad fronterizos para la IA Nextgov/FCW"
+  },
+  {
+    "id": "f025bb4b3134",
+    "title": "Un enfoque basado en datos para la gobernanza de la IA",
+    "summary": "Un enfoque basado en datos para la gobernanza de la IA Databricks",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QZklvLTVPTm1GcmliZTJGMExuVm5lZ05sR0hjZWM4Ym1PMTY3Wm8xMVNrdk8zREZGTVYyWEwxZ01pc3NENG9ZdlAtQ2U3Y1ZkcS02cmdZYkp1MlpiRnFWellhd3ZjbnlJUi1EaHFBTXdJMEhabVl6Uw?oc=5",
+    "source": "Databricks",
+    "language": "es",
+    "published": "2026-12-04T22:28:45+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-05",
+    "title_es": "Un enfoque basado en datos para la gobernanza de la IA",
+    "summary_es": "Un enfoque basado en datos para la gobernanza de la IA Databricks"
+  },
+  {
+    "id": "582f73efca95",
+    "title": "OpenAI y Apollo Research: disputa por la seguridad de la IA",
+    "summary": "OpenAI y Apollo Research: disputa por la seguridad de la IA KarloBag.eu",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVFfSW9PM1RXY3pzUms2MTdGbWRORTlzTmN5cHZYWWlDczZmZXZ2dGV0dFNna2h3UUF4OVZpSXJOUjZJc0hHQzBoNmFsUjBnZGFtNXI1ODVnbmtYdERMU2RxX2R5cDc0NURnamVjWlROYlFxMElROUgzSnNsVXVaY1dNdm5UdnJIWmt1Wmd5NkZrMHcteEh3OXVHSkV1aUhJMDBrTzlfRmU5RFNIWV90LTdndmxyZjFodE9EVWRn?oc=5",
+    "source": "KarloBag.eu",
+    "language": "es",
+    "published": "2026-12-04T22:25:14+00:00",
+    "feed_name": "Seguridad y Riesgo Existencial (Español)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-05",
+    "title_es": "OpenAI y Apollo Research: disputa por la seguridad de la IA",
+    "summary_es": "OpenAI y Apollo Research: disputa por la seguridad de la IA KarloBag.eu"
+  },
+  {
+    "id": "bc5b407673f0",
+    "title": "KBWP: P&C Insurance Stocks Offer AI Safety, Relative Strength, And Value",
+    "summary": "KBWP: P&C Insurance Stocks Offer AI Safety, Relative Strength, And Value Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHAzdlNhZ3BXZDdlckw5UU56RzcxRzJISnJNbXE2b2RmRTBiQS1yZWRqcGdPUnFJVWc0ODZUTk1fQUY5QWJVeHlTS0VQdHBWZ1NSblhTR05sMnctbTRXNGpxQVZpYjRBWkF1d3JfT0Q5bWNTY1lfQzlGTG5sWmZnS1lGRnpqQVJJQmR1Ti1vT3pSV0gyTzlYV3hxT3dhdndweUx2Nkk0blpPNHAzcjRJeHJrMUM?oc=5",
+    "source": "Seeking Alpha",
+    "language": "en",
+    "published": "2026-12-04T22:21:33+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-05",
+    "title_es": "KBWP: Las acciones de seguros generales ofrecen seguridad, solidez relativa y valor de la IA",
+    "summary_es": "KBWP: Las acciones de seguros generales ofrecen seguridad de IA, solidez relativa y alfa de búsqueda de valor"
+  },
+  {
+    "id": "099ba95aabd9",
+    "title": "What Chairing the Space Force Association Taught Me About AI Governance That Most Boardrooms Miss",
+    "summary": "What Chairing the Space Force Association Taught Me About AI Governance That Most Boardrooms Miss Entrepreneur",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb0Z2a0pLbTlOcjEyWFdyd28tZzc4ekd6b0NvUVdISDlDRy1JX2hKd2czQnJBTDNNWjh1T3pLTHkxYmkyeGxaRDliaENiVE5kLXRnUng3cndMak5lT1dtNTdJTklPVFFGR1dNcjNacUlVNWhaOEF5QnN3aDJVdUo1TVdZVFdOVEM1dDNHYUYzRjgxZUEwazZkUDFjN1lEM2c5bVpUZ0JWNEpzb0psSzdmZXJkV2pvRUlISXBhMmpRZ0xfYVV5TEVIVXNObjVLTUJWM2FLVVYzVQ?oc=5",
+    "source": "Entrepreneur",
+    "language": "en",
+    "published": "2026-12-04T21:00:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-05",
+    "title_es": "Lo que me enseñó la presidencia de la Asociación de la Fuerza Espacial sobre la gobernanza de la IA y que la mayoría de las salas de juntas pasan por alto",
+    "summary_es": "Lo que me enseñó la presidencia de la Asociación de la Fuerza Espacial sobre la gobernanza de la IA y que la mayoría de las salas de juntas pasan por alto"
+  },
+  {
+    "id": "44d829e16e16",
+    "title": "Yann LeCun, Co-Founder of AMI Labs [AI Founders Masterclass 2026 Session 5]｜Radical Talks",
+    "summary": "Yann LeCun, Co-Founder of AMI Labs [AI Founders Masterclass 2026 Session 5]｜Radical Talks finance.biggo.com",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lTXpDVUxjSkthZEkwaHZHZElzWEgyNmFBSVZka2FQOEJSaDlpV0xYRVU0VkQ3TVZVZnp5MVNJMHp0YjBNV1R0a1FyRDJvUUs0R3paaG12S2J6YU5YZS00?oc=5",
+    "source": "finance.biggo.com",
+    "language": "en",
+    "published": "2026-12-04T20:57:18+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-05",
+    "title_es": "Yann LeCun, cofundador de AMI Labs [Clase magistral para fundadores de IA 2026, sesión 5]｜Radical Talks",
+    "summary_es": "Yann LeCun, cofundador de AMI Labs [Clase magistral para fundadores de IA 2026, sesión 5]｜Radical Talks Finance.biggo.com"
+  },
+  {
+    "id": "d401884ba1ec",
+    "title": "Sen. Schiff Introduces Major AI Safety Package to Place Guardrails on Frontier Development - Benton Institute for Broadband & Society",
+    "summary": "Sen. Schiff Introduces Major AI Safety Package to Place Guardrails on Frontier Development Benton Institute for Broadband & Society",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLUlyT2tfV0xWcFlCbW84VUpRRFc4Z2J4dlE0SXdUSXBKTS1mTEpaallhdC1oQzlLbU50dXV5QWh0elV4dEFoMzlVaTJ6d1UxUEllVUJyNks4dDNWaWxFWXMtQzBtYnp2cUVaVk5MQ2FBMGNxTVFtMjlRNS1qa2t3THZMQlowS3U1dnkyRjR4WHlma01IMUxKUm0zV2FZUVpCWnVMZFNBS3FKR3FtZHhkclc2Rmx6MW8?oc=5",
+    "source": "AI Safety & Alignment (Global)",
+    "language": "en",
+    "published": "2026-12-04T19:40:56+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "sociedad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-05",
+    "title_es": "El senador Schiff presenta un importante paquete de seguridad de IA para colocar barandillas en el desarrollo fronterizo - Benton Institute for Broadband & Society",
+    "summary_es": "El senador Schiff presenta un importante paquete de seguridad de IA para colocar barandillas en el desarrollo fronterizo Benton Institute for Broadband & Society"
+  },
+  {
+    "id": "45ca1172e9af",
+    "title": "Propone Bill Gates siete medidas para regular IA",
+    "summary": "Propone Bill Gates siete medidas para regular IA Pulso Diario San Luis",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUM4bEF3elRSYmlBdmttMjh3Y2tYWWtQeWc1M3hTNE5zNjhibzNxTWZSb0xVX3UyWnltZzlJZXZhRGVWbkJWTmxCS3oyVnhJZDd3S25IcjROdmNLX2lYaDZsczlWS1M3WjAydmRDUUIxRl91ci1aZVZGR0JEY2FJdi1WOEZqNEkteFplUlp30gGTAUFVX3lxTFAzeGZUTW9adDVVeUxUT0N1ZkJBbTNkTnhnRmZFWUFlcnJYMGViUC02QWFDTWxHbHpuQ0xNYUlmUnBoQzl1TF9IMzJFeHVsUWR4Z0tFZVhPZFBsVUVudDZMQ0NGOEY0RjlxRmgtckVXVGZGWE14cmF1OVZSMG81TFdDTVRfOEtuS18tMVNQTy1iWjQyMA?oc=5",
+    "source": "Pulso Diario San Luis",
+    "language": "es",
+    "published": "2026-12-04T19:28:00+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-05",
+    "title_es": "Propone Bill Gates siete medidas para regular IA",
+    "summary_es": "Propone Bill Gates siete medidas para regular IA Pulso Diario San Luis"
+  },
+  {
+    "id": "fd1b0727fd8a",
+    "title": "What Yann LeCun Told Rebellion Research in 2020 Before the Generative AI Revolution",
+    "summary": "What Yann LeCun Told Rebellion Research in 2020 Before the Generative AI Revolution Rebellion Research",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORUg0a040TVF3UFFYdXlHQm93SmxvVGlRWjd3Wm80YVhUaUlkUVlSZ0FralRrLU0zMWlDZFlib1VLVXJQMzg2SWx1UEpwNVRFT25LdWwyUklLUEdHZHJCa2F6eE9rcmhZUjUybnl4YmRIeURiTXNHZG9aTDZOeTh0UjBmalp0WmJnVU16N3htQWcxb1RyNmNJb2NuNEx1cVN2LXRmdzBGMWJOM1ZfcVpjMVFUX0ZnRDJo?oc=5",
+    "source": "Rebellion Research",
+    "language": "en",
+    "published": "2026-12-04T18:55:46+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-05",
+    "title_es": "Lo que Yann LeCun le dijo a Rebellion Research en 2020 antes de la revolución de la IA generativa",
+    "summary_es": "Lo que Yann LeCun le dijo a Rebellion Research en 2020 antes de la revolución de la IA generativa Rebellion Research"
+  },
+  {
+    "id": "32d51a927eb9",
+    "title": "Microsoft’s AI Chief Calls Anthropic’s Welfare Policies ‘Dangerous’",
+    "summary": "Microsoft’s AI Chief Calls Anthropic’s Welfare Policies ‘Dangerous’ Yahoo Tech",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVU9OUG9QeTA1Y293MEtveWJ4X3RCUUlBUE1kUWg1ZG4tXzlfTXV2azhYclBmQzdKS0dKZTZaMWVSclJJREk4bjBpTnFuM19wR1BNeTlyQ19BYlNoWVVMLWpxVVRweTQ3by0xdVdfTmhVYnFzMlBvT1Fkc0NpQzlRbTZiRVVNZmVObjZJYnhNUndLZjNRR0E?oc=5",
+    "source": "Yahoo Tech",
+    "language": "en",
+    "published": "2026-12-03T18:52:28+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-05",
+    "title_es": "El jefe de inteligencia artificial de Microsoft califica las políticas de bienestar de Anthropic como “peligrosas”",
+    "summary_es": "El jefe de inteligencia artificial de Microsoft califica las políticas de bienestar social de Anthropic como \"peligrosas\" Yahoo Tech"
+  },
+  {
     "id": "12a7e1cac5c6",
     "title": "NY RAISE Act Takes Effect Jan. 1: Who It Covers",
     "summary": "NY RAISE Act Takes Effect Jan. 1: Who It Covers Best Lawyers",
