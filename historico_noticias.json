@@ -1,5 +1,41 @@
 [
   {
+    "id": "d644dd850e2c",
+    "title": "China, la gobernanza de la IA y la pulseada de siempre",
+    "summary": "China, la gobernanza de la IA y la pulseada de siempre Periódico 26",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY0VMMDktMll0WjJwdnQtUktheTBnbWpVaHBvalVQT3B0dEZCa19Gejhab3pOTFpmaldMcnE0cDY1cXBFVllMaHl5NlRHY3FBejY2RS1RYjdnR25GazIyby0yS2FsbzdQMERDTzVhZnh6NHVmdUhyYXBxS0UyYjdzV2JQb1FlRnRoZHRiTklTeW1XY2xLTzE3UWtZOUdhMWZVV2JDZGpCZG5xUQ?oc=5",
+    "source": "Periódico 26",
+    "language": "es",
+    "published": "2026-12-05T17:00:37+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-05",
+    "title_es": "China, la gobernanza de la IA y la pulseada de siempre",
+    "summary_es": "China, la gobernanza de la IA y la pulseada de siempre Periódico 26"
+  },
+  {
+    "id": "a36578ac3d69",
+    "title": "Put Women at the Center of Global AI Governance",
+    "summary": "Put Women at the Center of Global AI Governance Foreign Policy in Focus",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oSUdtT1lKM05sNG5ncmdlZW1Ibl91NHpxSUYyMWJZaUpMZ3RyVTZaNzFfTU5uZHMyZVpXVmNUY2ZBc2RlbEhkdmhOMENpVVFSRzZLSm50Slo5cFpqVi1YcDdZTnNoUFpRMmZkeUNZQWFzQ3M?oc=5",
+    "source": "Foreign Policy in Focus",
+    "language": "en",
+    "published": "2026-12-05T14:50:18+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-05",
+    "title_es": "Ponga a las mujeres en el centro de la gobernanza global de la IA",
+    "summary_es": "Poner a las mujeres en el centro de la política exterior de gobernanza global de la IA en el punto de mira"
+  },
+  {
     "id": "513d396c05f7",
     "title": "Bipartisan House proposal looks to create frontier AI safety requirements",
     "summary": "Bipartisan House proposal looks to create frontier AI safety requirements Nextgov/FCW",
@@ -165,6 +201,42 @@
     "date_added": "2026-12-05",
     "title_es": "Lo que Yann LeCun le dijo a Rebellion Research en 2020 antes de la revolución de la IA generativa",
     "summary_es": "Lo que Yann LeCun le dijo a Rebellion Research en 2020 antes de la revolución de la IA generativa Rebellion Research"
+  },
+  {
+    "id": "9805205eae4e",
+    "title": "UN chief urges talks on global AI safety framework, warns of historic shift in power",
+    "summary": "UN chief urges talks on global AI safety framework, warns of historic shift in power Welcome to the United Nations",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdXByR25GZ01tSVFqZENMdkpxWlVyTHZvU1dTeXh3bU1QVDFESTJ0N1ZFb1k3UV80aEc3TnVKZ2I5TnlITmRlNVNUQ0wzSzRZa0x0eVRKSVZTaWZadnhRbmZEU3F5a2F0MWt3bGRaZlZBSzlkX1dVTGpNcENKQnBxUWNXRWRZNWZXa3NpbGZCVmppMDEyOEtsZFFpeVg2d01KQ255d2Jvd29hU3F1Q2c?oc=5",
+    "source": "Welcome to the United Nations",
+    "language": "en",
+    "published": "2026-12-04T14:04:37+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-05",
+    "title_es": "El jefe de la ONU insta a conversaciones sobre el marco global de seguridad de la IA y advierte sobre un cambio histórico en el poder",
+    "summary_es": "El jefe de la ONU insta a conversaciones sobre el marco global de seguridad de la IA y advierte sobre un cambio histórico en el poder Bienvenido a las Naciones Unidas"
+  },
+  {
+    "id": "eb397b22b1e0",
+    "title": "Good Governance Speeds Up AI Maturity",
+    "summary": "Good Governance Speeds Up AI Maturity Boston Consulting Group",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSFNqOGFXbjczVlQ3eWpHOUJmdWlGUlRBdUdwd0ZBTU1hdUdGc3RYMU5LZG90bVFIVHFxWGM4c0tpUGNnLWRyTEs1RGgteFVWTElVZEd5Z1l1OWt3VHVfNFVlbzdMN3Y3N1ktVmUzZlZwUmVERllTYVZGamNXaE5xT1pJNA?oc=5",
+    "source": "Boston Consulting Group",
+    "language": "en",
+    "published": "2026-12-04T05:25:59+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-05",
+    "title_es": "La buena gobernanza acelera la madurez de la IA",
+    "summary_es": "La buena gobernanza acelera la madurez de la IA Boston Consulting Group"
   },
   {
     "id": "32d51a927eb9",
