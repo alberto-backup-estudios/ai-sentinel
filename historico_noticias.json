@@ -1,5 +1,97 @@
 [
   {
+    "id": "e9835ab4d76e",
+    "title": "UC Berkeley’s Simons Institute announces two AI safety and alignment postdoctoral fellowships",
+    "summary": "UC Berkeley’s Simons Institute announces two AI safety and alignment postdoctoral fellowships Digg",
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5WX3JWSmI2UGtTbXY1ZkdwNGpuQ1ZudnZTUmxxUUFITGoydVBFTUN5THNvV3VfQ0swdXcwS3czbjdCZw?oc=5",
+    "source": "Digg",
+    "language": "en",
+    "published": "2026-12-06T14:34:38+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-06",
+    "title_es": "El Instituto Simons de UC Berkeley anuncia dos becas postdoctorales de alineación y seguridad de la IA",
+    "summary_es": "El Instituto Simons de UC Berkeley anuncia dos becas postdoctorales de alineación y seguridad de IA Digg"
+  },
+  {
+    "id": "da68141b8b53",
+    "title": "AI Governance is the New Moat for Enterprises: Snowflake CEO",
+    "summary": "AI Governance is the New Moat for Enterprises: Snowflake CEO Rediff MoneyWiz",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY1lvNUNmWjdKc25JMDAwTGloQURhdGxFRGVIdXVQOEc2d0drRzN6eFl4Y0k4bVZUVTlNQlFVcUcwNldBaEt1dm9fdGxva2xORUlZVFpzTGUzQU1DQTcxLTFfVk41TU5JVi1CcDduU3BLRzBWOVFMczNXREE4dE1CYjBwREFUNXo0X0tMZ1o3bjNKdEJ3b1JZY2dOVWdsQ3lvRmh2bUtxczNtaEs1SWlpUtIBtgFBVV95cUxNckdHSmFDcTRURVN2S05xdURkbzJQOHdFYmtnUGY4U0lwRFZOLUlOdTVpanI4YkRNY25mRTFHNFRoS3AyTFdsU2NXeFhsczZWME0wbTZwZmE1UENETWpxOGZtU1d3eFRaMlR2UGJpRDEwU0I4QlhjVmNLWXBrUTlDX1pqY1ZvczM1c1dQR3Q4WjA0cDNOWnYxVjcwczhXTklNaXNHQ1VTZzZ1bHVLaEdJcnNDZWlZUQ?oc=5",
+    "source": "Rediff MoneyWiz",
+    "language": "en",
+    "published": "2026-12-06T11:29:57+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-06",
+    "title_es": "La gobernanza de la IA es el nuevo foso para las empresas: CEO de Snowflake",
+    "summary_es": "La gobernanza de la IA es el nuevo foso para las empresas: Rediff MoneyWiz, director ejecutivo de Snowflake"
+  },
+  {
+    "id": "284658e2a021",
+    "title": "Snowflake CEO Predicts AI Governance Will Be Enterprises' Real Moat",
+    "summary": "Snowflake CEO Predicts AI Governance Will Be Enterprises' Real Moat Rediff.com",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOWVPT0I2UExzX29SOW11eTJMdGg0b2dmY2M1UjZGb05qTW9ZemJWZTRicWNISGtVTW1aNXdtN1hzb3ROdFNYS1NaSzVONTl0NGx6U0lIeGRIa3FkUTRmVC0yWjc0bHZUUzVId1lZSHI3XzhfTWdySUlMOTIxWEpmQjZBemkyMV9UN21CZHBoTUNKcnEtNFB5TF9ZQ1ZEVmdOYldRMmZvVjlrUmfSAa4BQVVfeXFMTW1zOTJVakhXU2dDZmtGWjhJX1dNNXgweVhUWUxHbkJVejJvNXNuYjFfWWRsSENub2psUEM1VG8tRklaNUNrLUd2RjdOd0tfZ2NpTkJFWlpabXRocnlIYTlWOEE3TzVUQWh3NWJibnd0Ukx6Rm5tZHlxb2FHc2hVTml2YjlnUmVaN0RrODJvY29scVhlRk0xYmFqdU5FOWhXWW5pMjJQZW1KR1JJYzZR?oc=5",
+    "source": "Rediff.com",
+    "language": "en",
+    "published": "2026-12-06T11:28:12+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-06",
+    "title_es": "El CEO de Snowflake predice que la gobernanza de la IA será el verdadero foso de las empresas",
+    "summary_es": "El CEO de Snowflake predice que la gobernanza de la IA será el verdadero foso de las empresas Rediff.com"
+  },
+  {
+    "id": "ce6299709de3",
+    "title": "Microsoft AI CEO Mustafa Suleyman warns of this specific type of AI agent, points to his 3 years old pred",
+    "summary": "Microsoft AI CEO Mustafa Suleyman warns of this specific type of AI agent, points to his 3 years old pred The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPUU1PeVJiVzlBd1M3YUx3OFpKS3BQSGk0Q2hrclFyZ2FVU3JkMnp2LUoza1R2Yk9LTHpxSHZxblFJM0t6Q2Njc3dQYTJVWENQc1dsWVVlY0tjYUtTNHpVQ01MN0FMY3pkamdNVTZGZDBvTFZOWnBvZlZjb183QUpicFI2ZndYMHRzM19fRlhra3pMSzdNdlNkcDkzUUxMNk1FLVI4MnBnZXA2R193d0N0WjNNUUlWVkV2S0NPNVJVbl81VmE2QklDMzhBMEkyVko5anpFRWtKWTBDckdzQnZYdzRQem5PMk9pblZoSjVIdk1lR1d4cWpHMWxoT01MME5ZTVJnbGJuSjZRTGRVZXp5YUk3cS1VT2wyYmxnVlpUZEFza2JuRVNOUnBkZE9QYmNSSzF3UHFpekw5aFZCRzgxYkVweWM0OV9UdEZJM0JWcmJBVTRxZFHSAdsCQVVfeXFMTVRpSWh6c2tvS3cydmV0LVVTc0E0VGFkLS1FaGdpVkRfajRocjBMZFNOZC10LWtDd2xnckZzU2phTE9PUEhvc3ZUcG9sMlRFUkN3WXlRSV9QV0VqR0ZzRmMyY09NekVoa0F5ck85NmN3MmNjaGRSd2QyeHhKYklOTGlWdl9pOHZQdUF5cExGbkpCQnVjczRTZ0lHaEVXdURKcG5GZUJxanhoRTVBNzhhT1BWSDRjNDVMdkdwNldDMkJoVVl5bGtMNFdOX1N5blNRUUJ4V2dqd2FHbW40OFVpUVNDTTJhS1dXVEdhVkJRZ2lzTmt1VlYtODczUndISHAwTjRKQUFnS19ORjVNMUtKZFgyOVY1QTRuNTJlWFpEVjFTVHZuOWlPZ0szanpkcFhPTHhTN1J0dW1QZTJoU2dNekJWMFdRVmlhczF0V2REbmhMYWl3b1RSUG5LQjg?oc=5",
+    "source": "The Times of India",
+    "language": "en",
+    "published": "2026-12-06T08:16:00+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-06",
+    "title_es": "El director ejecutivo de IA de Microsoft, Mustafa Suleyman, advierte sobre este tipo específico de agente de IA, señala su padre de 3 años",
+    "summary_es": "El director ejecutivo de inteligencia artificial de Microsoft, Mustafa Suleyman, advierte sobre este tipo específico de agente de inteligencia artificial, señala su hijo de 3 años The Times of India"
+  },
+  {
+    "id": "1fe2242fb761",
+    "title": "Network-Induced Bottlenecks in Distributed AI Safety Oversight",
+    "summary": "Network-Induced Bottlenecks in Distributed AI Safety Oversight alphaXiv",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbkVyN25jVVF1dklpV3Frc0hzSnhfaTdCU1hBb0IzanNkeEZfSjNtWVNGUGpKaUplOGI2WlJIRVNCTDJkajg5X0hMNmdGLWNxSVlLTURPTTE3Z3lYZU1xMVR0d0lWUi0taktfbUY1UHUxYUhDZUlydF9zRkZDTWs3Szk2SQ?oc=5",
+    "source": "alphaXiv",
+    "language": "en",
+    "published": "2026-12-06T07:43:21+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-06",
+    "title_es": "Cuellos de botella inducidos por la red en la supervisión de la seguridad de la IA distribuida",
+    "summary_es": "Cuellos de botella inducidos por la red en la supervisión de la seguridad de la IA distribuida alphaXiv"
+  },
+  {
     "id": "f5100e237ab7",
     "title": "AI Safety Can’t Wait for Washington and Beijing to Get Along",
     "summary": "AI Safety Can’t Wait for Washington and Beijing to Get Along Asociación Almendrón",
@@ -127,6 +219,46 @@
     "date_added": "2026-12-06",
     "title_es": "La startup de inteligencia artificial de Jeff Dean obtiene una ronda inicial récord de ¥ 8 mil millones con inversiones de Hinton, Li Feifei y Yann LeCun",
     "summary_es": "La startup de inteligencia artificial de Jeff Dean obtiene una ronda inicial récord de ¥ 8 mil millones con inversiones de Hinton, Li Feifei y Yann LeCun 36氪"
+  },
+  {
+    "id": "23ee97330373",
+    "title": "From AGI to AI's survival instinct and more: Stuart Russell | HTLS 2026 recap | India News",
+    "summary": "From AGI to AI's survival instinct and more: Stuart Russell | HTLS 2026 recap | India News Hindustan Times",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSW8xX3I3R05lZ2tnck0tZDE5eEw1RGtCaU9reFk4UUtSMlQ3UWxmbHY0ZVJFcFZjUHpKcnNQTjBmbUV3Ul9DRmhjekhCa19lSTJIcFo5Q2FjbC1xcWRoc01qbGdrYml6U2N5Nnl1X1VCWTNUSldSVFM4OWJOenVCVTY1eGpJcEg0QldhQXZqWk1hNXRGNlQ5QnRtd2hMbEFVSG9abGllU1pvWUNUNVNweTNDLTg3MEVlaUHSAb8BQVVfeXFMTjdrNG5uX3RtQk9SZXU2Vm1SS0NLM24zUC1leGJCeEkzdndBN0hVNWlNYUpxdE1YRzNMeFdUWF9TVElYXzJUVEN0OGNMYU5CcnBzUjItM0NOY0xycDRCUHRFb0o0ZnlCOWRhMzI2Tktqb096Nm5BNnhlalJ6dlkxdlVlT1YtNjZuRE11ZGxwbkwxU1JTbmV0eUZMSXpoSG9EQ2xTbG9hbTNtVGpkcUVxWlJfSldmNWw1OERvRG4xQ1k?oc=5",
+    "source": "Hindustan Times",
+    "language": "en",
+    "published": "2026-12-01T12:00:39+00:00",
+    "feed_name": "Stuart Russell (English)",
+    "thinkers": [
+      "Stuart Russell"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-06",
+    "title_es": "De AGI al instinto de supervivencia de la IA y más: Stuart Russell | Resumen de HTLS 2026 | Noticias de la India",
+    "summary_es": "De AGI al instinto de supervivencia de la IA y más: Stuart Russell | Resumen de HTLS 2026 | Noticias de la India Hindustan Times"
+  },
+  {
+    "id": "c868ef0291db",
+    "title": "AI expert Stuart Russell explains basics of artificial intelligence and AGI | HTLS 2026 | Hindustan Times",
+    "summary": "AI expert Stuart Russell explains basics of artificial intelligence and AGI | HTLS 2026 | Hindustan Times Hindustan Times",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWUJNT2c2bXhrRDNLalpYdFAzU05yazFkTlBFVjBsZkQ4TkpYTEM0dGRtRjFWUU5HVmQtNS1KckhPY0xjV2ppQ1F1c0RFaUtHYTM3d2oxNjEzbGJsRF92Q1pyUmg1dnlzMHFzbXQwdGROdGxhXzNCbGxNY0JackVwZC1kMFBoWl9tUHhvbC1iR2lVRERlR0NCTm1OV1FmMEQybnhuaTU4MllEaElJNzhSRDNOWDNOTWZMUVVsdE4wM0NtbHdHajNNT01GUE92ZHFTTGJUU0ViWHNXQkxkVGJzeGl4WdIB6AFBVV95cUxNR2JxOElOTElob2hiQzVXSy1LR0N2Y2gxSWxuSEVZaUd2b1Bna0swUUpoMUNLUWlLNXM5VVAyLXUxb3FvNHBZYUNfNFRQQW9Ybi01NTlNV2NoZFpvd3I2ejhxYjNrS2tHVm1uMkVfUkYtZGRVOEZIMkFjNzFoUWdDbkpTcnFxeDJuOUlzZEVHUGg2Y05nY0VuZmlwSUw5d28zemdENlA1elF5VFA3T2JDTVlFRUU5UkNtVmh3VmFlRFpZNGt4cDBfcDV2NkxMRHA5T3l4M2FBVUdhbkg1dmNHSmlpSmNGamdw?oc=5",
+    "source": "Hindustan Times",
+    "language": "en",
+    "published": "2026-11-29T15:12:21+00:00",
+    "feed_name": "Stuart Russell (English)",
+    "thinkers": [
+      "Stuart Russell"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-06",
+    "title_es": "El experto en IA Stuart Russell explica los conceptos básicos de la inteligencia artificial y AGI | HTLS 2026 | Tiempos del Indostán",
+    "summary_es": "El experto en IA Stuart Russell explica los conceptos básicos de la inteligencia artificial y AGI | HTLS 2026 | Tiempos del Indostán Tiempos del Indostán"
   },
   {
     "id": "d644dd850e2c",
