@@ -1,5 +1,378 @@
 [
   {
+    "id": "34de51931c77",
+    "title": "Fei-Fei Li is settling into AMD and helping Lisa Su turn the chipmaker into an AI platform company",
+    "summary": "Fei-Fei Li is settling into AMD and helping Lisa Su turn the chipmaker into an AI platform company Fortune",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeDhLU25fQ0tKaE1QaTMzdTh6S1hLd0J4dmU3M0h1RlFxUjdreElVYjVOdGNmdnlJR3lkMmxsQm5WQTgyNUZzeWpOZWlmOEtGUjdYQ1p6c2hGeTZERHlZS0wwb0JXaGhGX1JOQ0dlR1dWTjJBMFFaMElKdHdVNmpyaQ?oc=5",
+    "source": "Fortune",
+    "language": "en",
+    "published": "2026-12-08T17:21:00+00:00",
+    "feed_name": "Fei-Fei Li (English)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-08",
+    "title_es": "Fei-Fei Li se está instalando en AMD y ayudando a Lisa Su a convertir al fabricante de chips en una empresa de plataformas de inteligencia artificial",
+    "summary_es": "Fei-Fei Li se está instalando en AMD y ayudando a Lisa Su a convertir al fabricante de chips en una empresa de plataformas de inteligencia artificial Fortune"
+  },
+  {
+    "id": "6b78f35399c7",
+    "title": "Microsoft AI chief Mustafa Suleyman calls on labs to halt model building",
+    "summary": "Microsoft AI chief Mustafa Suleyman calls on labs to halt model building TechGig",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ2ptWFJZTVVncUg3b0VYX3FvYU92bENxaWo2ekxiV1JoLW52dUJvN1RmRmZodzI5eVpnMmZHanoyUWRUWncwNnhpUVN4b0tPQXlKWlVBd3hLQ3RZWUo3ZjVmMkk1dGVmRWtvVUhDanpIQjNtaV9ZcUw3R0FmWmh3amFrYURya0twREt6TmZ5dlAwcHA1MmM1TF9uTzBjQ29ZUHpUOTc3RjRTXzl3T2VpVjFZSHczcGtaOG5QNm5CRkFtZDVJeS1BTEM2NFJRMHNQMlhoTGx5SV9XTHFuYTlKd3M4V0TSAbQBQVVfeXFMTWxqNENXLTd5b0Z4c0lrcWFCOHJad1Vobk1IcVoyak5rYWlWREh3NGQ1c1d2Q2NlU0lqR3MyUm5sUzNwbG40TkVlVV9hV0dVci16WTViNURkRHBvcmwzak04VmJZOU1IbU1yMFhneTNhTjZFZ1FtQm5WWjAzSno1X2tnSkY3VnJQSVVFaDJObGh2RWhJNk14S1FlSjNqeFI1eUpobkxaYWU5MnJrOHNxbXF5M05R?oc=5",
+    "source": "TechGig",
+    "language": "en",
+    "published": "2026-12-08T17:16:51+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-08",
+    "title_es": "El jefe de IA de Microsoft, Mustafa Suleyman, pide a los laboratorios que detengan la construcción de modelos",
+    "summary_es": "El jefe de IA de Microsoft, Mustafa Suleyman, pide a los laboratorios que detengan la construcción de modelos TechGig"
+  },
+  {
+    "id": "d61f01c259e9",
+    "title": "MicroTech CEO Tony Jimenez Brings Federal AI Governance Experience to Latino Leaders C-Suite & Board Directors Forum",
+    "summary": "MicroTech CEO Tony Jimenez Brings Federal AI Governance Experience to Latino Leaders C-Suite & Board Directors Forum 01net",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYUkyOGZCaVNpX0Rxc0h0dy1rQ0Z1WWxuQXNQclNIa0o3bXVUQmJCblA2enBmU0UzSTc2SzRDR0VEdWVFX1NtTTg1SkF3SEFSNlh2VU5nUzlJbWZWQkVDVTB0X0tBbUJrSktrV3h5cWJjcV9BdDBsd1hQTnZUNll3U2VDV2VONmhIN05sRlpTS3hkalNLX0k5aDM1bFBuT1hreksxSXo5c2kwNnYwT2Q0bVZxQ2gwRi04U3ctNWtsQjdtenFnS3h2SWtaN3NyanFQT0E?oc=5",
+    "source": "01net",
+    "language": "en",
+    "published": "2026-12-08T17:15:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-08",
+    "title_es": "El director ejecutivo de MicroTech, Tony Jiménez, aporta la experiencia federal en gobernanza de la IA al foro de directores ejecutivos y juntas directivas de líderes latinos",
+    "summary_es": "El director ejecutivo de MicroTech, Tony Jiménez, aporta la experiencia federal en gobernanza de la IA a los líderes latinos C-Suite & Board Directors Forum 01net"
+  },
+  {
+    "id": "bab6d4a97ab4",
+    "title": "Microsoft pide al Congreso de Estados Unidos una ley de seguridad de la IA para la primera mitad de 2027",
+    "summary": "Microsoft pide al Congreso de Estados Unidos una ley de seguridad de la IA para la primera mitad de 2027 Geeknetic",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMXh5ZVBUZUlkSjJsX2RYV0IydFhqYTZsTUZFSGdTZWhnbVdEV01kM25saDNucHNiRUhndURYejZtcUlJTXpRZkZ5dDV1SjJBaUJhUThPOE1nSlR0UjJaa2JmWko4NnktdElJN1RVeTBVeERfVGtOekpwUk92WUZtSXlheFlteXJ1c09KREpnR2t4T0hNbUw3QnRFQzRwYjRqcTRiRmFlYmlNaksybW9FVVhvRjBIV25IUW1nWGhYajdiVk13OFF3aGxrTWFVV3dHX3NEa1BtOU9rcUhIZU9mcS1yRGF6TkxI?oc=5",
+    "source": "Geeknetic",
+    "language": "es",
+    "published": "2026-12-08T17:10:12+00:00",
+    "feed_name": "Seguridad y Riesgo Existencial (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-08",
+    "title_es": "Microsoft pide al Congreso de Estados Unidos una ley de seguridad de la IA para la primera mitad de 2027",
+    "summary_es": "Microsoft pide al Congreso de Estados Unidos una ley de seguridad de la IA para la primera mitad de 2027 Geeknetic"
+  },
+  {
+    "id": "1195f01cbe0e",
+    "title": "Microsoft Calls for Mandatory AI Safety Controls",
+    "summary": "Microsoft Calls for Mandatory AI Safety Controls PYMNTS.com",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVNvNXhCUmJ5cWFNaXJMWE9FZF9SazR0RzZudHhmajR1emNuaEZqRzRodzF5bU1nVFpfaGRjYkxsQlNHZXpTNDlabTI3Q1dsRjNtcldoT212YzRacHhFeE5YRU1NdWNOM1RCemt3S1IxcEJGU3Etc2dQby1rQ3ZhZXQ2MmpWdU9UY2xtUXJMTVM1cmpyaWNqT2taRXd5R012RFN3VkhabTRSZw?oc=5",
+    "source": "PYMNTS.com",
+    "language": "en",
+    "published": "2026-12-08T16:57:31+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-08",
+    "title_es": "Microsoft pide controles de seguridad obligatorios para la IA",
+    "summary_es": "Microsoft pide controles de seguridad obligatorios para la IA PYMNTS.com"
+  },
+  {
+    "id": "11c47221d1bd",
+    "title": "Carahsoft to Distribute Axway Amplify AI Governance Software",
+    "summary": "Carahsoft to Distribute Axway Amplify AI Governance Software ExecutiveBiz",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTRhWXBCaWpEWHlaRnVkVW1WWEZDcjFwTlJENFd4S2YwS1lNTWtyYWp6Tmc2TTkzdXJXc3pOYWpjdFVtck9uYXQ2aTk3QUh6UW9zbk4tVHozZ0JadDhCLXVaU3F2d21ERkFGSGdLbnFHRU5BdmtSWklNbklKYXhnMnBxQ0FjQU9jWGdIbmJWQmczMV9rdUowd3RETQ?oc=5",
+    "source": "ExecutiveBiz",
+    "language": "en",
+    "published": "2026-12-08T16:52:19+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-08",
+    "title_es": "Carahsoft distribuirá el software de gobernanza de IA Axway Amplify",
+    "summary_es": "Carahsoft distribuirá el software de gobernanza de IA Axway Amplify ExecutiveBiz"
+  },
+  {
+    "id": "0f2892043b01",
+    "title": "World on borrowed time with AI safety, Microsoft warns",
+    "summary": "World on borrowed time with AI safety, Microsoft warns BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5",
+    "source": "BBC",
+    "language": "en",
+    "published": "2026-12-08T16:51:37+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-08",
+    "title_es": "El mundo está en tiempo prestado con la seguridad de la IA, advierte Microsoft",
+    "summary_es": "El mundo está perdiendo tiempo con la seguridad de la IA, advierte Microsoft a la BBC"
+  },
+  {
+    "id": "26c7262a4851",
+    "title": "Microsoft president calls for mandatory AI safety tests as concerns grow within tech giant",
+    "summary": "Microsoft president calls for mandatory AI safety tests as concerns grow within tech giant Proactive financial news",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdDVCY1Y1ZnlUZW5LNm9OcEFfR1VJUTRnR3l5b25oZ1JuLVJuLURaVi1TQmhFdGgzblFuVnRSa2Y4cUI1SWl5X0Q3bXZGNXgzRUFSbHNkSGd5eGhvN0g3VUZNdVV4M0VGc0o1NGdPYi1XSUdOcTNLM1l1d3FzWVo4d1ZqNzdJVm93WmpQTnlWdTY2TDIzdHlpLVAycDNkWlNVNjZ3SUl0dFlMRllvdUU2UXVLbndoZXRzOGM5RDYycjVUX0ltMzB2UUNhU1NqWXRmMHAzRmsydS1wR29XTTR0dEI5U09hSzRZZ0NKUndMT3d1N0E?oc=5",
+    "source": "Proactive financial news",
+    "language": "en",
+    "published": "2026-12-08T16:50:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-08",
+    "title_es": "El presidente de Microsoft pide pruebas obligatorias de seguridad de IA a medida que crecen las preocupaciones dentro del gigante tecnológico",
+    "summary_es": "El presidente de Microsoft pide pruebas obligatorias de seguridad de la IA a medida que crecen las preocupaciones dentro del gigante tecnológico Noticias financieras proactivas"
+  },
+  {
+    "id": "1c952821a820",
+    "title": "EU AI Act: Nudification Ban Starts as High-Risk Rules Slip",
+    "summary": "EU AI Act: Nudification Ban Starts as High-Risk Rules Slip AI Magazine",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkgwaVBBRG9tWFhTWjZIZWc2UXVBUGVON0w3R2ZlY2l5YzI5UGV2ZnpYbTk3OVl4aGdzZ1RYYWxkSUR6a1k0TTYxbmM0VmhWd0VsVHFwQjJzbEcxWlhWcjZ0OGM5LTFPM0FuSE9XYVhWRGN6R0JOMzFHNTVMOTNvS0xnY1ZvaXViQ2ZKU0RZWHdiTDByYnVmQzg4b0dMTWNSajNfLWxtVQ?oc=5",
+    "source": "AI Magazine",
+    "language": "en",
+    "published": "2026-12-08T16:42:14+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-08",
+    "title_es": "Ley de IA de la UE: la prohibición de la nudificación comienza a medida que fallan las normas de alto riesgo",
+    "summary_es": "Ley de IA de la UE: la prohibición de la nudificación comienza a medida que se desvían las normas de alto riesgo Revista AI"
+  },
+  {
+    "id": "365695f34bb7",
+    "title": "Fei-Fei Li calls for public computing power to independently check advanced AI",
+    "summary": "Fei-Fei Li calls for public computing power to independently check advanced AI Superpower Daily",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONU9lVVY0UjZ3NHk5RWRPUmdIamswRGkzLUlnZWdGdld0Q3FEbTVuZXJIY2ZBd0hMcjhKMWZ3M2gxZHREQ0ZQdFVDTFdIRVdjQ0RUSU5ITXBBTnFoNWNoM0dENWtNYm1ucDlXX2Q5bmdaQ3IwRFRra1g1VlJqSHYzY0JsODZvWmNZaHJXbGNZSExvbzJ5dUowNFRMVDdRUDVoQzNXVVFadno5RUoydkl0YTR3?oc=5",
+    "source": "Superpower Daily",
+    "language": "en",
+    "published": "2026-12-08T16:41:58+00:00",
+    "feed_name": "Fei-Fei Li (English)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-08",
+    "title_es": "Fei-Fei Li pide potencia informática pública para comprobar de forma independiente la IA avanzada",
+    "summary_es": "Fei-Fei Li pide potencia informática pública para comprobar de forma independiente la IA avanzada Superpower Daily"
+  },
+  {
+    "id": "d4f3e2f79bc0",
+    "title": "AI safety laws are needed now, Microsoft president warns",
+    "summary": "AI safety laws are needed now, Microsoft president warns NewsNation",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PYWlhbHRMeVE1S2Y1Ri1qazdIUmJhSmJXd0tqSzR3SWFsbWRkRGdtVzg0cnUteTdvSjFxaUdPQ2N3cHJ1NmVub0JlaUhTRDdUbmFjUVFnNS1fLVh0UUVpN3VEeGowZndQR25KWjhldFF1X2luOUHSAXtBVV95cUxOVm12eTVNLTZWSmkzWTNYd0IyOG1OaHZJTkR5SHNzb2dicFZ1dGlDZ2hRVXotbmQzSHctdzV2MEtCVnZtaE5SS2xWS21jNHlmbUVPdFp5WEJTRUJVVkVEdGhhOS03SElibXB4RHBHUHJkZ2ZrLWtYTlM1cDQ?oc=5",
+    "source": "NewsNation",
+    "language": "en",
+    "published": "2026-12-08T16:18:51+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-08",
+    "title_es": "Se necesitan leyes de seguridad de IA ahora, advierte el presidente de Microsoft",
+    "summary_es": "Se necesitan leyes de seguridad de IA ahora, advierte el presidente de Microsoft NewsNation"
+  },
+  {
+    "id": "0de40061ff80",
+    "title": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’",
+    "summary": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’ WTOP News",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdHpIZTZOZldmdlk1dzVtaElMN1FGdkREcVZWeWNxTEFFV2Z1N2VUdFN2LXhQODRLMkpIb21kSmJKSkR3N1JFdVJ4dnFYcjZNdVMyVWlKazJzMzhlRllKSl9peVd1MjJZQXQyOTM2VncwVUhiUUM1ZExhdUE5bDYtOXVwbE1tMTNMb0ZfSlVJUUYwSkFQb3ZJcUFkNjNla011OXdvNmdUQnFEMkN6eUsydFhpd2VraDJXYWttWmZSd0Q?oc=5",
+    "source": "WTOP News",
+    "language": "en",
+    "published": "2026-12-08T16:09:52+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-08",
+    "title_es": "El presidente de Microsoft se suma a los llamados de la industria para establecer barreras de seguridad para la IA e insta a establecer “límites legales”",
+    "summary_es": "El presidente de Microsoft se suma a los llamados de la industria para establecer barandillas de seguridad para la IA e insta a establecer “límites legales” – Noticias Ultimas"
+  },
+  {
+    "id": "8c7a7a4ed431",
+    "title": "Singulr Adopts 100% Partner-Led Model to Scale Enterprise AI Governance and Control",
+    "summary": "Singulr Adopts 100% Partner-Led Model to Scale Enterprise AI Governance and Control VMblog",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGV1NzlyejVGR2FmbzluX0JOdVdvS0xWbS1mSU1EV2daelFvX2tZVUlPNFJZRWd2QWt2REJ3WGc0Q05PYWk1UlExazFrSzNlTW12NWwteTZrVHQ1ZDY0SnY1YzQ1dTV3dDIxTGpESEVKTktNSWxiakNydncyd1dTSjFuNlBCbG9rcnppc01ueTByOEVMdUQtcDZXV0NtVnZRdDFMbjdMYV9Ob3M?oc=5",
+    "source": "VMblog",
+    "language": "en",
+    "published": "2026-12-08T16:09:03+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-08",
+    "title_es": "Singulr adopta un modelo 100% dirigido por socios para escalar la gobernanza y el control de la IA empresarial",
+    "summary_es": "Singulr adopta un modelo 100 % dirigido por socios para escalar la gobernanza y el control de la IA empresarial VMblog"
+  },
+  {
+    "id": "ad2a9b6d2cc7",
+    "title": "Microsoft president calls for increased AI safety regulations",
+    "summary": "Microsoft president calls for increased AI safety regulations upi",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTGVQYll4ZEpKQ2JTVF9CQVhnTFd5RWJoeFdiaTFsbDMycDZuVFZDa01PMVFhVTBXYm9qQjBDS1JLeU1vdVNyRjItaDkzUEtFM01tdWFCTUtGVVZncXNRTXlJSU5xV3pBX3R2cmhoR3FzblNJVlZKN0I0MTFQQi11UFdUY3o5WXNqVWR3cTkyalRIdzFVUnJGdW9TcWhfbzFDYXFKYXFTOUozV2_SAbABQVVfeXFMTi04MDhoZTRLRGRTSXFwMmUxUWpvbXcyTU0wanQxRkF0TWVuWjh4UGFkd2hnNFh1cnl0aGhDeFhiV0dmU3VMX29QV3hTT3ZyeG1HVERvVUNPcHBPTHRlT1JlNFFRMWRRZW5fLWZzc0pqN1RRMFN2b0k4VWJ1aWtkTVhaYzJETHplZ1ZaM2xiNFZORzc4UDBmY3BxRHJZQVZ6YjZWc2xtdk5pOWNnR2RSaEc?oc=5",
+    "source": "upi",
+    "language": "en",
+    "published": "2026-12-08T16:06:52+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-08",
+    "title_es": "El presidente de Microsoft pide mayores normas de seguridad para la IA",
+    "summary_es": "El presidente de Microsoft pide mayores normas de seguridad para la IA upi"
+  },
+  {
+    "id": "9149d41a57b4",
+    "title": "AI governance gap leaves HR writing the rules on AI: report",
+    "summary": "AI governance gap leaves HR writing the rules on AI: report Human Resources Director",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbnlZZkpoblcwUVFiSkM3bDBZXzBYcHNuOUQtVFJyZWxBMTE3eW1CMWMzSWVYVGNUTHB6WFVucEROR0hrMkgzR3NPUXhaWXNDYjRvYkllWjQzYVhDWnktOEo1TTVSNGEwTDYzclBuWktFbnRmSTBPLVRVSzR6UjV6TVB1Mnk0ZW9vRmpQRE1TdDFlcW55dEVFbUxxRkxxWEVVc3J2eF8yUHY0aG8zTTZkY3BiN2NhaTk5VG9XamFR?oc=5",
+    "source": "Human Resources Director",
+    "language": "en",
+    "published": "2026-12-08T15:47:39+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-08",
+    "title_es": "La brecha en la gobernanza de la IA deja a RR.HH. escribiendo las reglas sobre la IA: informe",
+    "summary_es": "La brecha en la gobernanza de la IA deja a RR.HH. escribiendo las reglas sobre la IA: informe Director de Recursos Humanos"
+  },
+  {
+    "id": "0af78d5c2e2a",
+    "title": "California lawmakers push aggressive new AI safety legislation",
+    "summary": "California lawmakers push aggressive new AI safety legislation The Record from Recorded Future News",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kempnR3liYjViVVFTRzdpbkdHMmxyck5qR1V0UXR0YnpnR2ZabDlBYS02Sk1kWWcxRzA3eXpIMmtMdnJVUDFibkswTE5HYmxfUFJhQVVUM0xIVUFnQi1wZGYwWlcxMTMwby0zUDJhVnNQVTJNRE5KQ3NsYw?oc=5",
+    "source": "The Record from Recorded Future News",
+    "language": "en",
+    "published": "2026-12-08T15:23:03+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-08",
+    "title_es": "Los legisladores de California impulsan una nueva y agresiva legislación de seguridad de la IA",
+    "summary_es": "Los legisladores de California impulsan una nueva y agresiva legislación de seguridad de la IA The Record from Recorded Future News"
+  },
+  {
+    "id": "19e77839bb26",
+    "title": "Microsoft President Urges Congress to Pass AI Safety Law by 2027, Warns Models Are Slipping Beyond Control",
+    "summary": "Microsoft President Urges Congress to Pass AI Safety Law by 2027, Warns Models Are Slipping Beyond Control Briefs Finance",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaHZCaXh1VmZyV2NWc2VRYVAyeHVTTnY3TjVfMHJsWDh3T2p3VjhDeVkxT2ttU3BmT0htV1RmVUtsZ1ZfQjNVbXBkV0taWG5USVlvWWxod2d4WWVmelJpQUJLbnJqbGRFcUZXYk5mZUdmdU84ZDJCYkJnUERzSGh6WndXVVBNNEJDdWNWWk5Xa3o?oc=5",
+    "source": "Briefs Finance",
+    "language": "en",
+    "published": "2026-12-08T15:21:42+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-08",
+    "title_es": "El presidente de Microsoft insta al Congreso a aprobar la ley de seguridad de la IA para 2027 y advierte que los modelos se están escapando del control",
+    "summary_es": "El presidente de Microsoft insta al Congreso a aprobar la ley de seguridad de la IA para 2027 y advierte que los modelos se están escapando del control Informes Financieros"
+  },
+  {
+    "id": "7a63e2b93527",
+    "title": "AI safety scores offer little clue about whether models will follow company policy",
+    "summary": "AI safety scores offer little clue about whether models will follow company policy VentureBeat",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTElZSGEyR0V4ZlhlbHlyMHQzVjg2SGNaRFZ6MXNwOTJCTU1rTEszZ0hrNHpCVDdySHBYWURyMkRQZXQtRFI4UWFxczU3SllSWDViVUZuMEZGZ0RFRW5HbjU3MVg1VlNTVHcyRVBXOTZKOUhkRi1aM2tFNlFLUGhyNEdVS0s3VGxqR0ZkYzViV19pdFVxQVZUeEN2RmRzY0pTTTlNenVlZzJGNWx0UlFoSGhPWEtCUQ?oc=5",
+    "source": "VentureBeat",
+    "language": "en",
+    "published": "2026-12-08T15:00:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-08",
+    "title_es": "Las puntuaciones de seguridad de la IA ofrecen pocas pistas sobre si los modelos seguirán la política de la empresa",
+    "summary_es": "Las puntuaciones de seguridad de la IA ofrecen pocas pistas sobre si los modelos seguirán la política de la empresa VentureBeat"
+  },
+  {
+    "id": "5f9c31857bbf",
+    "title": "UK premier, OpenAI CEO discuss international AI safety rules",
+    "summary": "UK premier, OpenAI CEO discuss international AI safety rules Anadolu Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNblFyT1VlaTRSZm5mNUg0ZDlJWVc4Zk5Cd21zaVgxMmptZjUzSVdjUGJBbkd4UW1UR1lseHl3UnYtcDRQaTN2aUhWSjJKYnhURlpvSE5paG13MUdZSnppajdmcy0zR0piSXU1eG1DQkVsREhudWlxUzlTS3NxVjhKZkNxQzBZaGJyZWRqNElwcXhyTHZNUFktMTROcTdaMnlh?oc=5",
+    "source": "Anadolu Ajansı",
+    "language": "en",
+    "published": "2026-12-08T14:44:08+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-08",
+    "title_es": "El primer ministro del Reino Unido y el director ejecutivo de OpenAI discuten las reglas internacionales de seguridad de la IA",
+    "summary_es": "El primer ministro del Reino Unido y el director ejecutivo de OpenAI analizan las normas internacionales de seguridad de la IA Anadolu Ajansı"
+  },
+  {
+    "id": "4f99b7991e33",
+    "title": "Microsoft is looking for signs of deception and secret communication between AI models, Suleyman says",
+    "summary": "Microsoft is looking for signs of deception and secret communication between AI models, Suleyman says CTech",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94NWJleTMtdzg0VUY3S3hVTkcwTGo4dU9VQjJaVFlFTFA1b3BQNE5mRWlycHV2RDROM0RNSDh1cmVRRUc1V0ZXVHJ2VkpCMmpfS01qV3JINGNWYWFRR3MwMVUzcUtlNHB6bHc?oc=5",
+    "source": "CTech",
+    "language": "en",
+    "published": "2026-12-08T11:36:00+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-08",
+    "title_es": "Microsoft busca signos de engaño y comunicación secreta entre modelos de IA, dice Suleyman",
+    "summary_es": "Microsoft busca señales de engaño y comunicación secreta entre modelos de IA, dice Suleyman CTech"
+  },
+  {
     "id": "68d3c156c82f",
     "title": "Microsoft Highlights AI Safety in New Guide for Schools - THE Journal: Technological Horizons in Education",
     "summary": "Microsoft Highlights AI Safety in New Guide for Schools THE Journal: Technological Horizons in Education",
