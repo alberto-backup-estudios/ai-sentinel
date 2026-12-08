@@ -1,5 +1,364 @@
 [
   {
+    "id": "68d3c156c82f",
+    "title": "Microsoft Highlights AI Safety in New Guide for Schools - THE Journal: Technological Horizons in Education",
+    "summary": "Microsoft Highlights AI Safety in New Guide for Schools THE Journal: Technological Horizons in Education",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbDlPZEFLVnMzMlAzOHNPZks4dTkxYmJHeWpxbnNrYnRPMlh2NGxhLVNfcXphZURQQ3VxanRNRk02RmFZX1hHZ2gwUng5UFlmV1AzZmQ4MVAySHN2MTRSeTZvMEVnMVhoNnhIYVVVV1hYTjB0bC1YaEV6VThWSWptQmo3ZjFpeHRtYWRlZEJwNGtPelhIQWJ4b0FzWVFtcTZiY3IwUmt3?oc=5",
+    "source": "AI Safety & Alignment (Global)",
+    "language": "en",
+    "published": "2026-12-07T23:46:14+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-08",
+    "title_es": "Microsoft destaca la seguridad de la IA en una nueva guía para escuelas - THE Journal: Technological Horizons in Education",
+    "summary_es": "Microsoft destaca la seguridad de la IA en una nueva guía para escuelas THE Journal: Technological Horizons in Education"
+  },
+  {
+    "id": "1eecc1b05e57",
+    "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level",
+    "summary": "Flurry of new AI safety legislation put forward by California lawmakers at state level Los Angeles Times",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTmo4OHJwWU9udzZwYVJWOG5QWHowMzdIU3pXQWc2SUV4LTdNYmNlX1Nib0VFaWY1U243a2VacDdOZ2pmSzBHRWRGRlIyVXUtV0l1aDJYbVpRY1VhQzVyczBhdi1ITldBbjR4RUE5ZS1VVzI4c09NSGFxYkVaVXo3cVpGeU9zU1V1TGFJdlp5eXFxLWxHdnpfbG8yQUFFcFBVTGVaajEwOTdWTHptY1BDRWIwVmZVbEY5QmZ2ek9sRU5UOUJCZDZrX24xaEFHd1BPZkx1MQ?oc=5",
+    "source": "Los Angeles Times",
+    "language": "en",
+    "published": "2026-12-07T23:25:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-08",
+    "title_es": "Avalancha de nueva legislación de seguridad de IA presentada por legisladores de California a nivel estatal",
+    "summary_es": "Avalancha de nueva legislación de seguridad de IA presentada por legisladores de California a nivel estatal Los Angeles Times"
+  },
+  {
+    "id": "e84dfc535f33",
+    "title": "Microsoft’s Suleyman warns AI agents pose threat to global economy",
+    "summary": "Microsoft’s Suleyman warns AI agents pose threat to global economy Semafor",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVM2SzhxWm9jMnh5eVI4Z3U2eDFCQlhja3EzdklheXNuQ05Id1BPQVV1VFY0UzRqR2dPVzN5eVNXeXVMR0pMYlRQY3pLWlNWSDlSZTROb3ZUelpWTzFvWE0yQUxDQW1wcGpMbEhPM2RtVEJLc2htOXdtclI5RHYwZTZSZV9NNDdPVTd0TExXYmZOLVRrcXBReTRpd2p5M0VKYUNhUmFTVmtoRXJY?oc=5",
+    "source": "Semafor",
+    "language": "en",
+    "published": "2026-12-07T23:00:00+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-08",
+    "title_es": "Suleyman de Microsoft advierte que los agentes de inteligencia artificial representan una amenaza para la economía global",
+    "summary_es": "Suleyman de Microsoft advierte que los agentes de inteligencia artificial representan una amenaza para la economía global Semafor"
+  },
+  {
+    "id": "5692bcd16c8c",
+    "title": "AI Safety Bills Unveiled for New California Legislative Session",
+    "summary": "AI Safety Bills Unveiled for New California Legislative Session Bloomberg Law News",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc05yeVh3OEFKWFV5ek43TkphR25OdFN5N2tuY0tzd1dIUGc1bGl1Q1JMX3BrYUE1TlY4dmlsNTVETWpTRVJ4TkZ4d185ZjFTOGRmY3JFOXpzYXlrR0prdk8yWEVpSHZYNmRtZFVZUXdGcTJKai1VODlKY2JKR0N4TzdrbmJaWEZOalZWdzVmQ3NlcnJOSy14TFVDU3FBbzhyM3c?oc=5",
+    "source": "Bloomberg Law News",
+    "language": "en",
+    "published": "2026-12-07T22:39:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-08",
+    "title_es": "Proyectos de ley de seguridad de IA presentados para la nueva sesión legislativa de California",
+    "summary_es": "Proyectos de ley de seguridad de la IA presentados en la nueva sesión legislativa de California Bloomberg Law News"
+  },
+  {
+    "id": "61a4c1058581",
+    "title": "Microsoft's AI ambitions have it lagging OpenAI and Anthropic 'deliberately,' Mustafa Suleyman says",
+    "summary": "Microsoft's AI ambitions have it lagging OpenAI and Anthropic 'deliberately,' Mustafa Suleyman says Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZV9aN2oxUWVlb0V5cFhnX1FDMDF3eU9lcDU5LVAweXNnOG5tMjRQOXdDQjBXLURfam9hNlR0V0RQaXBoMjRjT3pQT19JRWtJbVZrZXRBWUNUcV9SNXNINnJHal9sLU1pU3ZmLUlXTHUzYTlTa0U5U1NONnJheEtUZS1iSzZrSnNEYzJZS0ItUEVkeGk2VzhvYjN4SHZrNmZM?oc=5",
+    "source": "Business Insider",
+    "language": "en",
+    "published": "2026-12-07T22:17:00+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-08",
+    "title_es": "Las ambiciones de Microsoft en materia de IA lo sitúan por detrás de OpenAI y Anthropic \"deliberadamente\", dice Mustafa Suleyman",
+    "summary_es": "Las ambiciones de Microsoft en materia de IA lo sitúan por detrás de OpenAI y Anthropic \"deliberadamente\", dice Mustafa Suleyman Business Insider"
+  },
+  {
+    "id": "dd82ca325128",
+    "title": "Bipartisan SAFE AI Act Draws Support From AI Safety Advocates",
+    "summary": "Bipartisan SAFE AI Act Draws Support From AI Safety Advocates Falls Church News-Press",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnFaUFNVSUMwTm9PemMweUpreEU0M01ybHhvSUpqVDNUa01WcmRrOFZwVmhMNU1meVlLOThNb0lfVm9rY2pxRlZiMFY3SV94blo4QzcxR2MxT1F6d2pydGdYNndmb2lqU2lOekZvTG1oTUtXUFJMd012eGt2SUtlVl9OWlNVTFd6QldfMXRuYTJoaU5JRi1ZV0R3?oc=5",
+    "source": "Falls Church News-Press",
+    "language": "en",
+    "published": "2026-12-07T21:38:33+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-08",
+    "title_es": "La ley bipartidista SAFE AI obtiene el apoyo de los defensores de la seguridad de la IA",
+    "summary_es": "La ley bipartidista SAFE AI obtiene el apoyo de los defensores de la seguridad de la IA Falls Church News-Press"
+  },
+  {
+    "id": "5962c8fa28d6",
+    "title": "Anthropic’s AI Safety Dilemma: Can It Slow Down and Stay Ahead? | EDRM - Electronic Discovery Reference Model",
+    "summary": "Anthropic’s AI Safety Dilemma: Can It Slow Down and Stay Ahead? | EDRM - Electronic Discovery Reference Model JD Supra",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObkROTXFwQTFsR09qVW0tRGhKVnFUZjYyZ0RSSm9nV3BwaWhRckk3QVBLVFdhOGtRSmIwRklzVTk1WFFqSDVKdThrOTNabjRrNk5fZnVsRElsNzV3bXhpNkVEN1dTNTZQTFNEcWFuSzdLaEhxZE1Nb0Rfam13aDl6NTdyMElYQQ?oc=5",
+    "source": "JD Supra",
+    "language": "en",
+    "published": "2026-12-07T21:28:54+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-08",
+    "title_es": "El dilema de seguridad de la IA de Anthropic: ¿puede reducir la velocidad y mantenerse a la vanguardia? | EDRM - Modelo de referencia de descubrimiento electrónico",
+    "summary_es": "El dilema de seguridad de la IA de Anthropic: ¿puede reducir la velocidad y mantenerse a la vanguardia? | EDRM - Modelo de referencia de descubrimiento electrónico JD Supra"
+  },
+  {
+    "id": "729f65bd1fdf",
+    "title": "Microsoft AI chief Suleyman says AI will soon beat humans at work, but it can’t suffer",
+    "summary": "Microsoft AI chief Suleyman says AI will soon beat humans at work, but it can’t suffer Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBldUg1MHAxSXc4V1h0MVhleTdLNTNoVjJ2d1ZzSVBDVGViRFVaREhMVXgxczRfNE1qY1ZCVENlWGlrajJvanpBOWVIVG9mS1I5Z3M4dFlZckllcmJPck5Hc0dlSXhMQm9SNHB1TnpaZ2x1NDhn?oc=5",
+    "source": "Crypto Briefing",
+    "language": "en",
+    "published": "2026-12-07T21:27:57+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-08",
+    "title_es": "El jefe de IA de Microsoft, Suleyman, dice que la IA pronto vencerá a los humanos en el trabajo, pero no puede sufrir",
+    "summary_es": "El jefe de IA de Microsoft, Suleyman, dice que la IA pronto vencerá a los humanos en el trabajo, pero no puede sufrir Crypto Briefing"
+  },
+  {
+    "id": "b419bf389637",
+    "title": "No, you can’t make Claude or ChatGPT ‘suffer.’ Microsoft’s AI chief gets real on the consciousness debate",
+    "summary": "No, you can’t make Claude or ChatGPT ‘suffer.’ Microsoft’s AI chief gets real on the consciousness debate Fortune",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUlVMnhQZGt0YVM5NHozRWY3VU56d19odVdJWmFvZDE4U0hfbzNkTXJGaVVfNEQxVWc0eml3RGhDRWtQRmJlRV93Z3I4TkNDVXRTOHc5dDg4SDYtWl9EaWRkUzY0UzB0bnhzOEg3ZHJuR0RDaE1FeWdpNlJmYVRWNzgwRlA1VmRIN2NZb2ZOVHZVclJLXzR5ZG9obzdJWWthZ3BtNHVhVVdIYk5peXk5emJRRzdCcXVWS3VGeXotcGRFdFNfNnNYaE43bVdfa0l0VEdZYW53RQ?oc=5",
+    "source": "Fortune",
+    "language": "en",
+    "published": "2026-12-07T20:40:00+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-08",
+    "title_es": "No, no puedes hacer \"sufrir\" a Claude o ChatGPT. El jefe de IA de Microsoft habla sinceramente del debate sobre la conciencia",
+    "summary_es": "No, no puedes hacer que Claude o ChatGPT \"sufran\". El jefe de inteligencia artificial de Microsoft habla sinceramente sobre el debate sobre la conciencia Fortune"
+  },
+  {
+    "id": "31b5f88fa986",
+    "title": "California Dems Move Aggressively on AI Safety: States of Play",
+    "summary": "California Dems Move Aggressively on AI Safety: States of Play Bloomberg Government News",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDVEa3lZcW5Cdm1ZYkdabXRqVHB2Z2VBMFY1ZkI3bWhzcWJQTzBaWFpkdHA5WHg2UmRreFU3Z1I2SlktRmpGYWVRbHladDhEYzFxOVRlNDNiQkVrampydlhaYTJEUC1KN3pjR2hnQlJ4VFVXZ2cwZHpCSTgtMU5kaFV0VUVEdGpkUmlMWVA3d1NXTFVnVzVLNm9BT2VhVms?oc=5",
+    "source": "Bloomberg Government News",
+    "language": "en",
+    "published": "2026-12-07T19:33:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-08",
+    "title_es": "Los demócratas de California avanzan agresivamente en la seguridad de la IA: estados de juego",
+    "summary_es": "Los demócratas de California avanzan agresivamente en materia de seguridad de la IA: estados de juego Bloomberg Government News"
+  },
+  {
+    "id": "046c53f4ed6f",
+    "title": "AI Governance Is Reshaping IT Careers",
+    "summary": "AI Governance Is Reshaping IT Careers Communications of the ACM",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SWHFSdUZuUU9aQjJOWEJsTXBCWVh3alJUYTlRRkF3X1E0ZUNXYlNzVDk3VUFqVGRSa3NQSEZ3QzFPYmhXbkpKZVVZQUh0eXlQNnM2bGR5bDNMd1NiSmh6RGtsYnRxd0hNQnVpTjVZWGpsazVvZWc?oc=5",
+    "source": "Communications of the ACM",
+    "language": "en",
+    "published": "2026-12-07T19:22:25+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-08",
+    "title_es": "La gobernanza de la IA está remodelando las carreras de TI",
+    "summary_es": "La gobernanza de la IA está remodelando las carreras de TI Communications of the ACM"
+  },
+  {
+    "id": "024efe1621bf",
+    "title": "Newsom moves to speed up new AI safety rules",
+    "summary": "Newsom moves to speed up new AI safety rules Yahoo",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2wyZFFlU1pWRDE1eFp2TFA1MUZ6VUVIUDR5YWpaUDdqRzB1d0tVYmRjbGM1Ni1YSnJFcUxRRWFuZEFOQ2VYVWtaVG92MkVlVkt1WjJ5clZlaUtWTFpLUnpOVzJ5T0lSU1ZPd0ZYSFkwSTFEbmF2SjVUekxyMXk0aFlkZw?oc=5",
+    "source": "Yahoo",
+    "language": "en",
+    "published": "2026-12-07T17:43:41+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-08",
+    "title_es": "Newsom avanza para acelerar las nuevas reglas de seguridad de la IA",
+    "summary_es": "Newsom avanza para acelerar las nuevas reglas de seguridad de la IA Yahoo"
+  },
+  {
+    "id": "9bb5af686045",
+    "title": "Jurvetson says AI alignment may be impossible — and that would be the better outcome",
+    "summary": "Jurvetson says AI alignment may be impossible — and that would be the better outcome BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lUWl4QlNrN3VvWnliekhBRHM1V3pfalBCbF9jbEJJeWxyTHpONkwwSXl6YXBPaU5RUEphQmMxLUhWODIxYzlkTlkyOGU1NHYxSTI4Vzg5S2lnYUk?oc=5",
+    "source": "BigGo Finance",
+    "language": "en",
+    "published": "2026-12-07T17:08:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-08",
+    "title_es": "Jurvetson dice que la alineación de la IA puede ser imposible, y ese sería el mejor resultado",
+    "summary_es": "Jurvetson dice que la alineación de la IA puede ser imposible, y ese sería el mejor resultado BigGo Finance"
+  },
+  {
+    "id": "b3b75f4ede61",
+    "title": "California state senator proposes bill to tighten AI safety as Legislature returns",
+    "summary": "California state senator proposes bill to tighten AI safety as Legislature returns Sacramento Bee",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQVZfVm9ackwzSVpHOExDTDBXNmpNRVl6R0FvbkEydG1WZ2lUQnozelpUeGhqcjhNNldCSndQb0YtSXp6WGZFbWZ5Y0FjaVlUWkF3WUl6VnV5MWZqU09VeGN1NHhDUnZzdmtBaGZzdHZaN29jUE9NM2xXVjN6dmRVOTR0d3NSdEtmNTlV0gGLAUFVX3lxTE02NWxHT1dWMVZoa25ZaWxjYldNcGZJcTZ2VmdiOGVtcDZwSmpLbDRVOWM1b2YtTkJhSzRPaFJPMm43ZmRISkhuNnUzbGRMMUxXaHZ3anRYZGk1SmwxLWlRM1hJWEUyV21qYURhSUh1OTJnMk9IQjlXcG1QckVpMlJuVlhDRkxMMmdzRFU?oc=5",
+    "source": "Sacramento Bee",
+    "language": "en",
+    "published": "2026-12-07T17:00:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-08",
+    "title_es": "El senador del estado de California propone un proyecto de ley para reforzar la seguridad de la IA a medida que regresa la Legislatura",
+    "summary_es": "Senador del estado de California propone proyecto de ley para reforzar la seguridad de la IA mientras la Legislatura regresa Sacramento Bee"
+  },
+  {
+    "id": "4ca108bb4bb8",
+    "title": "Amodei Says Investor Made ‘Mafia-Style Threats’ Over AI Safety Bill",
+    "summary": "Amodei Says Investor Made ‘Mafia-Style Threats’ Over AI Safety Bill Unite.AI",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdnBXVVNLb0NlWWVLcXNHamJtamVPTzFTX1FLajFrOGZ0empPU0ZCYk1zOFQxOUNlcFFXNUVHd2x2X1B1eVpFN3Nja1BYWVp4ekxpenNoVlBYVFdEYTRPVF9Yd0pibDh2cWlQOWZzUHRMWmEwRTNUUUpRMkVXREJxNmxkZ0FEM3JPOG5iMTNMREw?oc=5",
+    "source": "Unite.AI",
+    "language": "en",
+    "published": "2026-12-07T16:33:08+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-08",
+    "title_es": "Amodei dice que un inversor hizo “amenazas al estilo mafioso” por el proyecto de ley de seguridad de la IA",
+    "summary_es": "Amodei dice que los inversores hicieron “amenazas al estilo mafioso” por el proyecto de ley de seguridad de la IA Unite.AI"
+  },
+  {
+    "id": "4ba35b95dea6",
+    "title": "Victor Vauss Expands AI Governance Services to Cover AI Agents From Every Vendor Under One Set of Rules",
+    "summary": "Victor Vauss Expands AI Governance Services to Cover AI Agents From Every Vendor Under One Set of Rules EIN Presswire",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNzlfZV9DVm1FSkxZNV9fT3NzbXFjcUMxNWJfa0xJdHhHV3p3NVJ3dUk5UUJfMHhBaVZ1aWxOWGtrVkxpMFNiVG42N0hyMVRqRFpmb1VSTlJrWE04aG9LLU9Bc1NCZWpkUlJBWFFuNUdKMUYtdzdfalFpcHdKUUF1QmMxQ0pRbjZYWHJhWnc5MThWNTFxWU9PcGpkRU1IVFVXNmVicG54aHV3dnNXZVltT3h6SjhSZHdQalpHbVUwWWkzQWFtRW00MFNpVVhZMk81V3FhcDZWaWh4c2RvYy1hR21WMFQ?oc=5",
+    "source": "EIN Presswire",
+    "language": "en",
+    "published": "2026-12-07T12:28:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-08",
+    "title_es": "Victor Vauss amplía los servicios de gobernanza de IA para cubrir a los agentes de IA de todos los proveedores bajo un conjunto de reglas",
+    "summary_es": "Victor Vauss amplía los servicios de gobernanza de IA para cubrir a los agentes de IA de todos los proveedores bajo un conjunto de reglas EIN Presswire"
+  },
+  {
+    "id": "a4af81c849e0",
+    "title": "Microsoft AI chief Mustafa Suleyman to AI labs: Stop building and updating your AI models, if you cannot",
+    "summary": "Microsoft AI chief Mustafa Suleyman to AI labs: Stop building and updating your AI models, if you cannot The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPU1Y0OTdCeEVCWk9EQXY3eThiTEpBRFhSenpyNU9Yb1VVOUdzdFZRUUpoTnFWei0yajZ1ZlJkTlpQalJldVphNFRobW1ZdjBOSFlsakhqeXdjaWJGaklyek1oYkdtd19MZ2NUazRjbG9hVTBDYkZtY2hsRzVJSFFfbEpOcE9hRm9ZaVdURjgzQU9Wem5uSWxpclhXRDgzQ1JfVmRGQUUwN1gyc2N1enUzV3E4WTZZa2ttSmQwVkk1RFV5UWdIbVNGa1A3a05vX1BHYnM5emRPN1J2YW16SkNMRUdVaExnODJ4NDd6Y081MFF3eUxHT2hGcWtBbjgxVkZxT0oxMlpoNFZBNlJCcVM3Rk5zT1TSAZoCQVVfeXFMTnZFaFNtVC11blVSWV82UE9JZUl3NzU4YVhWQ0hTZUhmV3lmV29hU2MtYy14SzQ1Mk0yZ1ljZUNGTnByVzNRUmEtQ25pdjZQRTZSa2VDV0NwT09URFVVWS03Z3RmZURxN05PMEE3cmcwdXo0Q0xweHFBY0JnRTAyN3ZIY3MzRmtJRmRVem13YzUzTjd6akhmdTBZQ2Y1SnFzMk5JRGdfNVRtb1BaUTVPSHJ6RXppdlBVQmEtcEFRZFh3OWYtYmc5SkQ5VnJyWnhIMkRlbG13YTl4Yk5ZYTMtcTdtQjNQYUd5SW1pWGVKMWxWbjNXbEltdXN3b3pVZXJORXE0azlIendYSnpPeGFxZTVTY3VkdHlRQ2Jn?oc=5",
+    "source": "The Times of India",
+    "language": "en",
+    "published": "2026-12-07T11:31:00+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-08",
+    "title_es": "El jefe de IA de Microsoft, Mustafa Suleyman, a los laboratorios de IA: dejen de construir y actualizar sus modelos de IA, si no pueden",
+    "summary_es": "El jefe de IA de Microsoft, Mustafa Suleyman, a los laboratorios de IA: dejen de construir y actualizar sus modelos de IA, si no pueden hacerlo The Times of India"
+  },
+  {
+    "id": "d7d08041ce69",
+    "title": "Geoffrey Hinton y el futuro de los radiólogos ante la IA",
+    "summary": "Geoffrey Hinton y el futuro de los radiólogos ante la IA KarloBag.eu",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdmxqUVRwbmVLVndtd091aDBKc3FpOTZaNnlzci10MEY0NlJJVFhYdlpJWWFIbVphSC04clNHVmJUVlNnTDNwMUpLa1JPVl9UTWlyNEdaZDA0LU5EclFrc0N3RXJVQjA2TGhLOGZYaWxPend6MXNOajg4d2YwV21NLWhHVS02NFdBUjBmMGlpdkpiWkVmTm5UejBlaFdidkdfRGF3M0tGV2hBWjNHdzFGdklXbkhqRXJacDJPenVn?oc=5",
+    "source": "KarloBag.eu",
+    "language": "es",
+    "published": "2026-12-07T00:34:20+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (Español)",
+    "thinkers": [
+      "Geoffrey Hinton",
+      "Hinton & Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-08",
+    "title_es": "Geoffrey Hinton y el futuro de los radiólogos ante la IA",
+    "summary_es": "Geoffrey Hinton y el futuro de los radiólogos ante la IA KarloBag.eu"
+  },
+  {
+    "id": "0db9d036fba7",
+    "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+    "summary": "Tech giants agree to 10 rules for AI development after meeting with the King BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2cWVNQ3dKRmxHeUMyTWdkNjdlWnhUV2hEZ3NLNlEzZUNSUE9yNk54bU1XYXRFbGV4LS13UHlKMEZ5UGJfRTdIdGl4N1h6clBDaTRrWUpsZnQ3LTQ?oc=5",
+    "source": "BBC",
+    "language": "en",
+    "published": "2026-12-04T18:26:00+00:00",
+    "feed_name": "Stuart Russell (English)",
+    "thinkers": [
+      "Stuart Russell"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-08",
+    "title_es": "Los gigantes tecnológicos acuerdan 10 reglas para el desarrollo de la IA tras reunirse con el Rey",
+    "summary_es": "Los gigantes tecnológicos acuerdan 10 reglas para el desarrollo de la IA después de reunirse con el rey BBC"
+  },
+  {
     "id": "21ed88a6276f",
     "title": "Anthropic CEO Dario Amodei admits errors in leaked AI safety draft",
     "summary": "Anthropic CEO Dario Amodei admits errors in leaked AI safety draft Crypto Briefing",
