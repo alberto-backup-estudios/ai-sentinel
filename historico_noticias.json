@@ -1,5 +1,324 @@
 [
   {
+    "id": "af8693c068f5",
+    "title": "Microsoft says AI safety can’t wait; AI agents should be governed as if they were insider threats",
+    "summary": "Microsoft says AI safety can’t wait; AI agents should be governed as if they were insider threats Computerworld",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUS1VcmFPYjFmWVZrNjhXZWlIcXVXODVJNmN1SE82Z0FLM3VPSDlhX3hxQm5iZHFoN0Mwb2NGQ2RFYWNtc21mUGlfeHhSQVFDTnZkMnFWN05RMmRxOUNZYk96b3I3dnFkdkdCY2pfY2RRdXJfRU1UczNPSEx0X3lXbU9QeTZ2VVpjd0N6Ym9FSHotWDhmU0Q3RXNDUDdRMVh2b0t2aG9uSFE2YXNudjlPc2hHYTZqOFcwaldKSjA1MmZ3NzhHelM0eFpfaGtrdW52SGJCc2ttX1kycS1TTXRZ?oc=5",
+    "source": "Computerworld",
+    "language": "en",
+    "published": "2026-12-09T03:09:48+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-09",
+    "title_es": "Microsoft dice que la seguridad de la IA no puede esperar; Los agentes de IA deberían ser gobernados como si fueran amenazas internas",
+    "summary_es": "Microsoft dice que la seguridad de la IA no puede esperar; Los agentes de IA deberían ser gobernados como si fueran amenazas internas."
+  },
+  {
+    "id": "82fa863ed439",
+    "title": "Public AI compute for evaluation: Fei-Fei Li's call and what the NAIRR pilot already offers",
+    "summary": "Public AI compute for evaluation: Fei-Fei Li's call and what the NAIRR pilot already offers NeoTeo",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN2s1dXg3ZFpxZkhrZ1BwWDF6NG9MSzdoOVpyS1NQM2ZvNHlxMVFsN3VYR2JGTzM4Z1FzVE9aMzdFUEFCU1VPSzFLVVBvUUJmQ1hhWXQwU3Vic09IeTZOTDd5UElsUnB6dmZyZjlXUHNBZWdBSVlqRXhHS05nak9fM0RkNk9fSmhONGNFWW40MS1DS2JMcU55T1dRanNUUXZvZWZYY2JtZ250aXVEYXV5VnJQdHd2Zw?oc=5",
+    "source": "NeoTeo",
+    "language": "en",
+    "published": "2026-12-09T01:06:14+00:00",
+    "feed_name": "Fei-Fei Li (English)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-09",
+    "title_es": "Computación pública de IA para evaluación: la llamada de Fei-Fei Li y lo que ya ofrece el piloto de NAIRR",
+    "summary_es": "Computación pública de IA para evaluación: la llamada de Fei-Fei Li y lo que el piloto de NAIRR ya ofrece a NeoTeo"
+  },
+  {
+    "id": "7f11b0c09e3d",
+    "title": "Cómputo público para evaluar IA: la propuesta de Fei-Fei Li y lo que ya ofrece el piloto NAIRR",
+    "summary": "Cómputo público para evaluar IA: la propuesta de Fei-Fei Li y lo que ya ofrece el piloto NAIRR NeoTeo",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVFp4eVJQTDdmd2x5VTE0VGZXaFplQWVFcFpqWFhUMGRNNWo5dWV0ZXA4ZDdnS3NGSlRoTGRuZFgzUEp5T2NGWHFEb1BHYjVucmxfOXJnNnotQjFLV05fLWdhX3FwSDBfNWY2NFltZFZmY3h3YUpaRndRLU1lNHVFcmhZUjVaQWhlZDVHS3FiemJ5ZEQydnl2ZklhbXFCU051dHdaZlBuNnJrMzV2LVpBMDFzQUx5R1dTTTlr?oc=5",
+    "source": "NeoTeo",
+    "language": "es",
+    "published": "2026-12-09T01:05:51+00:00",
+    "feed_name": "Fei-Fei Li (Español)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-09",
+    "title_es": "Cómputo público para evaluar IA: la propuesta de Fei-Fei Li y lo que ya ofrece el piloto NAIRR",
+    "summary_es": "Cómputo público para evaluar IA: la propuesta de Fei-Fei Li y lo que ya ofrece el piloto NAIRR NeoTeo"
+  },
+  {
+    "id": "194f7367e030",
+    "title": "Incoming Caucus Chair Ted Lieu Readies AI Safety Bill, Pushes Kill Switch",
+    "summary": "Incoming Caucus Chair Ted Lieu Readies AI Safety Bill, Pushes Kill Switch Broadband Breakfast",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVmFjWG4zdC1MaGY0Yk9KbE90Zm1GQm9wWncwVDlzMGNJQVpFLThBRDA3YjZ0X3h6emtuMnpwYTRLSDBaVXZLdkhqY1hmbFYxM1J2MmEtOFN4UTEyakdqa1JNRFNuVmhILWdHS0ZYYnRHNzAySm5wRXFVN3dMdkxuNEtDYU1vcENhZTRSWFFLQ0Q4REgzSkJjeUZ5aXF0Z2Q0UFAybmtYaw?oc=5",
+    "source": "Broadband Breakfast",
+    "language": "en",
+    "published": "2026-12-08T23:58:40+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-09",
+    "title_es": "El presidente entrante del comité, Ted Lieu, prepara un proyecto de ley sobre seguridad de la IA y presiona el interruptor de apagado",
+    "summary_es": "El presidente entrante del comité, Ted Lieu, prepara un proyecto de ley sobre seguridad de la IA e impulsa el desayuno de banda ancha con interruptor de apagado"
+  },
+  {
+    "id": "8fc7c380c7ec",
+    "title": "Microsoft AI: Suleyman prevé IA superhumana en 2027",
+    "summary": "Microsoft AI: Suleyman prevé IA superhumana en 2027 El Ecosistema Startup",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ01rV1o3RTJHdFhxbXpaY2R6V3JTTFlXaXlHYlRlSHFQYXAwOW42UTk4LWppZTkyVUk2emlmYUU3VUxkNzRGdmNfeWp0VWJxX0xERHI2bFFlY3ZXNHlEeHM5TUNRT1pPVGRDbDZxVEpXMzJ1a3RIX3JMMUtqN3hhaGZDbGRtUV9R?oc=5",
+    "source": "El Ecosistema Startup",
+    "language": "es",
+    "published": "2026-12-08T23:51:42+00:00",
+    "feed_name": "Mustafa Suleyman (Español)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-09",
+    "title_es": "Microsoft AI: Suleyman prevé IA superhumana en 2027",
+    "summary_es": "Microsoft AI: Suleyman prevé IA superhumana en 2027 El Ecosistema Startup"
+  },
+  {
+    "id": "1302b4375b51",
+    "title": "A.I. Safety Bills in Congress: Which Ones Could Pass?",
+    "summary": "A.I. Safety Bills in Congress: Which Ones Could Pass? Puck",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZEhOZEVfMWktMk50U0pIVm50RWIwb0Q2b1NYelJ2amdEdkJYNzI1N24zNUw0dVd0ZUp3T3FzMXZiWElNcFNvUHpaWXg2TTJaNXF0STRkczE4UTNycGRrWUJ5bXZULUg2blh1WFJKNzdvZEFUZG5jMFFDT25UeXVnRUZhUHY?oc=5",
+    "source": "Puck",
+    "language": "en",
+    "published": "2026-12-08T23:47:15+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-09",
+    "title_es": "AI. Proyectos de ley de seguridad en el Congreso: ¿Cuáles podrían aprobarse?",
+    "summary_es": "AI. Proyectos de ley de seguridad en el Congreso: ¿Cuáles podrían aprobarse? Disco"
+  },
+  {
+    "id": "849cb5ee580f",
+    "title": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
+    "summary": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdFFRQXNwa0lTYlN0YzFoWFZBaEN1UVlsSS11eDFOMm5KVkRJQUY0UWx2enVJcmJvNEdSMk9hN2c3UFlGZEVhR0ZIRm4zOGNMY1lHRVBXTUx0X0Jqdm01Skx4VDRyMXRwYUd2QzRUNEQ5bVZ2cnhXN1BhNi1QX2dFR1UxWEFwR2pYUUlFVXJpTUQwMEtuUnpPZ1A3S2RIWUhoU1VCd21LQXFURE5Yb0pWZWlTaUJCVHh2emUyRnJlZw?oc=5",
+    "source": "TIKR.com",
+    "language": "en",
+    "published": "2026-12-08T23:03:16+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-09",
+    "title_es": "Satya Nadella dice que \"la seguridad de la IA no puede esperar\". Microsoft puede permitirse reglas que ralentizan OpenAI y Anthropic",
+    "summary_es": "Satya Nadella dice que \"la seguridad de la IA no puede esperar\". Microsoft puede permitirse reglas que frenan OpenAI y Anthropic TIKR.com"
+  },
+  {
+    "id": "b2e32492d779",
+    "title": "Microsoft president calls for AI safety guardrails, \"legal limits\"",
+    "summary": "Microsoft president calls for AI safety guardrails, \"legal limits\" CBS News",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlgzTXFTQWgzMG91WFZqSHNkbFpYUG5oa0FlNmx0VUpHcS1jcE5nallFWVdBbko4ajhRUkZ4bEU0SF90TTJNa0VxTERfaXkxaW5zQmFZWGZQUC1NM3YyR0l6QmhHYVp3UnFsNTJMTEE3S09PVWNycm5LZk9YcGFuUEpGc2xYaWNVcmd0VXYxYzFhVXNwWGlSQ24tS3hTbS1RY1R5Ng?oc=5",
+    "source": "CBS News",
+    "language": "en",
+    "published": "2026-12-08T22:30:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-09",
+    "title_es": "El presidente de Microsoft pide barreras de seguridad para la IA y \"límites legales\"",
+    "summary_es": "El presidente de Microsoft pide barreras de seguridad para la IA y \"límites legales\" CBS News"
+  },
+  {
+    "id": "fc6692a15f53",
+    "title": "Big Tech needs to distribute responsibility of AI safety: Microsoft president",
+    "summary": "Big Tech needs to distribute responsibility of AI safety: Microsoft president Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSktDNTJfOFhtSjcyVXFWdlZIeTRiTl8ycFIxaVpYUjA4TmlWeHJSRWwxMkJoOUFYU3o4QlE1cjJsZ1RETzhzaFhobVNOZURhUkdtdzlsTkItSDJuLW50dFB6UG92V0JwakZnVUkxN1VFT0JvWEtFZlhlWlFGRmJ5VVBGQ3d6bzJ6dFROQVVETlI?oc=5",
+    "source": "Yahoo Finance",
+    "language": "en",
+    "published": "2026-12-08T22:30:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-09",
+    "title_es": "Big Tech necesita distribuir la responsabilidad de la seguridad de la IA: presidente de Microsoft",
+    "summary_es": "Las grandes tecnológicas necesitan distribuir la responsabilidad de la seguridad de la IA: presidente de Microsoft Yahoo Finanzas"
+  },
+  {
+    "id": "a0f682b76e61",
+    "title": "Microsoft (MSFT) Urges Congress To Pass A Bipartisan AI Safety Law",
+    "summary": "Microsoft (MSFT) Urges Congress To Pass A Bipartisan AI Safety Law Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0I3MUNPQUE2UHk0N0VycWRBZ0dTRWt2RkVwX3dTal9CQXJyYWZQZFhSbjREeVdLRHFJLUFJMmF5dFljNXVGMVFPVWdIZ1Ewb3p1UDY3eW1GMlRrSWNWNkFTRWllVzhNc3BsV2phdVJkY2lXajAtVXJ5Uml2WFJSSVVuNjhEbUtGV3pFZmpPcnRwSHpaanNMcVJaV0txd1U?oc=5",
+    "source": "Yahoo Finance",
+    "language": "en",
+    "published": "2026-12-08T22:08:27+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-09",
+    "title_es": "Microsoft (MSFT) insta al Congreso a aprobar una ley bipartidista de seguridad de la IA",
+    "summary_es": "Microsoft (MSFT) insta al Congreso a aprobar una ley bipartidista de seguridad de la IA Yahoo Finanzas"
+  },
+  {
+    "id": "20b8ad0d7f7b",
+    "title": "Microsoft president urges action on AI safety: 4 key takeaways",
+    "summary": "Microsoft president urges action on AI safety: 4 key takeaways PRWeek",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFZ1cHRldERaV0pzVG45bjdVVzMwbVppRE1GMXU0Y0FESUxKeDN0Q3RnR1pnYTdqZTZRQjBGNG04S3hQd1M1blFCQzNwa182NS16T0FJVElXeWY5R181anphNmZYRGJMQXl5VVNHa2NuUzFNRWhkaEFlMm5uZVc2TnRVWGZPRTR1czhyeGNfTFlHWUxJY2pBT3hsMEQwQQ?oc=5",
+    "source": "PRWeek",
+    "language": "en",
+    "published": "2026-12-08T22:01:22+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-09",
+    "title_es": "El presidente de Microsoft insta a tomar medidas sobre la seguridad de la IA: cuatro conclusiones clave",
+    "summary_es": "El presidente de Microsoft insta a tomar medidas sobre la seguridad de la IA: 4 conclusiones clave PRWeek"
+  },
+  {
+    "id": "4f67c3b4b6b0",
+    "title": "Newsom plans executive order to fast-track AI safety laws — before they pass",
+    "summary": "Newsom plans executive order to fast-track AI safety laws — before they pass Lassen County News",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbTBHNVBxVHg3ZTI3bm5lakJWc3VuQ2xRcmdPQkhhbWV0TFQ5ckNwSUVtV282UjlwY3dZLW5SR1lWa2RwZXBEMGxEcnJtX0cxaFhuZjROQWdqdjIycmFEclB5eW1iRml5U18yYnY4Y1FPWFdWb1ZzUjV2elZYSlFiSy1pY2FjMFl1WmpLb2o4RnFaZVBIX0tqMTlyT3FPVTVOMHdR?oc=5",
+    "source": "Lassen County News",
+    "language": "en",
+    "published": "2026-12-08T21:00:14+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-09",
+    "title_es": "Newsom planea una orden ejecutiva para acelerar las leyes de seguridad de IA, antes de que se aprueben",
+    "summary_es": "Newsom planea una orden ejecutiva para acelerar las leyes de seguridad de IA, antes de que se aprueben Lassen County News"
+  },
+  {
+    "id": "e3bb92665356",
+    "title": "Microsoft’s Brad Smith says ‘AI safety can’t wait,’ urges federal regulation",
+    "summary": "Microsoft’s Brad Smith says ‘AI safety can’t wait,’ urges federal regulation Fierce Healthcare",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQclhRaS1HcEc0c0ZEM2lYNFhmNENzMnNOVDQ2eEFWNXpjeEpfSHhETjdfejBkNUhUTUJmNl9SV1BYNDJYaGtPMW9oNHFTR0RFTFdwZmZud0pLTUhWaGtKd0tPT1pMOUNSN1gyRkhxZ1FqM0NCcVZtSDlLLWpQdWpnY19XamJlYTNyT2hzcENIdjJHX0tyMjg0TW5QajRjMS1vdjdZY2l3NExLcEVPSmcxdG42SWpBN3pvR25ibWMwNXc?oc=5",
+    "source": "Fierce Healthcare",
+    "language": "en",
+    "published": "2026-12-08T20:00:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-09",
+    "title_es": "Brad Smith de Microsoft dice que \"la seguridad de la IA no puede esperar\" e insta a una regulación federal",
+    "summary_es": "Brad Smith de Microsoft dice que \"la seguridad de la IA no puede esperar\", insta a la regulación federal Fierce Healthcare"
+  },
+  {
+    "id": "092cd8f612bb",
+    "title": "Microsoft urges Congress to pass bipartisan AI safety legislation",
+    "summary": "Microsoft urges Congress to pass bipartisan AI safety legislation cbs19.tv",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVGtsd0YtUFpzNHlpRDRSRUNqRVBUdkgyVEs5WGFjZFZhS3VUY3V0SGczV05QOWRRSGo3WW1fRmxOTVBPUGtueFdpQS1LVjJfWjBENnFGdFZ0Tml5QVZCcVBmSW9wTml0dmo2U3ZWYkx4ZHpURzhQTWprRnQzYUI5UV9icVRockxtMldIRkYtM2V1bGQtNERvdEw4NzNhWUdnSW1KdWFsdWNFN19McFFWa2MxQkFZaVdCbDdJX0hiNVFyYnJxbzN3Nld3N0kxbll6XzJ6NWZpRDdlVk1y?oc=5",
+    "source": "cbs19.tv",
+    "language": "en",
+    "published": "2026-12-08T18:54:34+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-09",
+    "title_es": "Microsoft insta al Congreso a aprobar una legislación bipartidista sobre seguridad de la IA",
+    "summary_es": "Microsoft insta al Congreso a aprobar una legislación bipartidista sobre seguridad de la IA cbs19.tv"
+  },
+  {
+    "id": "7f147d8f3be0",
+    "title": "Microsoft’s AI chief doesn’t believe in trickle-down economics and the AI boom is no exception: ‘There’s going to be an insane deluge’",
+    "summary": "Microsoft’s AI chief doesn’t believe in trickle-down economics and the AI boom is no exception: ‘There’s going to be an insane deluge’ Fortune",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdDlDOVRPNWVKQWxfX1NLOHFLeDV3NTNRMnBwSEpLNVpGQkJsMTNhNG43bmFDUV81XzlNcGhCdGZIZUJQelVORVVzSXoyTTdoalQ5U2I0QkgtZGJuNUNuNVpIWUd2TVVSMXFpTXV5SFNvdHNSUjFwTjRZYVl1bFA4T0xaMXExclB3dkZjWUxVS1dEemRRZV9xU3A1d1V5YW8?oc=5",
+    "source": "Fortune",
+    "language": "en",
+    "published": "2026-12-08T18:01:00+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-09",
+    "title_es": "El jefe de IA de Microsoft no cree en la economía de goteo y el auge de la IA no es una excepción: \"Va a haber un diluvio demencial\"",
+    "summary_es": "El jefe de IA de Microsoft no cree en la economía de goteo y el auge de la IA no es una excepción: \"Va a haber un diluvio loco\" Fortune"
+  },
+  {
+    "id": "6a03950cb44b",
+    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+    "summary": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5",
+    "source": "CNBC",
+    "language": "en",
+    "published": "2026-12-08T12:00:01+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-09",
+    "title_es": "El presidente de Microsoft dice que la IA está \"fuera de nuestro control\" y pide una regulación de seguridad",
+    "summary_es": "El presidente de Microsoft dice que la IA está \"fuera de nuestro control\" y pide una regulación de seguridad CNBC"
+  },
+  {
+    "id": "31a49ef8b4c0",
+    "title": "Microsoft calls for AI safety law that would let the government halt dangerous model releases",
+    "summary": "Microsoft calls for AI safety law that would let the government halt dangerous model releases GeekWire",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa2ZjNk4yQWtHblVFMDlPdWx1Tk1kUjdzVENfXzBvb2tHNVBVWDgxSmtkcVBldVpJSUk1SEtpVkd4NGF1LVdzamdWekZ2cDZsazVOU3JJblpvb005ZWwyakZUOVoxWmtOWDRHNFA1MjJHUDBBSnFKbkVGRXM0Y0E4Sk5GT0tPTGM1ODhMU3NaZ09MUG9qYWpvaFdXbzN1RjlvNG1lempFeGUzaGhSejNnNG1KeS1wdjF3NGktM1ROZ2dJZw?oc=5",
+    "source": "GeekWire",
+    "language": "en",
+    "published": "2026-12-08T12:00:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-09",
+    "title_es": "Microsoft pide una ley de seguridad de IA que permitiría al gobierno detener los lanzamientos de modelos peligrosos",
+    "summary_es": "Microsoft pide una ley de seguridad de IA que permitiría al gobierno detener los lanzamientos de modelos peligrosos GeekWire"
+  },
+  {
     "id": "34de51931c77",
     "title": "Fei-Fei Li is settling into AMD and helping Lisa Su turn the chipmaker into an AI platform company",
     "summary": "Fei-Fei Li is settling into AMD and helping Lisa Su turn the chipmaker into an AI platform company Fortune",
