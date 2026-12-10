@@ -1,5 +1,350 @@
 [
   {
+    "id": "80178b262f7b",
+    "title": "The Blind Spot in AI Governance: When Trusted Models Run on Unverified Business Data",
+    "summary": "The Blind Spot in AI Governance: When Trusted Models Run on Unverified Business Data CDO Magazine",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTF81SXF1Z3VsOUhOWEg2TUFPNG1LSnlDYTZCWjFQQUdMbTNxcnhXWGdvVm1WYUxQU0k0aVcxcDNzcG4zNUJOWnlfYjNpbkJPZ3JlNXN6cFMzaDFMSzFYYkZ3Um4xSEJva09nbURQeVh1cThDUUV3MG5zUHl3MlROX1dCNE83RUxwTGJqTnhUSVVENjV4R0JuT1dyN1NnOEZLY3NUbFQ1MXNteS1QcXhyLTFGWTRrYUJVOVR1UGtjWENERDN5?oc=5",
+    "source": "CDO Magazine",
+    "language": "en",
+    "published": "2026-12-10T13:00:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-10",
+    "title_es": "El punto ciego en la gobernanza de la IA: cuando los modelos confiables se ejecutan con datos comerciales no verificados",
+    "summary_es": "El punto ciego en la gobernanza de la IA: cuando los modelos confiables se ejecutan con datos comerciales no verificados Revista CDO"
+  },
+  {
+    "id": "bd5b2344defc",
+    "title": "Bill Gates meets with lawmakers as AI safety concerns remain in focus",
+    "summary": "Bill Gates meets with lawmakers as AI safety concerns remain in focus kens5.com",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORWNoS1hnd3loRzdGWVdqRFBVNkxKZWdWUzh3ZVE2WlZRd2tUUDVKMEFmVTdQNFpmU1J4b1k5N3JKMVdDeXJoLW5QYXN4cUVwQUZyNWw5aGF5SHNCajNKRWhHQjNWRFM3SlM4VjFSUmxQS0pTbnR5eWR5ZTEtcVh1UEd2X2k2VmRjek1zOFV2WnM4UnczUUNSNWtteHFIUGJndnU3cE5xZmowM0wtLUFFRUFjSGNlQWROa2MtaUNCM0NLY3FGTXpNZlU0NWI5cFEyRV9zRjRyT05rRnJFdVE4Q0pGSmRmOENzX0NDSQ?oc=5",
+    "source": "kens5.com",
+    "language": "en",
+    "published": "2026-12-10T12:45:25+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-10",
+    "title_es": "Bill Gates se reúne con legisladores mientras las preocupaciones sobre la seguridad de la IA siguen siendo el centro de atención",
+    "summary_es": "Bill Gates se reúne con legisladores mientras las preocupaciones sobre la seguridad de la IA siguen en el centro de atención kens5.com"
+  },
+  {
+    "id": "95c6ccd586d7",
+    "title": "November 2026 – EU climate resilience proposals, UK deforestation regulation consultation, Australia’s AI safety legislation",
+    "summary": "November 2026 – EU climate resilience proposals, UK deforestation regulation consultation, Australia’s AI safety legislation S&P Global",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaEY0REJQMmN5VHgyOU5saEt2Si1LX2ZiXzhxQWRoSkFFZF9rX1R2WWFIeTQyNGQ5WGVGMjZKZGxlWHBIdWR4V2V5UUpKNnN5a3JsVFRtOHNyajRwWWF5ejJxT2x1V0FaYTl1M2RscnJCVVNpc2dCRENtQ1B3eWVqd2hXTHFIWE92akE?oc=5",
+    "source": "S&P Global",
+    "language": "en",
+    "published": "2026-12-10T11:02:40+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-10",
+    "title_es": "Noviembre de 2026: propuestas de resiliencia climática de la UE, consulta sobre la regulación de la deforestación en el Reino Unido, legislación de seguridad de la IA en Australia",
+    "summary_es": "Noviembre de 2026: propuestas de resiliencia climática de la UE, consulta sobre la regulación de la deforestación en el Reino Unido, legislación de seguridad de la IA en Australia S&P Global"
+  },
+  {
+    "id": "0ddfb541d6d1",
+    "title": "China urges global cooperation on AI governance: spokeswoman",
+    "summary": "China urges global cooperation on AI governance: spokeswoman 巴士的報",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYlhmYnE5MlMyS1JxMHZRVzVhRGNYZjFPWE5odV9pWV85SGhMUzVNeXo0Y1pMeWpGUUprOUt1cklNME1MLXRkSjBPN1dTQ3M5c1gzcXVldTRiSmNmUnQ4RU5QSUFLQVd2MmF2VmFpbDhNQ2RIeUJ2dnV6c3pYSW5mRUpzVjYzcVhGR0RvT2tsZ2xSTDU4VUNRNFBLQ3c1YTZzR3BJeHo3aGpZcUQ4NlZXaA?oc=5",
+    "source": "巴士的報",
+    "language": "en",
+    "published": "2026-12-10T10:47:18+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-10",
+    "title_es": "China insta a cooperación global en gobernanza de IA: portavoz",
+    "summary_es": "China insta a la cooperación global sobre la gobernanza de la IA: el informe del autobús reina"
+  },
+  {
+    "id": "3669913304ea",
+    "title": "Who is Yoshua Bengio? The 'godfather of AI' warning Australia about AI-fuelled cyber attacks",
+    "summary": "Who is Yoshua Bengio? The 'godfather of AI' warning Australia about AI-fuelled cyber attacks Nacionale",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUTJkMXh5anpNOVpVOV82T0s0YXZYZzNXUWNoTDVrYmZKYXRoa0J2V3pLakZpdnk3TUIydm0wNHhkUDBEUjYwQ0FPb2l2WE1vRWlsMG9MTTBFakFtXy1MdlVKTTBZYkhMQ0VKSl9BeUFIRkFvTHotTlEzd1B1YTkyNEJPdm1mXzZNNkxoNlhhQW1JT1JFbHFjNU43bnNpY3ktc19sMlRFRHgtZw?oc=5",
+    "source": "Nacionale",
+    "language": "en",
+    "published": "2026-12-10T10:34:17+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Yoshua Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-10",
+    "title_es": "¿Quién es Yoshua Bengio? El 'padrino de la IA' advierte a Australia sobre los ciberataques impulsados ​​por la IA",
+    "summary_es": "¿Quién es Yoshua Bengio? El 'padrino de la IA' advierte a Australia sobre los ciberataques impulsados ​​por la IA Nacionale"
+  },
+  {
+    "id": "c24466f896f4",
+    "title": "HP Wolf and WXP: Expanding AI Governance and Cybersecurity",
+    "summary": "HP Wolf and WXP: Expanding AI Governance and Cybersecurity AI Magazine",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOEh1OExjc2pFLVViMERocUtiVlZMMnJ3eURSZUFVT2ZRRFQ1TTdSdEZmdlNuZDN5dXQycm9wRmg3dGd3UEFlckxHS2NDMXBCWlR0UGdkaVEzaTJmeDV3ZGtBTmlkcjZGOWZyM3lHYmtsY3JMaXFWS3V3RGZyNnhnZlJCMUNtOVp4cVNxeHNMdFJ3NU13aVVINzA4UGRMQ1BOWmtYT3VzMFE?oc=5",
+    "source": "AI Magazine",
+    "language": "en",
+    "published": "2026-12-10T10:30:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-10",
+    "title_es": "HP Wolf y WXP: Ampliando la gobernanza de la IA y la ciberseguridad",
+    "summary_es": "HP Wolf y WXP: Ampliando la gobernanza de la IA y la ciberseguridad Revista AI"
+  },
+  {
+    "id": "de6ac8237e6b",
+    "title": "Yoshua Bengio Urges Governments to Accelerate AI Regulation",
+    "summary": "Yoshua Bengio Urges Governments to Accelerate AI Regulation www.suaralandak.co.id",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QTnZwWkhUMzhpWmg1aVA1S1JrVnhqS0o2RUFaRG5vNUt2blRjajR6QzZhZWptSXM3bTU5YnFSelMwQTBKVXdUdWo1ejRGcFVCR21zVVpYaVpmakRXejU5cmZ4eTQyaDU3YWFV?oc=5",
+    "source": "www.suaralandak.co.id",
+    "language": "en",
+    "published": "2026-12-10T09:34:19+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Yoshua Bengio"
+    ],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-10",
+    "title_es": "Yoshua Bengio insta a los gobiernos a acelerar la regulación de la IA",
+    "summary_es": "Yoshua Bengio insta a los gobiernos a acelerar la regulación de la IA www.suaralandak.co.id"
+  },
+  {
+    "id": "dba7237d183e",
+    "title": "'Godfather of AI' Yoshua Bengio calls for rapid regulation - ABC News & Headlines – Australian Broadcasting Corporation",
+    "summary": "'Godfather of AI' Yoshua Bengio calls for rapid regulation ABC News & Headlines – Australian Broadcasting Corporation",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFNTS2Z1ZFR1eXNkdDdWNk1pejJMY2Y0dXJERGxtVE12ZGEwb3NTMHJnSlVubldyWlJzczVaX3VhS09pZFFqa2ZlSDRnQy1JMEd3Q1c2MjlSN2RpeDRMSk5GZnlSa1VRY29iTEZTS2ZaeFNpc2VKMVNwTFFrTy1LcXdCSVJyYWJ3QlNXZ3V4RFQ1enc3ZDNiOW1XbUcxY0k0M3pELTZFdzNkdw?oc=5",
+    "source": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "language": "en",
+    "published": "2026-12-10T09:09:29+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Yoshua Bengio"
+    ],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-10",
+    "title_es": "El 'padrino de la IA' Yoshua Bengio pide una regulación rápida - ABC News & Headlines – Australian Broadcasting Corporation",
+    "summary_es": "El 'padrino de la IA' Yoshua Bengio pide una regulación rápida ABC News & Headlines – Australian Broadcasting Corporation"
+  },
+  {
+    "id": "f91a117ff815",
+    "title": "'Godfather' of AI issues stark warning after swathe of cyber attacks - ABC News & Headlines – Australian Broadcasting Corporation",
+    "summary": "'Godfather' of AI issues stark warning after swathe of cyber attacks ABC News & Headlines – Australian Broadcasting Corporation",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUERnb1RDSjFSdEczT2k5Nm1zTFNaemY0YnY1UlY1NHBvRjlQbHZ6SmhGamgwMDVDWExyc1Y2UzZrcnZvQnYxWmlGVURWX1lxelJZLUJIWTdpTTkyUXVWdjdIM1phUU01Vk5wUU01TmJHRTJFY1JBTksxdVQ2bVJPa0prZU5rSHhtRFNBbnViTnZXZ1J3cE9hQ2x3?oc=5",
+    "source": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "language": "en",
+    "published": "2026-12-10T07:02:33+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-10",
+    "title_es": "El 'padrino' de la IA emite una severa advertencia tras una serie de ciberataques - ABC News & Headlines – Australian Broadcasting Corporation",
+    "summary_es": "El 'padrino' de la IA emite una severa advertencia tras una serie de ataques cibernéticos ABC News & Headlines – Australian Broadcasting Corporation"
+  },
+  {
+    "id": "c7a65da59cc3",
+    "title": "‘Saying no to AI only pushes it into the shadows’: Jamf India Head on new AI governance controls",
+    "summary": "‘Saying no to AI only pushes it into the shadows’: Jamf India Head on new AI governance controls CRN Asia",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb0x5UDZyMU4zUHJ2cE40UGZsNUpWS2ljd0xvNHB0SkI2UXp5bDdPMzc3b2U5dUluMWU2dnJwc0hBQWt2QlM1dWhIM09xeWpTLUdGV0txRFh2NzhfN2pNZXcxd0JGcEhJbzZkWGwxYklfb3hJMmxvR3VQOWwycG9VTHNTSTVnNU1LUnBGY1Q3aG9fMHpJbjY5VHkxSXFLSlNTLUJuemFxSk5WaWpJeW1WZXRveFVhNjB5WkxHOHY5OGc3dFhVMlQ1X3FoNDQwZw?oc=5",
+    "source": "CRN Asia",
+    "language": "en",
+    "published": "2026-12-10T06:40:09+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-10",
+    "title_es": "“Decir no a la IA sólo la empuja a las sombras”: Jamf India Head sobre los nuevos controles de gobernanza de la IA",
+    "summary_es": "“Decir no a la IA sólo la empuja a las sombras”: Jefe de Jamf India sobre nuevos controles de gobernanza de la IA CRN Asia"
+  },
+  {
+    "id": "76e604146304",
+    "title": "The Stop AI Now (SAIN) Plan",
+    "summary": "This is a copy of my essay The SAIN Plan . I've also Tweeted about it here . --------------------------------------------------------------------------------------------------- The world should seek to coordinate around what I call the Stop AI Now (SAIN) Plan: Institute an immediate, indefinite, international moratorium on frontier AI developmen...",
+    "link": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1",
+    "source": "Alignment Forum (Técnico)",
+    "language": "en",
+    "published": "2026-12-10T04:27:28+00:00",
+    "feed_name": "Alignment Forum (Técnico)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-10",
+    "title_es": "El plan Stop AI Now (SAIN)",
+    "summary_es": "Esta es una copia de mi ensayo El Plan SAIN. También tuiteé sobre esto aquí. --------------------------------------------------------------------------------------------------- El mundo debería buscar coordinarse en torno a lo que yo llamo el Plan Stop AI Now (SAIN): Instituir una moratoria internacional inmediata e indefinida sobre el desarrollo fronterizo de la IA..."
+  },
+  {
+    "id": "b81d69bec9e6",
+    "title": "AI building AI: Yoshua Bengio in conversation",
+    "summary": "AI building AI: Yoshua Bengio in conversation Superpower Daily",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQjN0QTN5N0Q4c09KTHM2cnZPTnM5TTNfeEkwa1dqTm1vQ3ZoV0pLaFRaNGpqQ0NJTUZvaHhCRk9xVGlldG9NYXVvdkk3ZWxrWmZZa3FiRE1adkFXa1NJVjRScTdpQmZ2cmR2RGJIX3RTZFZnUTFXOFdOS2pCcHFfMmVjTjdRbkVNWXlZVWNVRjh2YWlXX3QzRXIzclFwd2wta1hQdzVUeTR5eGFobHFZdllaOXp6MFU?oc=5",
+    "source": "Superpower Daily",
+    "language": "en",
+    "published": "2026-12-10T04:23:10+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Yoshua Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-10",
+    "title_es": "IA construyendo IA: Yoshua Bengio en conversación",
+    "summary_es": "IA construyendo IA: Yoshua Bengio en conversación Superpower Daily"
+  },
+  {
+    "id": "1bffe1f742af",
+    "title": "Anticipándose a la era cuántica: las selecciones de seguridad de la IA suben un 457% y un 119%",
+    "summary": "Anticipándose a la era cuántica: las selecciones de seguridad de la IA suben un 457% y un 119% Investing.com España",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVkVtUHROb0t6TkdhNEVIMERiU2dYTi1BRE9XdGdidmk0WkhMa2twSUxHbUpHV1RwX0xDNGdFWVRFOGlhYVlTWEt5aFAxYVJCZFhqMzVLUk96RTEybW9ONmlJV0lOQ2tmdXgxUnBNR21OZWhHZG1vQzhGajlBY2hvejhrNF9NQ2pLWTFSOUt2MWRGY2pRVEMtNzZtSFdRODNtb21aYVlHZWJuQjA5bWYza09PQUFqaVZEVFQyUWtiY2RQUHdOZGc?oc=5",
+    "source": "Investing.com España",
+    "language": "es",
+    "published": "2026-12-10T04:18:00+00:00",
+    "feed_name": "Seguridad y Riesgo Existencial (Español)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-10",
+    "title_es": "Anticipándose a la era cuántica: las selecciones de seguridad de la IA suben un 457% y un 119%",
+    "summary_es": "Anticipándose a la era cuántica: las selecciones de seguridad de la IA suben un 457% y un 119% Investing.com España"
+  },
+  {
+    "id": "5ceec811590e",
+    "title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff",
+    "summary": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff SiliconANGLE",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZEV0OE9zWktOdUZVdmxkVUI5ckg4Z3ItNHBMd1p0SUZKTFVTelZsd19YTmk4YUZTXzIwQWsyYUpVQlhsTVktcmVkRElsYnpGcjhsX2xzNGU1YU5leWxDOXV3MDRCRG1oU2dyd0JQZDRVbFlyNzVqc1ZCWk5YY2JDRGo5cjc1XzRVNWhpWWUxckZJWjgxTE5Cd0dBYU5aeGE0ZmpzdHpibUx0NVQ2MFRKXzZnRW9yUVcyV3U5NXFsbTA3bVMxRHhaWEh4Z0Vud1BMVzFzRUZOOWgtNHk4X3YxVllTcw?oc=5",
+    "source": "SiliconANGLE",
+    "language": "en",
+    "published": "2026-12-10T03:42:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-10",
+    "title_es": "Startup Magic pasa del desarrollo de modelos de frontera a la investigación de seguridad de la IA después de despedir a un tercio de su personal",
+    "summary_es": "Startup Magic pasa del desarrollo de modelos de frontera a la investigación de seguridad de la IA después de despedir a un tercio de su personal SiliconANGLE"
+  },
+  {
+    "id": "a62aa03b0a3c",
+    "title": "Microsoft urges AI safety laws as oversight risks grow",
+    "summary": "Microsoft urges AI safety laws as oversight risks grow Hürriyet Daily News",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS0h5UzNRQS0xRURDYjVjMUZTbUFVbUJIRTRNeHdDMFZHYjR5Zk1KS1VscnpjMFpOUzYxZ28tSS12aHhaRXJRalVlYkk5Y1QwN0JMUGwycjJ1bk9SRmRQbEpJNkdISTFpZjBOdHBtUUI2dWZJbE0xT1EwRkVHV1otaWFyNS1HTndZbmVMSEtWWGNySTZaMDhLQk8zMA?oc=5",
+    "source": "Hürriyet Daily News",
+    "language": "en",
+    "published": "2026-12-10T02:55:26+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-10",
+    "title_es": "Microsoft insta a leyes de seguridad de IA a medida que aumentan los riesgos de supervisión",
+    "summary_es": "Microsoft insta a implementar leyes de seguridad de IA a medida que aumentan los riesgos de supervisión Hürriyet Daily News"
+  },
+  {
+    "id": "5a029d95618c",
+    "title": "FINRA: Compliance teams at financial firms facing a host of challenges, especially AI governance",
+    "summary": "FINRA: Compliance teams at financial firms facing a host of challenges, especially AI governance Compliance Week",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNTROYnlLYk1TakNWc09OdmtyZ2FLd3BNa2FPYWxSczVyQUhIY0ZvVUx6TlBFYXVMTS1qRHVBRXh0Sk9xUld4Ny1MbjItRmo3UUMzdldZR3I0aHozbGdQUXNDd2VJekQxNG5UcF9lamN0U0U5LUFhaG9NUjFiNnpQeC1zNHhvYXM3RWxCMm9HNDRIUzZlczNDYWl1cU1zb09YOXJORlVCLThNRU9jQXh4emZiVDJzREdGVm84NTRuTmRQMzR2aWkzVndRRlVTSUtma3dTTFJDak5YWWVvR1E?oc=5",
+    "source": "Compliance Week",
+    "language": "en",
+    "published": "2026-12-09T22:21:05+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-10",
+    "title_es": "FINRA: Los equipos de cumplimiento de las empresas financieras enfrentan una serie de desafíos, especialmente la gobernanza de la IA",
+    "summary_es": "FINRA: Los equipos de cumplimiento de las empresas financieras enfrentan una serie de desafíos, especialmente la Semana del Cumplimiento de la gobernanza de la IA"
+  },
+  {
+    "id": "d5f551d40a95",
+    "title": "Why AMD shares are surging over 3% on Wednesday?",
+    "summary": "Why AMD shares are surging over 3% on Wednesday? TradingView",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMVdFZlpUZ1dVTDdnaGd6YjBfVHVDVHZieFZYNTB5SW9YMlp6Vm9mN1ZJSGcteUg2QUotMlZFSWpEbm1SZzBsQ1dKYVZfNTNCaFB4QlRnQW1QVmZKSkZsbks5Sm10WjJTbG1VT0otTExsY1M3ZnV2THhJQ3U0LU9FeXBKTkF5aFF0bHdWZ25wNUtENjlkZFo4Q084V0pqQl9MdEhGcQ?oc=5",
+    "source": "TradingView",
+    "language": "es",
+    "published": "2026-12-09T17:57:38+00:00",
+    "feed_name": "Fei-Fei Li (Español)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-10",
+    "title_es": "Why AMD shares are surging over 3% on Wednesday?",
+    "summary_es": "Why AMD shares are surging over 3% on Wednesday? TradingView"
+  },
+  {
+    "id": "b672dfeac8f3",
+    "title": "An Open Letter to Frontier AI Lab Engineers and Researchers",
+    "summary": "An Open Letter to Frontier AI Lab Engineers and Researchers The Nation",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTTM2YXFnSlktQmZzOHVtWGJCWlFRYmpxQUhTVWFaelJrZUNFdmFRTGhPdXZ3ZVlDZ2JNek5LWHVaeXVpTWpLM0pGUnNfSHVHV2JiTUpoaFlSMUlOWUI1LUstY3p4OXBjMDIyWUxZOHdCeG9KMm5mOW5wOFpiVUR1ZERFTktOQTVVVnNaZ25sM3lCNWpPQ1NMQlBB?oc=5",
+    "source": "The Nation",
+    "language": "en",
+    "published": "2026-12-08T21:29:33+00:00",
+    "feed_name": "Stuart Russell (English)",
+    "thinkers": [
+      "Stuart Russell"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-10",
+    "title_es": "Una carta abierta a los ingenieros e investigadores del laboratorio de IA de Frontier",
+    "summary_es": "Una carta abierta a los ingenieros e investigadores del laboratorio de IA de Frontier The Nation"
+  },
+  {
     "id": "41abfb0bcfcf",
     "title": "Mustafa Suleyman, jefe de IA de Microsoft, sobre cómo se extenderán los beneficios de la IA: «Va a haber un diluvio tremendo»",
     "summary": "Mustafa Suleyman, jefe de IA de Microsoft, sobre cómo se extenderán los beneficios de la IA: «Va a haber un diluvio tremendo» La Razón",
