@@ -1,5 +1,418 @@
 [
   {
+    "id": "858a45bf5bc1",
+    "title": "AI governance is now an integral part of business strategy",
+    "summary": "AI governance is now an integral part of business strategy IT Brief UK",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMzFLR01wOWdmX0dTV25vQUZXclBULW5kTlcyUWszd0JtcEFMRkhhUjd6MGhKNjBMQnFuN09JRzB0YXgzQUoxUnNLMjFnUDJGR1pBR08tbVEzRkVuR24yeXI3MVVJZzI2UjJMOUJIY09jek16cEI2dHBfa1JPb2xfdkNrNnk5Yjd0X3JzQ2pqZw?oc=5",
+    "source": "IT Brief UK",
+    "language": "en",
+    "published": "2026-12-11T08:15:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-11",
+    "title_es": "La gobernanza de la IA es ahora una parte integral de la estrategia empresarial",
+    "summary_es": "La gobernanza de la IA es ahora una parte integral de la estrategia empresarial IT Brief UK"
+  },
+  {
+    "id": "437bb112203d",
+    "title": "Google DeepMind advierte que el software puede alterar las pruebas de seguridad de la IA",
+    "summary": "Google DeepMind advierte que el software puede alterar las pruebas de seguridad de la IA DiarioBitcoin",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbm1icUg0RXptU1I1cFhLRXY5LTBCOGhsaWd1ZVdtMGs0bDQ2T0hRZmlxMmpXNVlyUHROTnJoS0ZiTjBQY0VFaGx6M2szWWdpVm5LNzJ3Wk1JZmhWbmdadFgtVVc5OHg5MmVNMjlRb0xkZ3NsSnZheHlxSDk4cW5nSHJDY0VtazBGSVZZT0xYYVg4V1dmeTNzX0ZuZUpMekdmQ1FNcmpYNzJvRHNVZzI3MndZSW9rVE5ld1FGOWMxQ0o1QjVmUFNlcFJR?oc=5",
+    "source": "DiarioBitcoin",
+    "language": "es",
+    "published": "2026-12-11T07:20:20+00:00",
+    "feed_name": "Seguridad y Riesgo Existencial (Español)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-11",
+    "title_es": "Google DeepMind advierte que el software puede alterar las pruebas de seguridad de la IA",
+    "summary_es": "Google DeepMind advierte que el software puede alterar las pruebas de seguridad de la IA DiarioBitcoin"
+  },
+  {
+    "id": "0f2abfc9ec4f",
+    "title": "Mass. eyes AI safety crackdown as backlash builds | Globe’s Power Play tiptoes around controversial power couple behind White Stadium redevelopment | Check out Contrarian Boston’s AI webinar video |",
+    "summary": "Mass. eyes AI safety crackdown as backlash builds | Globe’s Power Play tiptoes around controversial power couple behind White Stadium redevelopment | Check out Contrarian Boston’s AI webinar video | Contrarian Boston",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwVk5leHdLU1U0WVp3dVA5dUZ0a3J4X2FuV1hnZHJDODh1S205Z0NOckItNFBxbFJIbDJfWkh4c3liR2diejlGMElIM3RDMERfYVVqWTFNTHMxWW1fUnpQMllEUUxpWUJ4TEFoQ1V3dEk3S3BLR0VRNnJvQQ?oc=5",
+    "source": "Contrarian Boston",
+    "language": "en",
+    "published": "2026-12-11T06:33:18+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-11",
+    "title_es": "Mass. contempla medidas enérgicas contra la seguridad de la IA a medida que aumenta la reacción violenta | Power Play de Globe camina de puntillas en torno a la controvertida pareja de poder detrás de la remodelación del White Stadium | Vea el vídeo del seminario web sobre IA de Contrarian Boston |",
+    "summary_es": "Mass. contempla medidas enérgicas contra la seguridad de la IA a medida que aumenta la reacción violenta | Power Play de Globe camina de puntillas en torno a la controvertida pareja de poder detrás de la remodelación del White Stadium | Vea el vídeo del seminario web sobre IA de Contrarian Boston | Boston contrario"
+  },
+  {
+    "id": "41fc1e8f7847",
+    "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
+    "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+    "source": "Reuters",
+    "language": "en",
+    "published": "2026-12-11T04:38:53+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-11",
+    "title_es": "Anthropic plantea una evaluación de riesgos catastróficos de la IA, el director ejecutivo critica a los líderes tecnológicos",
+    "summary_es": "Anthropic plantea una evaluación de riesgo catastrófico de la IA y su director ejecutivo critica a los líderes tecnológicos Reuters"
+  },
+  {
+    "id": "33abf857bacc",
+    "title": "Anthropic raises catastrophic AI risk assessment as CEO Amodei slams tech bosses",
+    "summary": "Anthropic raises catastrophic AI risk assessment as CEO Amodei slams tech bosses TRT World",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAycWFMaS1HR1pUYXJLWWl6OEtaeFQ2Zi1nTHJBT0VhX05UeVZoUzZ6elJzOWEyVHcyWUozdFpQOW5UOTlCY29QMExCbTdQT3h1UDZCOXJJNU4?oc=5",
+    "source": "TRT World",
+    "language": "en",
+    "published": "2026-12-11T03:49:20+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-11",
+    "title_es": "Anthropic plantea una evaluación de riesgos catastróficos de la IA mientras el CEO Amodei critica a los jefes tecnológicos",
+    "summary_es": "Anthropic plantea una evaluación de riesgos catastróficos de la IA mientras el CEO Amodei critica a los jefes tecnológicos TRT World"
+  },
+  {
+    "id": "cb375fcc6235",
+    "title": "Runlayer Secures $90M Series B for Enterprise AI Governance Platform",
+    "summary": "Runlayer Secures $90M Series B for Enterprise AI Governance Platform HPCwire",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVXg5aV9aWDkwYkdIaTR6Slcwbk5PZHJLWHktdlZzQ1hjQmNxSkxfaTlqMEh0ZEVwQ0J4LUg1RUF5WjduUGZwd2FMc0RiZ2ZzNTJIaWVBUDdQMTVTeGpqLVpfUnRPVkFSUDZVUVMwZ3phaWhpTjlHMEF5X0pidGxXSHF4SEtXYXZ2dF96OThWZHlVMk8zTEM3eU9oTmFGcEwyLVBFSDlwbGEzampOZnFN?oc=5",
+    "source": "HPCwire",
+    "language": "en",
+    "published": "2026-12-11T02:55:29+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-11",
+    "title_es": "Runlayer obtiene 90 millones de dólares Serie B para plataforma de gobernanza de IA empresarial",
+    "summary_es": "Runlayer obtiene 90 millones de dólares Serie B para plataforma de gobernanza de IA empresarial HPCwire"
+  },
+  {
+    "id": "083c3cf21fe3",
+    "title": "Highlights from Fortune Brainstorm AI San Francisco",
+    "summary": "Highlights from Fortune Brainstorm AI San Francisco Fortune",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFFMTVNYRVdwQkt3bnA3eDkxQ0Y4bUxMNFRjXzY1QTJEcXRmR1RmNHpSOFhkaUJaWW1iZ2ZfRE1HcjNkdnhiZ1cySmZyYzdySFV0SS1kMHFaWHQ1Ti1zWWxxQ0dXYXF2TWE0YVNCZ3lwMmhiSS1lOGpyVGZudDVEMFZFMVhTWldyMDBRWWZR?oc=5",
+    "source": "Fortune",
+    "language": "en",
+    "published": "2026-12-11T02:39:00+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-11",
+    "title_es": "Lo más destacado de Fortune Brainstorm AI San Francisco",
+    "summary_es": "Lo más destacado de Fortune Brainstorm AI San Francisco Fortune"
+  },
+  {
+    "id": "172c054a4774",
+    "title": "Britain publishes draft AI safety standards before G20 talks",
+    "summary": "Britain publishes draft AI safety standards before G20 talks Reuters",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVTdaYjg0TWxDaklySDNNOE1HZXV1amNfd0t3NXJyMzdTUGk2WDFuRGd3RHNuZkl0dEkxTDlpZHVfWkNuMUlXME1HeC1TVkhDNVdLY1I2Z0dTODVsX010V21ZUnQwZVlWVEozYlgweUJSSURIZmRTYm9TT0pQaUxTWk5NYmVDeENoWEVMV3lDV2ZPQWVZS3NwWDRzVnRqTGxKMjIwUQ?oc=5",
+    "source": "Reuters",
+    "language": "en",
+    "published": "2026-12-11T02:21:04+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-11",
+    "title_es": "Gran Bretaña publica un borrador de estándares de seguridad de IA antes de las conversaciones del G20",
+    "summary_es": "Gran Bretaña publica un borrador de estándares de seguridad de IA antes de las conversaciones del G20 Reuters"
+  },
+  {
+    "id": "a9b891f567bd",
+    "title": "Microsoft warns of the dangers of unchecked AI, calls for federal safety legislation",
+    "summary": "Microsoft warns of the dangers of unchecked AI, calls for federal safety legislation Thunderword",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQzVscE9WQjB1NFY5ejU1WmViNHdZdHdlcnVzVHFLOWcxdk1fTDFkUzg5S0pGR05raTFSMmxBLWVhVUk0UU1pa1hwX0ZydlQyNms2VkFKUkpwTXdydHdzeXdJTHlIMXBfZWRSVFZrYlBxY20zczFHZDFJMmxLd19rUUZGYWRxZW1ZUzJvQ3RxZnQ4bnVvZlFURktKLTdUNW5DUTcxc0dBUm9SYzZjbWdtTlZjQ0pLMVdZampCU1ViTWxNVDhLeVFV?oc=5",
+    "source": "Thunderword",
+    "language": "en",
+    "published": "2026-12-11T01:02:36+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-11",
+    "title_es": "Microsoft advierte sobre los peligros de la IA sin control y pide una legislación federal de seguridad",
+    "summary_es": "Microsoft advierte sobre los peligros de la IA sin control y pide una legislación federal de seguridad Thunderword"
+  },
+  {
+    "id": "5282b31c9721",
+    "title": "The AI Safety Conversation Just Got Louder: Why Now Is the Time to Harden Security, Migrate Encryption, and Revisit Insurance",
+    "summary": "The AI Safety Conversation Just Got Louder: Why Now Is the Time to Harden Security, Migrate Encryption, and Revisit Insurance The National Law Review",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmVvcW54emRFUFJBcTJfWDM2bG1aekcwTEhueVc0c3FEUS0zNk9ISHRnTUlvem9YTVBvZ3NMRFNuSXlzelpYa3V2YXhxYkFLSGltcGZDNmlubERfZjRzVkFWaVBqMXFXR3VPQkUzeFh2QUgteG1YU3Q4dWtGU2hiVGJ5ZXBfZndLNml1ZkRzcmNMMHBFZktmazZmUzdITVg2STZYZFhHTFZSMXNl0gGyAUFVX3lxTE5kMVk3T2VEOHBTdS1FQnNYNzh4TFBvYmJ3cFBWalNyQnJsTlVTMHRsNksybUhNOGNLSDRfcWt6YmFMMklzWmpkcU80Z3QzaDcxTVJiTjEwN2dESVJFcWc0SVRDS2twMk1zdW9hSFFUejFPUmMyVmZVVklib2l2RU03QzFGMUtRdlV2VE1RUkdaajF3Nk02eUVIbFlOMWhraFJ1ZUYyXzhleElNUkpfdVNHTkE?oc=5",
+    "source": "The National Law Review",
+    "language": "en",
+    "published": "2026-12-11T00:39:41+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-11",
+    "title_es": "La conversación sobre la seguridad de la IA acaba de hacerse más fuerte: por qué ahora es el momento de reforzar la seguridad, migrar el cifrado y revisar los seguros",
+    "summary_es": "La conversación sobre la seguridad de la IA acaba de hacerse más fuerte: por qué ahora es el momento de reforzar la seguridad, migrar el cifrado y revisar los seguros The National Law Review"
+  },
+  {
+    "id": "287ec01b7458",
+    "title": "AI Safety Scores Fall as Industry Races for Dominance",
+    "summary": "AI Safety Scores Fall as Industry Races for Dominance BankInfoSecurity",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLTE5SDdYaDNKY0JJZjhmVE83Z0JsTTJKR1dCVi1sTkVCOWdBbW9uOF9EZlJab2tCaTlld3VOZVJTc0hrcUZTTURpeHdXSWlpS2tQaFZJMFNLV3hQRW1NWGNEa0dkMnRaUGtBT1pDandFYjRoQTI4RnVURUtSYUM4aFg2VlpfdmtwSmFjMVRHc2Jya0tacVJiY3NB?oc=5",
+    "source": "BankInfoSecurity",
+    "language": "en",
+    "published": "2026-12-10T22:30:52+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-11",
+    "title_es": "Las puntuaciones de seguridad de la IA caen a medida que la industria compite por dominar",
+    "summary_es": "Los puntajes de seguridad de la IA caen a medida que la industria compite por dominar BankInfoSecurity"
+  },
+  {
+    "id": "b008a0cb54bd",
+    "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+    "summary": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman TechCrunch",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOemM0dkJCaEhRQlFCWGVucW1ZWTM2MU5tNVkzd1ZiR0t6dm9pYURSWGpSMERiQ0pNeUlsTkY0Y25MRGlEejRmTFktbjRtaFJGTVZPd29rZ1FURnJpaDVfVFRJNHBWRjgza3hKMnVJMmt5TklRVXV6OEloMDU4cVZaRDQ1WEdRRWNBYUVjODZuQ2tTU215ajZ6azlXOFJaSER6eGlqTGxQR056OXVEQ2FENm9QcGp1dXRDVU05MGJjWWk1aEZsTTVwOVlqMTM?oc=5",
+    "source": "TechCrunch",
+    "language": "en",
+    "published": "2026-12-10T22:26:15+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-11",
+    "title_es": "Runlayer obtiene 90 millones de dólares de Iconiq, Satya Nadella y Mustafa Suleyman",
+    "summary_es": "Runlayer obtiene 90 millones de dólares de Iconiq, Satya Nadella y Mustafa Suleyman TechCrunch"
+  },
+  {
+    "id": "890a74d98472",
+    "title": "Wipfli to host webinar on AI governance and tribal sovereignty",
+    "summary": "Wipfli to host webinar on AI governance and tribal sovereignty CDC Gaming",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVGkyQ3dvVndIOUl2amNyR2I0Zlh1Q3UzLXIzZFJBTDNVXzEyU0tsU21Rc3hFUjBUY0hybTU1Rk8ybEZqYlo0RGxZaXRpWnpqRU9Zc1cxMUpxT25xR0tjRS16TlBNUVItYUdhOW03STExSC1lbTZVX0FyQ1RSVTZNZnJGS05aSV85R04ySWRn?oc=5",
+    "source": "CDC Gaming",
+    "language": "en",
+    "published": "2026-12-10T20:29:29+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-11",
+    "title_es": "Wipfli organizará un seminario web sobre gobernanza de la IA y soberanía tribal",
+    "summary_es": "Wipfli organizará un seminario web sobre gobernanza de la IA y soberanía tribal CDC Gaming"
+  },
+  {
+    "id": "36849443a657",
+    "title": "Brad Smith, presidente de Microsoft: «La seguridad de la IA no puede esperar. Necesitamos acciones audaces ahora para proteger al público»",
+    "summary": "Brad Smith, presidente de Microsoft: «La seguridad de la IA no puede esperar. Necesitamos acciones audaces ahora para proteger al público» La Razón",
+    "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQa3ViVFNiMDNsWHg4U3NXcno3TFJLNVJGb29OQVhfbmlpNGZCdkRPOGdncnNnbjlFMEJGMy04TFVhdmVxT1FONjA4NTJJX1R3ZXVSQVVpYUl6QS13a1htSjNmMG1pWWRQSFRMYzJuNUV4YVJoamxRTkFmS0ZSMkt2d2lDekh1ZmpSNnp1MFBqNlJwcEhQTGZHNVFuRU9yV1Itcm9tX1A5OWowMkZlRDJ6RTRaRnVSMnZEcjRNR0NNV2F3cHZmb2c5bUNSRXgxQkRwNGRQbS00VUlkQlpoUmVqdjl3SWJBUmRXd0V0azc3d1hJbm5sOXctdmw0SDVVOTJPakpySkZ3Z0ZiRmRXSHYzQ09YS3RQNVZldVRwdTduWVlTQ2NIdzNQaGM2S0hldjk2Qlp4ak41SEZqZzFzRVE?oc=5",
+    "source": "La Razón",
+    "language": "es",
+    "published": "2026-12-10T19:23:00+00:00",
+    "feed_name": "Seguridad y Riesgo Existencial (Español)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-11",
+    "title_es": "Brad Smith, presidente de Microsoft: «La seguridad de la IA no puede esperar. Necesitamos acciones audaces ahora para proteger al público»",
+    "summary_es": "Brad Smith, presidente de Microsoft: «La seguridad de la IA no puede esperar. Necesitamos acciones audaces ahora para proteger al público» La Razón"
+  },
+  {
+    "id": "ac3c917f6dbe",
+    "title": "AI Safety Institute proposes voluntary guardrails for frontier AI",
+    "summary": "AI Safety Institute proposes voluntary guardrails for frontier AI Computer Weekly",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWVqVzQtZEEwTFc0OTJTNkhzVEtMTmhJU3pkRzdtOVJFRkF0TlFBWkNybHhGeGdqQWZEQThEZVRucy1RZ2J6MnBlUms0MXNmV0hKSEwzM0t2TGNNbkhKbmZQemlHaXpRTEhhaGRnQnp5UnRGSkJWbHpOVDFSM0MwZ280aGxOaEY0RUV2UkhyVmxaTDlQWTJpUm5ISVNUalFpQkhqQ0padXNWV1hZNDlfRA?oc=5",
+    "source": "Computer Weekly",
+    "language": "en",
+    "published": "2026-12-10T18:29:39+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-11",
+    "title_es": "AI Safety Institute propone barreras voluntarias para la IA de frontera",
+    "summary_es": "AI Safety Institute propone barreras voluntarias para la IA fronteriza Computer Weekly"
+  },
+  {
+    "id": "d388fd098287",
+    "title": "Enterprise AI Governance, Open-Weight Cyber Offense, and Agentic Commerce Security Briefing + Video",
+    "summary": "Enterprise AI Governance, Open-Weight Cyber Offense, and Agentic Commerce Security Briefing + Video Howl.Link",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9MajRBVUlSMGtWcl81cE8yTTZ6dUpILW9URFBYeENVTVI1aXdWV1l4dEphZk1YMlJZQnFV?oc=5",
+    "source": "Howl.Link",
+    "language": "en",
+    "published": "2026-12-10T18:25:41+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-11",
+    "title_es": "Informe de seguridad sobre gobernanza empresarial de IA, delitos cibernéticos de peso abierto y comercio de agentes + vídeo",
+    "summary_es": "Informe de seguridad sobre gobernanza empresarial de IA, ciberataques de peso abierto y comercio agente + vídeo Howl.Link"
+  },
+  {
+    "id": "3899c029d93e",
+    "title": "Madrid aprueba su ley de inteligencia artificial: asistentes virtuales y menos burocracia para los ciudadanos",
+    "summary": "Madrid aprueba su ley de inteligencia artificial: asistentes virtuales y menos burocracia para los ciudadanos Libertad Digital",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTVNnQTY5MldJZ2MySHZIS1Q0bkFmczVYUlFJOGJVWGFOanhTb2ZaWlhNdUdRaEZVR1MwQlBPSm1DSlU1VzQwSDhFMVBYQ0x1eWxVekJmYUFFU3BUMExhYVdMMWdSSENUVlpwRldORElaMlpQOW9sMnhDY3FwdnNRdmJHX0xMR0phMkZsdGxCMzFmbnByRkZBNlUtcDVfY0N3NzlyUUVsM3R3SEJPaGh3LS1TcUNDQUtIT1ZDMHpiVWhNNHVSR2JRVjhSMGtmODVoNlI5ck1nMmZfTl9jZmFrUjl2TUZtNHFJUkZfZEZZTk0yd3pETEJjN1lpTdIBhgJBVV95cUxPejh1dDJZNGtNZXpIRHoyc1MtMWV1Z29nclNHQnN5eDM4MkhLa2xGeXB4UklXd0I5Mk5lM3VuazgzZWxWQzh0YVduQzEwdlZMd2txSG9LSzdoVkI4OWlVNVRLXzc2Q3YzZnlZbnk5UUgySExoLU9kV2hzUUcwcU9Xb3pManZOelppS0RjcW5Od001SGxtNTZmWUMwZTlJVzF0ZUNtcXpvVnZPdkcwM3F1NmhNV0dPbW9BZ0xqLTRtekZwUlhmNUxPMFM0QXF3aW5LYk1HUjJjZmdrU1I2TzFsWVJQdmUtZV9JMWE3TWhYd3dnUkRfY2hESUFyWGJ4NWh2al9NQVRB?oc=5",
+    "source": "Libertad Digital",
+    "language": "es",
+    "published": "2026-12-10T18:09:08+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-11",
+    "title_es": "Madrid aprueba su ley de inteligencia artificial: asistentes virtuales y menos burocracia para los ciudadanos",
+    "summary_es": "Madrid aprueba su ley de inteligencia artificial: asistentes virtuales y menos burocracia para los ciudadanos Libertad Digital"
+  },
+  {
+    "id": "ae33ad430139",
+    "title": "Lisa Su Puts \"Godmother Of AI\" Fei-Fei Li In Charge Of AMD Research, As Cathie Wood Adds $10.83 Million More AMD Stock - 24/7 Wall St.",
+    "summary": "Lisa Su Puts \"Godmother Of AI\" Fei-Fei Li In Charge Of AMD Research, As Cathie Wood Adds $10.83 Million More AMD Stock 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZmQyNm5zNm1YOHZMLXpFblA4S05BMEdyeVpVbjl5aGtaVjdDZ3puUXAzOHFIVGlLVFY1eUdxZkhia0pMR2h2R3dyMjF6VXFnQ28xbG40VmFFVXhOQ016RXpNQ1N0a24ycDViX0VGdm4xOGI1WXZ5NzMtZTM5ZXVoLXlVZXR4bVZfOV9wSEV2bFQwYmQ0T05Td0VlbTFpMGZza0pLb1JVUWVURzFRaHI4VDF3Z0t6bEFobzEwR1dWbkFHbXJaXzlReXMwNEFmdlIwUERIS3FSRXpTZU10aldFYXBiODd5di00cXpvYnNVRQ?oc=5",
+    "source": "Fei-Fei Li (English)",
+    "language": "en",
+    "published": "2026-12-10T17:35:00+00:00",
+    "feed_name": "Fei-Fei Li (English)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-11",
+    "title_es": "Lisa Su pone a la \"madrina de la IA\" Fei-Fei Li a cargo de la investigación de AMD, mientras Cathie Wood agrega $10,83 millones más en acciones de AMD - 24/7 Wall St.",
+    "summary_es": "Lisa Su pone a la \"madrina de la IA\" Fei-Fei Li a cargo de la investigación de AMD, mientras Cathie Wood agrega $10,83 millones más en acciones de AMD 24 horas al día, 7 días a la semana Wall St."
+  },
+  {
+    "id": "7a81b6253179",
+    "title": "The Frontier Model Forum Is Writing AI's Safety Rules. Who Checks Its Work?",
+    "summary": "The Frontier Model Forum Is Writing AI's Safety Rules. Who Checks Its Work? Tech Policy Press",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQVVkM3lSQmRmMEVvZWtBenZDSE1YOWtmY2o5REdmUEJqSjVkOTNYQ3JiOTN1d0lKS3dTN2hBSmNmdGNNRXdEclJnTEZVdHYtMjFobGNyYnJMZDJuZE1Ba1pmbVJiNU1oTXZvNzBKcGlHR243OGExdzZvSnNJOWpJZjZmdmxnbmhZMERPZ0lLZk44b2pkdUx1em5peGswelRPcF9vXw?oc=5",
+    "source": "Tech Policy Press",
+    "language": "en",
+    "published": "2026-12-10T14:57:47+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-11",
+    "title_es": "El Frontier Model Forum está redactando las reglas de seguridad de la IA. ¿Quién controla su trabajo?",
+    "summary_es": "El Frontier Model Forum está redactando las reglas de seguridad de la IA. ¿Quién controla su trabajo? Prensa de política tecnológica"
+  },
+  {
+    "id": "2208652e6d42",
+    "title": "What was the OpenAI Hugging Face hack Yoshua Bengio called a 'warning shot'?",
+    "summary": "What was the OpenAI Hugging Face hack Yoshua Bengio called a 'warning shot'? Nacionale",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2wtOGw4VUFvWVpMRGZzVjQzZFF4ajZ4TXRCYllBMnRKT0FyMHQ4VHl6Y1ZoODhRb1haYzI2UHhkSDBDMFdYSGFrOEN1SUpsbEZyZldnUE0wRFlsbWhLYklMSk5YSDhxaFVydGhIUjJ6ak9EeV9ST2ttZWJsU2k2blVENGFMSWZUekJZN2hoM1ZkZDRiOXBqdG5kcU0yemxHUGxpaEpzV2VBc00?oc=5",
+    "source": "Nacionale",
+    "language": "en",
+    "published": "2026-12-10T12:12:46+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Yoshua Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-11",
+    "title_es": "¿Qué fue el truco de OpenAI Hugging Face que Yoshua Bengio llamó un 'disparo de advertencia'?",
+    "summary_es": "¿Qué fue el truco de OpenAI Hugging Face que Yoshua Bengio llamó un 'disparo de advertencia'? Nacional"
+  },
+  {
+    "id": "9dfff523297c",
+    "title": "Acemoglu warns AI could triple unemployment within a decade",
+    "summary": "Acemoglu warns AI could triple unemployment within a decade scanx.trade",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY2RVODVtc1p1SU43V21zQkNPUk9oTWV3UHFkVlh2Y1pBeDJGNm9Cc01ncGJyMVNvVlY1cF9iQ1JHcGM0bXBpczh4WDRlU09mZlZROW00S3JLYUJSV19rRll3aDFQMVZ5dWp1bkVoY2Q5RmxxRkIzbmlNQW1FUnJMemtqenRzV05fN2phaDRON3ZLeEpGd3JZWHdST0UyalNVMEowMHBST2VnTFRGY1ZPci1kbFJVQQ?oc=5",
+    "source": "scanx.trade",
+    "language": "en",
+    "published": "2026-12-06T19:01:29+00:00",
+    "feed_name": "Daron Acemoglu (English)",
+    "thinkers": [
+      "Daron Acemoglu"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-11",
+    "title_es": "Acemoglu advierte que la IA podría triplicar el desempleo en una década",
+    "summary_es": "Acemoglu advierte que la IA podría triplicar el desempleo en una década scanx.trade"
+  },
+  {
+    "id": "795c6a0bc780",
+    "title": "LeCun critica a Amodei por los modelos open weight, qué dicen los textos",
+    "summary": "LeCun critica a Amodei por los modelos open weight, qué dicen los textos Pasquale Pillitteri",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYy1Gc09tdVF2TE16LS1SbDNfaFJwUi1PQmtqNE5DUUlQTlpfbUU0OUlmb0FsOWg3OUJXdl9ORFhFNFF5R3VqRlBJS21FTkhpblhfSFk1elZNNjBVRHlVX2QxVHJwc2xiazYwQVFUY3o5bkhCalJ2R05ZcEZJQkJCZG8yMjZObDRvaDVEOXZVNEhNWGVhZVE?oc=5",
+    "source": "Pasquale Pillitteri",
+    "language": "es",
+    "published": "2026-11-24T08:00:00+00:00",
+    "feed_name": "Yann LeCun (Español)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-11",
+    "title_es": "LeCun critica a Amodei por los modelos open weight, qué dicen los textos",
+    "summary_es": "LeCun critica a Amodei por los modelos open weight, qué dicen los textos Pasquale Pillitteri"
+  },
+  {
     "id": "80178b262f7b",
     "title": "The Blind Spot in AI Governance: When Trusted Models Run on Unverified Business Data",
     "summary": "The Blind Spot in AI Governance: When Trusted Models Run on Unverified Business Data CDO Magazine",
