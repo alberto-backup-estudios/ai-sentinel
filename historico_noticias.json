@@ -1,5 +1,378 @@
 [
   {
+    "id": "149e37b6a30a",
+    "title": "Palisade Research: AI Safety Lab and Its Papers",
+    "summary": "Palisade Research: AI Safety Lab and Its Papers CASRAI",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RQmJXbHA3SVNCX3ZvY2VxSmFDbURoR1E5NnA1OExTWjNERXNUbmx4UkJ0cEpHdU45UldONy03TWJJTjZMOWVXSi1QekhKS1dUd1FDLUZn?oc=5",
+    "source": "CASRAI",
+    "language": "en",
+    "published": "2026-12-12T03:13:50+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-12",
+    "title_es": "Palisade Research: Laboratorio de seguridad de IA y sus artículos",
+    "summary_es": "Palisade Research: Laboratorio de seguridad de IA y sus artículos CASRAI"
+  },
+  {
+    "id": "a1bd5655408b",
+    "title": "ISMG Editors: Microsoft's AI Safety Rules Face Hurdles",
+    "summary": "ISMG Editors: Microsoft's AI Safety Rules Face Hurdles BankInfoSecurity",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ21wR0FWOXVFbE5yZ3plWW1lcVk2MXZPRG9RcmY1REpJdW53dHR6TTE2cGJZWE8xdmFoZWhtclp2ZE56NC1odGl2RTRpYks5OFY5WEFTQkZlRUtzS1AxX09TOTBzTjlQZkZZaHNVY0E0Ui0ySWJwVDVRcHppNnpFRkw0UWxGLU81bFZHbmRscUF4SjVfbzZtSQ?oc=5",
+    "source": "BankInfoSecurity",
+    "language": "en",
+    "published": "2026-12-11T22:43:58+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-12",
+    "title_es": "Editores de ISMG: Las reglas de seguridad de IA de Microsoft enfrentan obstáculos",
+    "summary_es": "Editores de ISMG: Las reglas de seguridad de la IA de Microsoft enfrentan obstáculos BankInfoSecurity"
+  },
+  {
+    "id": "87734efbbb19",
+    "title": "New AI safety law intends to implement outside evaluators at each of California’s large frontier d",
+    "summary": "New AI safety law intends to implement outside evaluators at each of California’s large frontier d CBS News",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQUpQbFB0dm9YZ1NNQ3V6NnV5UC02V09GV0M2ZTIwMlRFdHpWb3dlSjFYZ0xXcEJBNHJMZkN6WjVUVlpTUlpDS09YbUhRVlcyRGpIR0dqVmIxOU0wRXdwR2ZxM003aG8tT3NMZVpQQVFQeUhWYUJfQktSaTQyNXJ2bnhFdzk4emdTcnBDU3N1MWl3Q09zazBlSllMdWlIeGhoY1hEUGNiMXA0TkJUMkpyTEd2X1FIc0xDTDIzMmMyZ0ViUnhvVmF6MTRmMndoWXdMUmlTU21B?oc=5",
+    "source": "CBS News",
+    "language": "en",
+    "published": "2026-12-11T21:43:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-12",
+    "title_es": "La nueva ley de seguridad de la IA pretende implementar evaluadores externos en cada una de las grandes fronteras de California.",
+    "summary_es": "La nueva ley de seguridad de la IA pretende implementar evaluadores externos en cada una de las grandes fronteras de California CBS News"
+  },
+  {
+    "id": "e3a52150365e",
+    "title": "US shouldn't have to choose between AI safety & competition: Fmr. assistant AG",
+    "summary": "US shouldn't have to choose between AI safety & competition: Fmr. assistant AG Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdW9TdnJtdnlkdk9tc05LRkhDaXJHelJpdF9CNldjdmhaaWd1NlRjRkJEV3FRMTJJYnVvelNUcFhidzVrSWRuNVVGMl9wUU5Lbmk2cWFkdjZyQ2RVSDF3cVhMTGFjQWxXaUN4VnVMOE56M3lqdEpMeHRGMmlETWkxMmxOR3NEbGdFTkdveVBqaXZ3anR1MERiZzR0TXRwZ2lwelA5R2tHamlKcW5ocjRNNmdCSzFDaEJXbTNzc1Vn?oc=5",
+    "source": "Yahoo Finance",
+    "language": "en",
+    "published": "2026-12-11T21:25:55+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-12",
+    "title_es": "Estados Unidos no debería tener que elegir entre la seguridad de la IA y la competencia: Fmr. asistente AG",
+    "summary_es": "Estados Unidos no debería tener que elegir entre la seguridad de la IA y la competencia: Fmr. asistente AG Yahoo Finanzas"
+  },
+  {
+    "id": "f43d61d8bca4",
+    "title": "White House weighs new industry-backed AI safety group",
+    "summary": "White House weighs new industry-backed AI safety group Politico",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbTNSZDdpRmxKOS1rM1pLV1ZuUk5PaW93OThuQW9tcWJyLTV0STVsbnlFSGZZVGt3U01xdzhDM3hqLWNoSDZjTmoxS1pXQ1FiMjc3eFJWMmpud3JScnZoRlZiV1l6THNFUEJESFFxdnNhb0FwQ0ZKNUpUekswV3JiR3BLZXE?oc=5",
+    "source": "Politico",
+    "language": "en",
+    "published": "2026-12-11T20:47:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-12",
+    "title_es": "La Casa Blanca evalúa un nuevo grupo de seguridad de IA respaldado por la industria",
+    "summary_es": "La Casa Blanca evalúa el nuevo grupo de seguridad de IA respaldado por la industria Politico"
+  },
+  {
+    "id": "73301b66eef7",
+    "title": "Australian Framework Maps Ethical AI Governance Across Medical Imaging",
+    "summary": "Australian Framework Maps Ethical AI Governance Across Medical Imaging Bioengineer.org",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaFNxT2phNW1maGQ0SmtSMnh2YjRXUDN5NjVocy14Z0hjRFdDZ3NPMDBERXYyWEw2NzR4VmxaLW1xQWExb2tob09jRy1zVy1HbVdnWmxUay05cGozTEFHQjdrY2xNR2R4c292Q3ZIemtlQkE5OUNCcS10ZFNxcmpsM1RXRE9rdUVjcmJqQ25obm8tV014UVJ5VDN0VQ?oc=5",
+    "source": "Bioengineer.org",
+    "language": "en",
+    "published": "2026-12-11T20:28:41+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-12",
+    "title_es": "El marco australiano traza la gobernanza ética de la IA en todas las imágenes médicas",
+    "summary_es": "El marco australiano traza la gobernanza ética de la IA en todas las imágenes médicas Bioengineer.org"
+  },
+  {
+    "id": "f973b80527c4",
+    "title": "California governor orders state to prepare for new AI safety measures",
+    "summary": "California governor orders state to prepare for new AI safety measures Anadolu Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQemtSSjlWYm5GWEJlR2dHazhqaUJlVVdBZTMxaGpEenNObFhwM3BVZFVvNXRNRFVKdlZibXJyaWNEZjRteHNpNl9MQ1owalhnRkM2M1E2N1BJSTBHckRhRURUZTR6VkczQjd0STVXR2hjMlhkSU5DZU5vUS1oa3NiSVlHQjZQX1d3VVEtZzhlMmxycVI3MVB6OGVwT1dDczZVX3dzLXAzTFEzTEc5?oc=5",
+    "source": "Anadolu Ajansı",
+    "language": "en",
+    "published": "2026-12-11T20:20:52+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-12",
+    "title_es": "El gobernador de California ordena al estado que se prepare para nuevas medidas de seguridad contra la IA",
+    "summary_es": "El gobernador de California ordena al estado que se prepare para nuevas medidas de seguridad contra la IA Anadolu Ajansı"
+  },
+  {
+    "id": "8b21143b8f73",
+    "title": "Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup",
+    "summary": "Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa1hNZmtmUlgzaXV1N21CdDhydmJQZ1laSEZPRkZhT3E2VEhJVkk5Zml6aFphRjlyM3ZYcFVFSEdwcWVXMFFPLTdvbkFaSFVUS3IzT1VUb3g4VHYzdnRvNFc3WExCYnV3TEpNNWJkd3pxM3FTTjhGZXZUWDVDWVppT0RMRDJlSGpyT2lGZ0VrQm9DWmdkQ1ZNMjFxYks?oc=5",
+    "source": "Yahoo Finance",
+    "language": "en",
+    "published": "2026-12-11T20:20:19+00:00",
+    "feed_name": "Fei-Fei Li (English)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-12",
+    "title_es": "Advanced Micro Devices (AMD) consigue un acuerdo de IA por 8.200 millones de dólares con la startup Fei Fei Li",
+    "summary_es": "Advanced Micro Devices (AMD) consigue un acuerdo de IA por 8.200 millones de dólares con la startup Fei Fei Li Yahoo Finanzas"
+  },
+  {
+    "id": "26a6bc55e8b0",
+    "title": "What CIOs need to know about AI safety",
+    "summary": "What CIOs need to know about AI safety CIO",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQVlzZmFZSUlLWjZzM0F4SlJpelhoUmtnMnA2ZTNYZThudDQ1QVJfb2dJT1pEd01VTVFId2xhYUtSbEpsT24yMzJEanNXZWVPRXd5cHZZNEtGSDFxa0NXSjlCbnI2cUhqZHVPYzdCcThnTFhBRlNzLS1XYmltMmkyRmQ5Q21rZw?oc=5",
+    "source": "CIO",
+    "language": "en",
+    "published": "2026-12-11T20:13:13+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-12",
+    "title_es": "Lo que los CIO necesitan saber sobre la seguridad de la IA",
+    "summary_es": "Lo que los CIO necesitan saber sobre la seguridad de la IA"
+  },
+  {
+    "id": "62c8866895fb",
+    "title": "Watch Nvidia Tightens Chip Controls, AI Safety Warnings Grow",
+    "summary": "Watch Nvidia Tightens Chip Controls, AI Safety Warnings Grow Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSEI5dng2ejhRNEZMVjl5dzFmSXV4RjF4aGhTMUY4SFp1bkVHNHN5OS1Sb3R6M1VtdFZMbmhaeEoyVnNxMUktMTY1MzZGTDNNZzExZF8tc0tUMFp1NC02Zkk2bkxQV0NTM21iZERBckZDanVYanl5TTdqcFJKZDNVek9NX09kOHc?oc=5",
+    "source": "Bloomberg",
+    "language": "en",
+    "published": "2026-12-11T19:38:03+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-12",
+    "title_es": "Observe cómo Nvidia refuerza los controles de los chips y aumentan las advertencias de seguridad de la IA",
+    "summary_es": "Observe cómo Nvidia refuerza los controles de los chips y aumentan las advertencias de seguridad de la IA Bloomberg"
+  },
+  {
+    "id": "cb22455afa39",
+    "title": "Jeffries vows aggressive action on AI safety in first 100 days of next Congress",
+    "summary": "Jeffries vows aggressive action on AI safety in first 100 days of next Congress The Hill",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vNldURHpyeG92aWlCUFNUOUJsYy1JeXlWbm5PalpjaVF5WlY4VjZJQnBEbTdrYXYxaTh1SG9QdHRmbXRWRFJjdHBKSmRMZFQxaHUzVHh6Z2VUU2pFTlhYbE10UVF2cFczUnFxOVo2WWdoMXBkcXfSAXtBVV95cUxPdTBhcHV5MmhFTjRjdWU0Nzg0WXNDdWh5RnFaWWhLbDB4X2c1X2hYc2VBWmxRTGZVQ1JvUHp4bXQySDkyeTczNWpNZnEyVVc3cWdLS0p2b1BvX3VtOUU3bkF5bE11S2t3QUJZMDR2ay16SWFsbnYwVGJOQnc?oc=5",
+    "source": "The Hill",
+    "language": "en",
+    "published": "2026-12-11T19:27:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-12",
+    "title_es": "Jeffries promete acciones agresivas sobre la seguridad de la IA en los primeros 100 días del próximo Congreso",
+    "summary_es": "Jeffries promete medidas agresivas sobre la seguridad de la IA en los primeros 100 días del próximo Congreso The Hill"
+  },
+  {
+    "id": "13fe84a2e825",
+    "title": "Human Oversight: EU AI Act Article 14 Explained",
+    "summary": "Human Oversight: EU AI Act Article 14 Explained CASRAI",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DSEpmWUNxeEo2bVZfMml3eGI4cVpVWG5rdzY0UFdaeG9TUnVfQ19UanRsbHU5eF9IUWg0TXdnYjVldWF4VkMxcEVkMElFcElSak5r?oc=5",
+    "source": "CASRAI",
+    "language": "en",
+    "published": "2026-12-11T18:59:09+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-12",
+    "title_es": "Supervisión humana: explicación del artículo 14 de la Ley de IA de la UE",
+    "summary_es": "Supervisión humana: artículo 14 de la Ley de IA de la UE explicado CASRAI"
+  },
+  {
+    "id": "519660d40f83",
+    "title": "Newsom Orders Agencies to Prepare for Proposed AI Safety Rules",
+    "summary": "Newsom Orders Agencies to Prepare for Proposed AI Safety Rules Bloomberg Law News",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWk5sSGkzNmVCU3d5QVgtblhMYnI2MFdJZHJRQVpwTEJ5T2RrVDlvb1RZTzlaM08yNGxaN1MweUo5VDd2YmNxSTNUV3haUmZoSmxFYmtwRVJUMktTc19ZcmprbmNCdGxFbHNVYkFZazR0el9pMGpCSm5kVGlKRm5YTDktNHV0cjR1Y3BUc252RjQ1QjFTZHcyMjBEazJVNHU0?oc=5",
+    "source": "Bloomberg Law News",
+    "language": "en",
+    "published": "2026-12-11T18:04:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-12",
+    "title_es": "Newsom ordena a las agencias que se preparen para las reglas de seguridad propuestas para la IA",
+    "summary_es": "Newsom ordena a las agencias que se preparen para las reglas de seguridad propuestas para la IA Bloomberg Law News"
+  },
+  {
+    "id": "c92265218ee5",
+    "title": "From AI to “SI”: What NIST’s Draft Risk Management Framework 2.0 Means for Your AI Governance Program",
+    "summary": "From AI to “SI”: What NIST’s Draft Risk Management Framework 2.0 Means for Your AI Governance Program The National Law Review",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaU4wNkxLNjJTMndZcGlPNmg1RjhFQ0RGeUItUEdIbUM0R1hMeXN6NmMxQmxkMG5vcUJmblMtT0hwc1dCTGJkSnJZTUx2cGZLRXVUWXllakJlVjJGYmNTck5TWURoRU1NZ01TZWNpTVNDa181TlhQcGNuWjV2TDhZQVo2SW9WcmV1RDFHZVVGQ21HNE1kV2F0SHptei1mSTVPQXZ1c01EOGJCdzlMNUHSAbMBQVVfeXFMTU5YMWRBRmlLRUNlOHhGVkE5dnBHWklOOUxPVUEzcDRWTV9oTlhRNU5KS0hGejhybUVNeGNMWjItWHhqOXFHS1cxcU81Uy04eDJDSnlOZmRXUXlrbElWWDVaQXhWZ25Na2RjVHNmMm1fbzVlazU0U0RsSUstTGg5M0cwNHFZc3lUWms3TVZpaXVnTENyUWRVWmViVnBCUWRTNHgzc1ZZSzBXYU9OdjZEM2g1WlE?oc=5",
+    "source": "The National Law Review",
+    "language": "en",
+    "published": "2026-12-11T17:37:46+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-12",
+    "title_es": "De la IA a la “SI”: lo que significa el borrador del Marco de Gestión de Riesgos 2.0 del NIST para su programa de gobernanza de la IA",
+    "summary_es": "De la IA a la “SI”: lo que significa el borrador del Marco de Gestión de Riesgos 2.0 del NIST para su programa de gobernanza de la IA The National Law Review"
+  },
+  {
+    "id": "e471f0e0e15a",
+    "title": "Big Model Weights Are “Like the Fissile Material,” Warns Geoffrey Hinton. Meta’s Open Models Could Face Rules",
+    "summary": "Big Model Weights Are “Like the Fissile Material,” Warns Geoffrey Hinton. Meta’s Open Models Could Face Rules TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY2h6WVU0Rm0xSGpuaU93VHVGZVljMlVKekFQVGZGS3pJMDBWdXo5aWpjQlpRTGlFSklfSzVjNGpMeE5MblA3V2hjUVNmQ24zLURNY3FGRXNHaUFKdnRSekZ3ZVhSeTBaN0I1RndmWHo4WVpRd3NvdWJKZ18wZFNDYmJxR0llZERBSk0za1FFY29HV3Azc0kxSkdoNUJaVWlNNjlpQWpYdUd6OWpsLUxaN2R5SUs4VjdBSWlRUUxfRVdZT0hlaVptbUpB?oc=5",
+    "source": "TIKR.com",
+    "language": "en",
+    "published": "2026-12-11T17:13:07+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Geoffrey Hinton"
+    ],
+    "categories": [
+      "seguridad",
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-12",
+    "title_es": "Las pesas de los modelos grandes son “como el material fisionable”, advierte Geoffrey Hinton. Los modelos abiertos de Meta podrían enfrentar reglas",
+    "summary_es": "Las pesas de los modelos grandes son “como el material fisionable”, advierte Geoffrey Hinton. Los modelos abiertos de Meta podrían enfrentar reglas TIKR.com"
+  },
+  {
+    "id": "2dcbaf6a3f8a",
+    "title": "The EU's AI Act Delay Is Not the Reprieve Developers Think It Is",
+    "summary": "The EU's AI Act Delay Is Not the Reprieve Developers Think It Is HackerNoon",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkd3Z0gwVWtHeE9BWk0wREFHOFRUeWQ3WWh1MnV0cGQ3VVdubUd3SXZ1NjNuMkwzalM3eVVfN0JuOU5yYktQYkprcDFUS09ZbmRreGNFcm1CWWpaMnNFbnVIUjZhcDR3Q3lVOEo5TmJ0T0lmSmhfSmdGR0ZPaWdpdURoX3hha1Z4VHA5dWdOQQ?oc=5",
+    "source": "HackerNoon",
+    "language": "en",
+    "published": "2026-12-11T16:22:02+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-12",
+    "title_es": "El retraso de la Ley de IA de la UE no es el indulto que los desarrolladores creen que es",
+    "summary_es": "El retraso de la Ley de IA de la UE no es el indulto que los desarrolladores creen que es HackerNoon"
+  },
+  {
+    "id": "ebf6d6ca9016",
+    "title": "Brian Wong on Hong Kong’s Definitive Role in Global AI Governance amidst Geopolitical Flux",
+    "summary": "Brian Wong on Hong Kong’s Definitive Role in Global AI Governance amidst Geopolitical Flux Pekingnology",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LZGhXZDZzMmlLd1pqZWhwVzE3WGNRcXF0azBGdkN3Vkl5TC03aU9KbE82NU9yam1DczF0MVg1dzM1ZzVQVGRjMlgxZ19mYWdzZGk5LVczQlFmeUVjYjhGeDVla28zQWF1VW4yeUE4YXNPeVlv?oc=5",
+    "source": "Pekingnology",
+    "language": "en",
+    "published": "2026-12-11T16:12:42+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-12",
+    "title_es": "Brian Wong sobre el papel definitivo de Hong Kong en la gobernanza global de la IA en medio del flujo geopolítico",
+    "summary_es": "Brian Wong sobre el papel definitivo de Hong Kong en la gobernanza global de la IA en medio del flujo geopolítico"
+  },
+  {
+    "id": "ef6a969459af",
+    "title": "Mustafa Suleyman says $1,000 AI agents can't get rich yet — and that's the point",
+    "summary": "Mustafa Suleyman says $1,000 AI agents can't get rich yet — and that's the point BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vdFo1aERQQVBtXzVKWnA0SGJ0V3JTRmJ3UzFOSHVmQnVMQ1dhaDhtX0VkNEdUeGY5d0ZDTEs0UndLTHBEc0sxX1RnaWpGM013QnRiVUhrLXVKY2M?oc=5",
+    "source": "BigGo Finance",
+    "language": "en",
+    "published": "2026-12-11T16:08:00+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-12",
+    "title_es": "Mustafa Suleyman dice que los agentes de inteligencia artificial que valen 1.000 dólares todavía no pueden hacerse ricos, y ese es el punto",
+    "summary_es": "Mustafa Suleyman dice que los agentes de IA de 1.000 dólares no pueden hacerse ricos todavía, y ese es el punto BigGo Finance"
+  },
+  {
+    "id": "2061713c2328",
+    "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+    "summary": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation California State Portal | CA.gov",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNa29nbXg1MTQyQllfMTBJelFXNk5RS3FOOWdTZ2pINlJBN3JtNU9sYjBZWTB4SWU0aVp2RWNfLWM5NVZkSDVkemxtRjdMQ0pJcE5YaTI2ZGZRU1N3UjhKYUh3MlYzNUhCVlQtUXdtMFpVVG5GdUREal9DY0puR3dqZlR3aVY0d0UtX0ctWFhmMEdrc0dDR1lwX1dSZ2o2OXVYUnZLZ2VmLWpZVXByVHpOempBNzhxQzVBdExYbDZ6d2I1dFlidDEtbXV1V3ZTS1FzaFpQWkkwSlVHTGxmUXlIOXJyTGFxZnVfalNOOTZfZFJ2MVo1Q3dMX093a3I3WGc?oc=5",
+    "source": "California State Portal | CA.gov",
+    "language": "en",
+    "published": "2026-12-11T16:05:35+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-12",
+    "title_es": "El gobernador Newsom emite una orden ejecutiva que promueve un cierre de emergencia, límites al RSI y un cifrado más sólido para informar la legislación pendiente",
+    "summary_es": "El gobernador Newsom emite una orden ejecutiva que promueve un cierre de emergencia, límites al RSI y un cifrado más sólido para informar la legislación pendiente Portal del estado de California | CA.gov"
+  },
+  {
+    "id": "caddadfddcce",
+    "title": "Lenovo Tech World @CES 2027 Brings Yann LeCun, Lisa Su, Lip-Bu Tan, Sir David Beckham, and World-Class Entertainers to Sphere",
+    "summary": "Lenovo Tech World @CES 2027 Brings Yann LeCun, Lisa Su, Lip-Bu Tan, Sir David Beckham, and World-Class Entertainers to Sphere Lenovo StoryHub",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLWhZcF9SRmFPbjdsUzhZYmNOeHJtaUdHckNUOFRNVDVfQmlmUHdZY09Delo1MGxERnlqNlZFczR6cHJkUzUwUkxldmN0X3Y0d3lqMXZIZWVXZU5xYzNjVzhmcmlzZ3Joem53NjRLc2VzV2hUTHlGVWh4MVcySTR0MWhKNnJ4ZlNyalZTdXpBRDdrRlNuWGx2T3NWLXBjbm00Wmx3bUZzdzdtZVZEWGhqRmlrUUZlQ2Q0RWMwNA?oc=5",
+    "source": "Lenovo StoryHub",
+    "language": "en",
+    "published": "2026-12-10T14:28:42+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-12",
+    "title_es": "Lenovo Tech World @CES 2027 trae a Sphere a Yann LeCun, Lisa Su, Lip-Bu Tan, Sir David Beckham y artistas de talla mundial",
+    "summary_es": "Lenovo Tech World @CES 2027 trae a Yann LeCun, Lisa Su, Lip-Bu Tan, Sir David Beckham y artistas de clase mundial a Sphere Lenovo StoryHub"
+  },
+  {
     "id": "858a45bf5bc1",
     "title": "AI governance is now an integral part of business strategy",
     "summary": "AI governance is now an integral part of business strategy IT Brief UK",
