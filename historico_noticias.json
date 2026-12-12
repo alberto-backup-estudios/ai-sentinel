@@ -1,5 +1,116 @@
 [
   {
+    "id": "60715be38607",
+    "title": "AI Standards Announces Multi-Cloud AI Governance Platform for Enterprise Systems",
+    "summary": "AI Standards Announces Multi-Cloud AI Governance Platform for Enterprise Systems USA Today",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZFFWcDBQV2NsMXNWd0JDekVJQTBlcjdYTkpoV2VWSnZzYUcwQ2hwRWJLY2FicEt4cEVXZ3VEalNuajBVbXNBWHNFclluN2E5TWM1MzFpenZfcDNUUE5DemNFWWFBeUdJSFB6T0g0WkdYSktqN3FfTVN5cnU2T0hvbFJickpiNVp4M2tSZEJoZlVDZXdiXzJEbzZ0RHpWTkFCajNTM0g0V3dQNEVHN0ZxVXlQYkN6QzBtVHRsdG5ac1BTZjVDeTViLXB0UTY?oc=5",
+    "source": "USA Today",
+    "language": "en",
+    "published": "2026-12-12T20:59:04+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-12",
+    "title_es": "AI Standards anuncia una plataforma de gobernanza de IA multinube para sistemas empresariales",
+    "summary_es": "AI Standards anuncia una plataforma de gobernanza de IA multinube para sistemas empresariales USA Today"
+  },
+  {
+    "id": "6f2ab7a405c4",
+    "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+    "summary": "Britain's AI safety watchdog laid out its first playbook for frontier models The Decoder",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVZkenRsNG82ZnFLcF91WFFSbk1nQmg4cVZ1eTNKMjM3bU1TaW9HSkJ5S1Q3UnFFOHk0SUhMN2hEdGtZR3JtLXZLVFQyOGFlckhFemZKT2QySjcxYmVOQi1pelhXdmk2MXk4Mks2aE1rUTBRQ1Y5dFZodFpQdnRiWHZYdXdyWHhQZnpOYXFHTmppem9vNmU3ZERnUEhTRGpwUUE?oc=5",
+    "source": "The Decoder",
+    "language": "en",
+    "published": "2026-12-12T17:18:55+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-12",
+    "title_es": "El organismo de control de seguridad de la IA de Gran Bretaña presentó su primer manual para modelos de frontera",
+    "summary_es": "El organismo de control de seguridad de la IA de Gran Bretaña presentó su primer manual para modelos fronterizos The Decoder"
+  },
+  {
+    "id": "7db470902260",
+    "title": "White House reportedly weighs $200M industry-funded AI safety institute",
+    "summary": "White House reportedly weighs $200M industry-funded AI safety institute MLQ.ai",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd1Y4NEppZVBiM3BKc0laSk8xaGtVcEpVU1dMZ05LZ3FrMWIzdFY4OTJoTlIxZm9FUWYwY0ZSRWJjUzlSd01mT2V3YjQwbmJ1b2RJeEFuMlBTS0haS3lXZTJVYVl0MEtwWGY0ZGxHM2ZRSk1iNElpQ1BBMWJONWphMGh0azIzZ3dCc3RyaEFFbmJvRlJONGc?oc=5",
+    "source": "MLQ.ai",
+    "language": "en",
+    "published": "2026-12-12T16:19:40+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-12",
+    "title_es": "Según se informa, la Casa Blanca pesa 200 millones de dólares sobre el instituto de seguridad de IA financiado por la industria",
+    "summary_es": "Se informa que la Casa Blanca pesa 200 millones de dólares para el instituto de seguridad de IA financiado por la industria MLQ.ai"
+  },
+  {
+    "id": "d291e35ded8b",
+    "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+    "summary": "See also: https://www.apolloresearch.ai/blog/scheming-assessments Summary In this post, we describe Scheming assessments, which is our program for embedded evaluations. It includes Part 1: Training run assessments: Understand the dynamics of the training process and whether they reinforce scheming cognition. Part 2: Evaluation assessments: Check...",
+    "link": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+    "source": "Alignment Forum (Técnico)",
+    "language": "en",
+    "published": "2026-12-12T14:06:06+00:00",
+    "feed_name": "Alignment Forum (Técnico)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-12",
+    "title_es": "Evaluaciones intrigantes: programa de evaluaciones integradas de Apollo Research",
+    "summary_es": "Ver también: https://www.apolloresearch.ai/blog/scheming-assessments Resumen En esta publicación, describimos las evaluaciones Scheming, que es nuestro programa para evaluaciones integradas. Incluye la Parte 1: Evaluaciones de la ejecución del entrenamiento: comprender la dinámica del proceso de entrenamiento y si refuerzan la cognición intrigante. Parte 2: Evaluaciones de evaluación: Verifique..."
+  },
+  {
+    "id": "93ba18cbcd67",
+    "title": "AI a knife, can cut fruit or commit murder: SC judge cautions lawyers over its use",
+    "summary": "AI a knife, can cut fruit or commit murder: SC judge cautions lawyers over its use India Today",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSlZWXzBVSE01eWhsdExBLWlSalNudTlOVHoxcVk1WEI5UUNJZTBidWJWZzZsdk9TZTdvQzdVNTVsdTUtTmRKRlhUWC0wRVJaU3FfM0JSR2VxczZGbXJfZ1JaZ3JVZmZrYzZuYVdMQnlYdmVwNW5uQThLU21mamk1cUZvZU9RbVFmQmpZa0pnUG9DSkNycWpYODlZZl90VGh6QmZsNk5ZSTJGcnhWSjVRQzNwMDRkbkJWcC1WOWxDcEF2TGMzOFlGY3FVUzJyakdYOGNVSGQ4bTQ2TDZERlpv0gHkAUFVX3lxTFBHV1p5YktxV0VlaGdTNjllWC1DaFAxYzVuWDMtTjhIUmh6alJxVW9TakVLN2ZmN2pERnNmZzBocG5xbXRJdmZadnZFX0lpN014UENleC10RFFiNU9nOFJMQjg1M2xNRVM1ZjFVWnVfVUlkakM3bnRxa1ZWQTA4ZGMzR091UmhWQXFQVDI2U1dJWmFYRHVBZ09DdzIzVkFjZE1HODVVZkNLVjdpb0tPblRYUTV0dG1GVkNKbUxtU1dEcDdMODVpVEVVYTR0NS1TY1dQQjJUZ21ha2loMEJPeEN1Y1pkUg?oc=5",
+    "source": "India Today",
+    "language": "en",
+    "published": "2026-12-12T12:54:14+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-12",
+    "title_es": "La IA es un cuchillo, puede cortar fruta o cometer un asesinato: juez de Carolina del Sur advierte a los abogados sobre su uso",
+    "summary_es": "La IA es un cuchillo que puede cortar fruta o cometer un asesinato: juez de Carolina del Sur advierte a los abogados sobre su uso India Today"
+  },
+  {
+    "id": "056365c9c183",
+    "title": "Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000)",
+    "summary": "Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) Opportunity Desk",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXlMLUZua3o3NmNBNGktSGxoWGZ6OXVhQjA3c0wwQkh6ajM4MW9pYldEYzJSemo5TElBZTUtY2YwcUl2bElzYUdGVnFXcFIwRkZfX0xtd3lLS3ZxU0NvOFhEcFpDTk9taFJaY0VGb1FQUEloUGR1SzNGbkhuRldSMTVXRmVVUXY0U05jYi12amQyY0ZQY1IwTzdB?oc=5",
+    "source": "Opportunity Desk",
+    "language": "en",
+    "published": "2026-12-12T07:33:21+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-12",
+    "title_es": "Programa de becarios de políticas del Laboratorio de Gobernanza de IA de Stanford 2027 (hasta $ 115 000)",
+    "summary_es": "Programa de becarios de políticas del Laboratorio de Gobernanza de IA de Stanford 2027 (hasta $ 115 000) Opportunity Desk"
+  },
+  {
     "id": "149e37b6a30a",
     "title": "Palisade Research: AI Safety Lab and Its Papers",
     "summary": "Palisade Research: AI Safety Lab and Its Papers CASRAI",
@@ -18,6 +129,25 @@
     "summary_es": "Palisade Research: Laboratorio de seguridad de IA y sus artículos CASRAI"
   },
   {
+    "id": "d2e09d705521",
+    "title": "White House Reviews $200M Industry-Funded AI Safety Institute Plan Under Super Intelligence Task Force",
+    "summary": "White House Reviews $200M Industry-Funded AI Safety Institute Plan Under Super Intelligence Task Force AI Weekly",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcjdsR0txTTVNbjBXdDB0QUl5TmsxSkJ3S2MyR3paWlcwNGlNS2Y5LUNaNWZvdlVfWmw4RTdIaGFyN3E3bG9ydXhneTQ0cEUzNHBYOE9EY0lTMW55Z0ptWTJ6aEZUbzRvZjhjd05kbDhpblhvQ1FvNF9RdGZEYTNqOUtfUGdFYnctZ3AwTVRKakNlVm5tQTRNOXpYcWFaREhxbDh0Y3JMTQ?oc=5",
+    "source": "AI Weekly",
+    "language": "en",
+    "published": "2026-12-12T00:26:57+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-12",
+    "title_es": "La Casa Blanca revisa el plan del Instituto de Seguridad de IA de 200 millones de dólares financiado por la industria bajo el grupo de trabajo de súper inteligencia",
+    "summary_es": "La Casa Blanca revisa el plan del Instituto de Seguridad de IA financiado por la industria por valor de 200 millones de dólares en el marco del Grupo de Trabajo de Súper Inteligencia AI Weekly"
+  },
+  {
     "id": "a1bd5655408b",
     "title": "ISMG Editors: Microsoft's AI Safety Rules Face Hurdles",
     "summary": "ISMG Editors: Microsoft's AI Safety Rules Face Hurdles BankInfoSecurity",
@@ -34,6 +164,24 @@
     "date_added": "2026-12-12",
     "title_es": "Editores de ISMG: Las reglas de seguridad de IA de Microsoft enfrentan obstáculos",
     "summary_es": "Editores de ISMG: Las reglas de seguridad de la IA de Microsoft enfrentan obstáculos BankInfoSecurity"
+  },
+  {
+    "id": "bc3aaff1f933",
+    "title": "ISMG Editors: Microsoft's AI Safety Rules Face Hurdles",
+    "summary": "ISMG Editors: Microsoft's AI Safety Rules Face Hurdles GovInfoSecurity",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWs0bG4yMDVzckpZcXpnTWFOTS1rMnMwWVdId0tXcENjdjVHMHRMZGF6Wk10QTRxS1lxRjBENVctbXFPYkYzWFB4NTl3eTRsQkRqaTdCOV8tNHNYMzE2MnotTzNKWTM1enVJWEp3bDZEam85aEJGUjNCbXh1c2NfekdiQ091YTE0ZFAycm96OFdiV1ZzSVAw?oc=5",
+    "source": "GovInfoSecurity",
+    "language": "en",
+    "published": "2026-12-11T22:39:53+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-12",
+    "title_es": "Editores de ISMG: Las reglas de seguridad de IA de Microsoft enfrentan obstáculos",
+    "summary_es": "Editores de ISMG: Las reglas de seguridad de la IA de Microsoft enfrentan obstáculos GovInfoSecurity"
   },
   {
     "id": "87734efbbb19",
@@ -371,6 +519,42 @@
     "date_added": "2026-12-12",
     "title_es": "Lenovo Tech World @CES 2027 trae a Sphere a Yann LeCun, Lisa Su, Lip-Bu Tan, Sir David Beckham y artistas de talla mundial",
     "summary_es": "Lenovo Tech World @CES 2027 trae a Yann LeCun, Lisa Su, Lip-Bu Tan, Sir David Beckham y artistas de clase mundial a Sphere Lenovo StoryHub"
+  },
+  {
+    "id": "d559b11cf56d",
+    "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+    "summary": "Who decides about the moon?",
+    "link": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+    "source": "Import AI (Jack Clark)",
+    "language": "en",
+    "published": "2026-12-07T14:02:45+00:00",
+    "feed_name": "Import AI (Jack Clark)",
+    "thinkers": [],
+    "categories": [
+      "newsletter"
+    ],
+    "slot": "analisis",
+    "date_added": "2026-12-12",
+    "title_es": "Importar AI 484: Investigación de IA semiautónoma; LLM celular de Google; y una carta de amor para una IA",
+    "summary_es": "¿Quién decide sobre la luna?"
+  },
+  {
+    "id": "a12f045af1a1",
+    "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+    "summary": "What else reaches back in time besides AI?",
+    "link": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+    "source": "Import AI (Jack Clark)",
+    "language": "en",
+    "published": "2026-11-30T13:31:36+00:00",
+    "feed_name": "Import AI (Jack Clark)",
+    "thinkers": [],
+    "categories": [
+      "newsletter"
+    ],
+    "slot": "analisis",
+    "date_added": "2026-12-12",
+    "title_es": "Importar AI 483: el centro de datos de recuperación automática de Google; ingeniería eléctrica autónoma; La IA y el método científico",
+    "summary_es": "¿Qué más se remonta al pasado además de la IA?"
   },
   {
     "id": "858a45bf5bc1",
