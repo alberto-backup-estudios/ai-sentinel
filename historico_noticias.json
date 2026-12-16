@@ -1,5 +1,436 @@
 [
   {
+    "id": "43f8da405700",
+    "title": "AI safety a shared responsibility for China and the US",
+    "summary": "AI safety a shared responsibility for China and the US China Daily",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44WnFiTWgySUl0cTRsYU1wc0xwOHpyVms0aHA4VHhzUG1vMC13Wmk0LWhmR1JzZWlMcGZQWGFWeWZlQUpYVWctS1N6RlU3bWZGNTNwRlhGWVhpWm01Nmtzeld6NXVBT1J6V0NzaGg2M0ZOWnViQ3NsNUJFX0xzZw?oc=5",
+    "source": "China Daily",
+    "language": "en",
+    "published": "2026-12-16T01:33:52+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-16",
+    "title_es": "La seguridad de la IA es una responsabilidad compartida entre China y EE. UU.",
+    "summary_es": "La seguridad de la IA es una responsabilidad compartida entre China y EE. UU. China Daily"
+  },
+  {
+    "id": "71363780f671",
+    "title": "Current Research Threads in Agent Foundations at Resolution",
+    "summary": "Introduction In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics. The electrical revolution had Maxwell’s equations. The computing revolution had information theory and the theory of computation. The AI revolution needs a theory of minds. Engineering might lag behind or jump ahe...",
+    "link": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
+    "source": "Alignment Forum (Técnico)",
+    "language": "en",
+    "published": "2026-12-16T01:19:29+00:00",
+    "feed_name": "Alignment Forum (Técnico)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-16",
+    "title_es": "Hilos de investigación actuales en fundaciones de agentes en resolución",
+    "summary_es": "Introducción En tiempos revolucionarios, la tecnología exige apoyo matemático y científico. La revolución del vapor tuvo termodinámica. La revolución eléctrica tuvo las ecuaciones de Maxwell. La revolución informática tuvo la teoría de la información y la teoría de la computación. La revolución de la IA necesita una teoría de la mente. La ingeniería podría quedarse atrás o saltar..."
+  },
+  {
+    "id": "55c43c51c774",
+    "title": "Advierte industria vacíos en Ley de Inteligencia Artificial",
+    "summary": "Advierte industria vacíos en Ley de Inteligencia Artificial El Heraldo de Saltillo",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa1p1c29MWlVCNVVIaVhHakxaVS12c0FveWt6MEp6dW1HZjJHOWVhbHdlRUU4c29CZWlqOXJOWWF4b2FndjIzTXo3NWZyek95WmszR3lMNGtkaFpfU1FoT0w0N1RNUk84TU9va1ZCNXIzdFpHYjE1NUFGc2VVa0k2MjNVbGlNY2lhR3lIUGl5bUFidzR2OGsxbDJ3SG5SUzBDdjhIYQ?oc=5",
+    "source": "El Heraldo de Saltillo",
+    "language": "es",
+    "published": "2026-12-16T00:53:34+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-16",
+    "title_es": "Advierte industria vacíos en Ley de Inteligencia Artificial",
+    "summary_es": "Advierte industria vacíos en Ley de Inteligencia Artificial El Heraldo de Saltillo"
+  },
+  {
+    "id": "0e7b4f0fd9bc",
+    "title": "Congresswoman Houlahan leads call for House committee on AI safety, Representative-elect Bob Brooks signs on",
+    "summary": "Congresswoman Houlahan leads call for House committee on AI safety, Representative-elect Bob Brooks signs on WFMZ.com",
+    "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPNHY5a2IwTFNPWHlYRTFkVFJSd1UwUU1Ba1hfZTB3MVpGUnhzTWZBcG1CdHY5NWJDbmpiYmRRYktkbWVwc2hBY2p0bndhSlBjbWQ2eHZnVlpmZGRhckFGei1wTmcwWE9iM09tRHY0WmE2VmJWcDVROV8xOFZOMmdlb2M4U3BwME5EdURNbHU1czVJVFhxNGVoOURKbGZUMUhIc0s5Q1gtemMyM1JxYTNoanAtQmptT1Z6VHhIREw2MGhPd2dRRTFSOGtmVGRSbDBuZy1CVEVnZnVTUkpsUlZUalkwYlpzMVZ3NlRHSjhIWVNaSmF2NTN6NHhZdDR4SHpiYkpodThYbDdYenNEM2tuUFZnQmF5eGxqaHB6cnpxeHlfcjZXbGdWZ29ZRS0?oc=5",
+    "source": "WFMZ.com",
+    "language": "en",
+    "published": "2026-12-16T00:48:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-16",
+    "title_es": "La congresista Houlahan encabeza la convocatoria para el comité de la Cámara de Representantes sobre seguridad de la IA, y el representante electo Bob Brooks firma",
+    "summary_es": "La congresista Houlahan encabeza la convocatoria para el comité de la Cámara de Representantes sobre seguridad de la IA, el representante electo Bob Brooks firma en WFMZ.com"
+  },
+  {
+    "id": "72c614f1d877",
+    "title": "AI safety specialist Irregular closes $200M investment",
+    "summary": "AI safety specialist Irregular closes $200M investment SiliconANGLE",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd0VWclNtREdlN3RmaUdQMVFzNkpaSFgtM3lXRDlDTm1vUGJsSE1CUTlRRG9UbndWWlJmTTZkRmYxN0taQzNJUW5rS1RmWnJjd2E0QU82ZW5TOFFiZC1fLUE5ZGEySWg5bjVxU2VXNkNaS0xYX0pEakdkdzFJZTRrNWRTek1aU0RMWDRibHE3SGtuZUhF?oc=5",
+    "source": "SiliconANGLE",
+    "language": "en",
+    "published": "2026-12-15T23:35:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-16",
+    "title_es": "Irregular, especialista en seguridad en IA, cierra una inversión de 200 millones de dólares",
+    "summary_es": "Irregular, especialista en seguridad de IA, cierra una inversión de 200 millones de dólares en SiliconANGLE"
+  },
+  {
+    "id": "a5afb2065f81",
+    "title": "What did Yann LeCun and Michael Jordan say about Sam Altman and Dario Amodei? The Paris panel, explained",
+    "summary": "What did Yann LeCun and Michael Jordan say about Sam Altman and Dario Amodei? The Paris panel, explained Nacionale",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRThjUVhwelRYVzNQZUg2aVFPQzFaX0JNa1F3QW94M1VpbHRxRHdWbmV1NUtxSC1paEdvUHZaVzB4aExxV1h0ZVBmNE5rNzNEbEVmVjY3YzZkYlhfS2MwWTdSaEVxdUY3VVZYcUdUeVRueUhqaHNrTlZqSW5PU0VjeU9jdlZWS203aHlPaUlwNWRjUEppSzl2R3dvY05KYmhWVEl0elBFa1NJLVNzNGtNM1lOY3hueUZpSVE?oc=5",
+    "source": "Nacionale",
+    "language": "en",
+    "published": "2026-12-15T23:28:35+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-16",
+    "title_es": "¿Qué dijeron Yann LeCun y Michael Jordan sobre Sam Altman y Dario Amodei? El panel de París, explicó",
+    "summary_es": "¿Qué dijeron Yann LeCun y Michael Jordan sobre Sam Altman y Dario Amodei? El panel de París, explicó Nacionale"
+  },
+  {
+    "id": "aee58296d140",
+    "title": "Xi dice que China y Francia deben abordar conjuntamente retos globales como gobernanza de la IA, seguridad energética y cambio climático",
+    "summary": "Xi dice que China y Francia deben abordar conjuntamente retos globales como gobernanza de la IA, seguridad energética y cambio climático Confirmado.net",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQm9LZlVoSHl5bDgwdDIwSUdFZG5JM0hKSUFhOGQtR0pTVXJvNzRsTHdCdjNZNFgzOEw2S20zOWFLb1VIeVZCMThOTnNkNmZ5Tk9oTXhJQ0V1TWlzVDNyeHYxUmNUamY1QktmR1VzbkxPRktxZnMyQzJnb1hTdDhEUU5Gb3N0SzRwYXBnT3VlbnQ3UHItamd1bUZGR0JHd2Ni?oc=5",
+    "source": "Confirmado.net",
+    "language": "es",
+    "published": "2026-12-15T23:03:19+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-16",
+    "title_es": "Xi dice que China y Francia deben abordar conjuntamente retos globales como gobernanza de la IA, seguridad energética y cambio climático",
+    "summary_es": "Xi dice que China y Francia deben abordar conjuntamente retos globales como gobernanza de la IA, seguridad energética y cambio climático Confirmado.net"
+  },
+  {
+    "id": "882556b8fd24",
+    "title": "Anthropic calls on governments to mandate AI safety evaluators in 2027",
+    "summary": "Anthropic calls on governments to mandate AI safety evaluators in 2027 StreetInsider",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOczdQbUVBd2VITGNoa2JERlJTRU9nbEZFMThMTDM4bjFPQlZsT1l6ZzdyZ1U1RzFOVzlmMWdReWtFc3haUXd0V0xJYlJQRjd5T1RmTVRaLXBDTXFYV3ZHdzNrWVdOMmpXbHdmOFl2c0lkZ0pCYTJhOE9CVUxUSzFZQkNtTmxNYjlJZng2NHFSMHBhSVFlMXR3NjNpWGhVb1BKRUhDbEhIdUt5Vmt0UldyNWVTRnZ4dDNaTzlsSllrNjJuVkx2bFhOeQ?oc=5",
+    "source": "StreetInsider",
+    "language": "en",
+    "published": "2026-12-15T22:07:30+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-16",
+    "title_es": "Anthropic pide a los gobiernos que exijan evaluadores de seguridad de la IA en 2027",
+    "summary_es": "Anthropic pide a los gobiernos que exijan evaluadores de seguridad de la IA en 2027 StreetInsider"
+  },
+  {
+    "id": "b653cc70eefa",
+    "title": "UK Prime Minister Outlines Four AI Safety Rules To G20 Leaders",
+    "summary": "UK Prime Minister Outlines Four AI Safety Rules To G20 Leaders Newsweek",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONXZyZE5MLWRfM2M3UjdLQzBja2p2NjFHMUtEVkR3bVdBTzJSbWFUWFdFVFpONlh5VUlMenlIcUQ3SjliYkdrbm13U1gxclhlSGtoYXJiRVRzTzdBcXpvazlGdjlBNk9EYnEtd185bWppS3llR0wzVC0zYklQb2E1a0xlbURlMEdQcTM0dXhGSEVaUU1LTHhzMjRn?oc=5",
+    "source": "Newsweek",
+    "language": "en",
+    "published": "2026-12-15T21:28:26+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-16",
+    "title_es": "El primer ministro del Reino Unido describe cuatro reglas de seguridad de la IA a los líderes del G20",
+    "summary_es": "El primer ministro del Reino Unido describe cuatro reglas de seguridad de la IA a los líderes del G20 Newsweek"
+  },
+  {
+    "id": "d21d1ff53bc1",
+    "title": "Sector tecnológico propone cambios a la iniciativa de Ley de Inteligencia Artificial en México",
+    "summary": "Sector tecnológico propone cambios a la iniciativa de Ley de Inteligencia Artificial en México eltiempomx.com",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYWswaUwwUHlZb0ZmRkhOejJsNjRsQlRFTnR5MUtvOVczN0hUdlZnSDRXclExSE1aRWFFdmJ3clYtb1JFQVh3TUdfMURZYkFaNG9yUUsyUF9KOEhmeU5zTjl4R0ZCMFd0VmxVNXNNUXpWekUyMjFVTzBuNWU2c01JR1hTaENmTTE3U3VHbWRrVlEwT096WmFtVmVTcXdZYzAtOGV2UWVjNFNwV3hnLWo5S3B4VUtOSEFORnNEdFFaSk5TWkt1d1JPbHdpT0J4dkE30gHEAUFVX3lxTE1ka0FjZVhaYUY5Zmd1MkJLRXJLU2FvVmhFNFh4SElPVFhhSDd3U3RIV3haX2pORXFSeWI0SWg1alR4VGtnZ0NueVFpS05VOEszV0tYdlBWUERtNHZrNndtS3I0eGVxMFZGLVZQclpIT2p4TENzR1RTdzJvSkFqQmxLODBHOXdxWTZmTkJqQUJscTJOOFNkSlhtVVhTMmJmTjIyLUEtZVRncTRWNHRPcU1ZYS02QWVQOHpjdy1BNjB6MFdpbWw?oc=5",
+    "source": "eltiempomx.com",
+    "language": "es",
+    "published": "2026-12-15T21:20:07+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-16",
+    "title_es": "Sector tecnológico propone cambios a la iniciativa de Ley de Inteligencia Artificial en México",
+    "summary_es": "Sector tecnológico propone cambios a la iniciativa de Ley de Inteligencia Artificial en México eltiempomx.com"
+  },
+  {
+    "id": "261dcb92f584",
+    "title": "Milei anunció en el G20 que la Argentina no regulará la inteligencia artificial de manera preventiva",
+    "summary": "Milei anunció en el G20 que la Argentina no regulará la inteligencia artificial de manera preventiva LA17",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONVozSVlnUVBIX2Vjdng2WnVLZzlGUTR3UDdTRGZxNVliQjNicUl3SWNFdnBhMUU1TU05QWlaZkxFdk9OQ2NwMmN2bGhNc2ZNMTB6TFNuNUZYcWpJNjZlNGVrMXZvWDc0ZGQ0X3BreXV2VHFMZnVydVRhWjFtcWtpSHpnZ2x2LWpPeU0zVHZtTHFCRzFIU3pkeFkyb1BYSkJCTXFSZVFBVHhGU1ZPMVVzX0xTSm5yUWFXeThuNGtHMzduYXJzaUJQUDN3SG5DcGM?oc=5",
+    "source": "LA17",
+    "language": "es",
+    "published": "2026-12-15T20:52:00+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-16",
+    "title_es": "Milei anunció en el G20 que la Argentina no regulará la inteligencia artificial de manera preventiva",
+    "summary_es": "Milei anunció en el G20 que la Argentina no regulará la inteligencia artificial de manera preventiva LA17"
+  },
+  {
+    "id": "d868d2869a1c",
+    "title": "Watch Trump, Xi to Discuss AI Safety",
+    "summary": "Watch Trump, Xi to Discuss AI Safety Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1VhZWU0dUNuNjVvTTZDQmhwN19PTW13blRaSzc0ZzhZeUdHM1ZQbkxFRFhXQmZUbFl1QzNmc01KTldEUTZuNTVPTWMxaC1lTy1oa19GbVBQTXBmU2p6UnRtd3VVYkMyczdKX251anplb05jaENJX1dGeElTTTJweVVxTUt6azhyazNqZ0Nyc3FKVEt5TzJtc1pLRkE?oc=5",
+    "source": "Bloomberg",
+    "language": "en",
+    "published": "2026-12-15T20:47:52+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-16",
+    "title_es": "Mire a Trump y Xi discutir la seguridad de la IA",
+    "summary_es": "Vea a Trump y Xi discutir la seguridad de la IA Bloomberg"
+  },
+  {
+    "id": "7617d597a7ae",
+    "title": "Trump, Xi to Discuss AI Safety as G20 Leaders Warn of Risks",
+    "summary": "Trump, Xi to Discuss AI Safety as G20 Leaders Warn of Risks Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1ljRkJqWjZVc1RkWVEyZllMS2FyakphV0hoUnRZTFJXUXdCUHlaRkdDMTRNTFkzYm45d1ZtdjVkRlVmRG0yeU13SmhDY254MUIwLWRsWVpEMm15NXIxc0RTQkRsc3NOaDhibnN2S1pjRkNPR0p3Y1c5SG9PLWJGTnVzQjRUdUpQT0xPV3JaRDM3akdXWER5V0lPS0FMSEEzMlpRODBZQ0lpdzlvaGpkYzFjdw?oc=5",
+    "source": "Bloomberg",
+    "language": "en",
+    "published": "2026-12-15T20:00:27+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-16",
+    "title_es": "Trump y Xi discutirán la seguridad de la IA mientras los líderes del G20 advierten sobre los riesgos",
+    "summary_es": "Trump y Xi discutirán la seguridad de la IA mientras los líderes del G20 advierten sobre los riesgos Bloomberg"
+  },
+  {
+    "id": "2b3aac1afdc1",
+    "title": "Trump and Xi Prepare for Private G20 Meeting Amid Divisions Over AI Governance: how 15 outlets framed it",
+    "summary": "Trump and Xi Prepare for Private G20 Meeting Amid Divisions Over AI Governance: how 15 outlets framed it NewsCord",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPLWo3MDBqek9uNzZ1TnVFT0Nrb1B0NEVrM1NmRVhuWTM3V1VDc1lwdlMxSk0tU3VjNWwxV1l2RXJGWEZQOG0tdHNPXzFNZjVkZVNuYnpMczIyY2dXRGZQWXgzb3BLOTg0ekJXN2w5WUxDeERLbmJNb2JTQ2MzbHdjYnhVRVN2X0lkQXdQNkp1OXZwSFZVVVR1cmhqblZFNXNIcDN6eXl1UENONGs4Z3c4SjVMN2U0dlZxMXRsaHVYdzdNcFNPVUJzMkVSVHN3SmpLajkzbWVZX3g3LTdkTXo1ckE5RW12OTQ?oc=5",
+    "source": "NewsCord",
+    "language": "en",
+    "published": "2026-12-15T17:42:35+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-16",
+    "title_es": "Trump y Xi se preparan para una reunión privada del G20 en medio de divisiones sobre la gobernanza de la IA: cómo lo formularon 15 medios",
+    "summary_es": "Trump y Xi se preparan para una reunión privada del G20 en medio de divisiones sobre la gobernanza de la IA: cómo lo enmarcaron 15 medios NewsCord"
+  },
+  {
+    "id": "00256ed671fa",
+    "title": "As AI Hacks Hit About 80 U.S. Agencies Including NASA and Energy, Geoffrey Hinton Warns Banks Are Not Safe. FDIC Insurance Will Not Fix a Lockout. - 24/7 Wall St.",
+    "summary": "As AI Hacks Hit About 80 U.S. Agencies Including NASA and Energy, Geoffrey Hinton Warns Banks Are Not Safe. FDIC Insurance Will Not Fix a Lockout. 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPSzR3MG8zWC1OcmxSZVdjZXR2cTJsdVpNVzhQTnl5TlRCNFRXYkZ4TDUxR2Q3alJxTERIZDhNOWc1RDJrQS1JYXVtbEtWQm83QmhSR1E0REJNYlMwVk1GRmVtUnlwUHlYX3d2NHNSUTd5Q2xheTB1aTdRVm5yTjVOY3gyZ1lpd2hUUE9LVFptQ040RFFPSU9kUEQ4a0x4S0FBZEM1LWM4S3FwOW5SNUlhSFc2anhDOTdjVFNuZGJxMi1DMG9xaHhZMWtwMS1EWkdUN0IwVktEMHEzSXA4V3VCb3RtcXJaQVRMN1dVcnFHSHUzb1BPakdnbjJtbTdyU3ZmZzJpeUZYbUFYOVN6emtEUXhZY3QyLWhhQkVqRGhn?oc=5",
+    "source": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "language": "en",
+    "published": "2026-12-15T17:35:00+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Geoffrey Hinton"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-16",
+    "title_es": "Mientras los ataques de IA afectan a unas 80 agencias estadounidenses, incluidas la NASA y la energía, Geoffrey Hinton advierte que los bancos no son seguros. El seguro de la FDIC no solucionará un bloqueo. - Wall Street 24 horas al día, 7 días a la semana.",
+    "summary_es": "Mientras los ataques de IA afectan a unas 80 agencias estadounidenses, incluidas la NASA y la energía, Geoffrey Hinton advierte que los bancos no son seguros. El seguro de la FDIC no solucionará un bloqueo. Wall Street 24 horas al día, 7 días a la semana."
+  },
+  {
+    "id": "d353fd550c29",
+    "title": "Stanford AI Governance Lab Policy Fellow 2027 – Earn Up to $115,000 Annually in the United States",
+    "summary": "Stanford AI Governance Lab Policy Fellow 2027 – Earn Up to $115,000 Annually in the United States Global South Opportunities",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RUWVqVmRvTWwtM3dBRGducVNVbkVuUTRpWTFraTJmaTZjTmdWVk4xMngwRUlkZTBDdFhlR281VV9yQ3lBVzhMNDg3b1E1bjVUcC1wWEtCQ2w1OE9JRWVHeDV5Y3dWN25PSHZvRV80elhBdw?oc=5",
+    "source": "Global South Opportunities",
+    "language": "en",
+    "published": "2026-12-15T17:34:52+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-16",
+    "title_es": "Becario de políticas del Stanford AI Governance Lab 2027: gane hasta $ 115 000 al año en los Estados Unidos",
+    "summary_es": "Becario de políticas del Stanford AI Governance Lab 2027: gane hasta $ 115 000 anualmente en las oportunidades del sur global de los Estados Unidos"
+  },
+  {
+    "id": "c2591d9e44be",
+    "title": "At Outreach, Heather Wood balances AI governance with data demands",
+    "summary": "At Outreach, Heather Wood balances AI governance with data demands IT Brew",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOazhSYUljV2V0eTlhdm1mdG9hSWtMSU45VkhXSmVFVElMZjI5bDJfS25GSlVvYjBpR1BiNU9IUkgxaDNlZW95eG1kbXVBVDQ5UHF4UDMzdnN4RU5xS1k1WDJoenpQWHNjZ2NmbS1abU1HbG1BOWw5SjcwaEdfcGVMVEJIcERIWjJ5WmpRblpmbFZWb01kc3h5S3B1SFk?oc=5",
+    "source": "IT Brew",
+    "language": "en",
+    "published": "2026-12-15T16:55:19+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-16",
+    "title_es": "En Outreach, Heather Wood equilibra la gobernanza de la IA con las demandas de datos",
+    "summary_es": "En Outreach, Heather Wood equilibra la gobernanza de la IA con las demandas de datos IT Brew"
+  },
+  {
+    "id": "df58078e1d0d",
+    "title": "La ONU pide una gobernanza de la IA inclusiva en el foro global de internet en Nairobi",
+    "summary": "La ONU pide una gobernanza de la IA inclusiva en el foro global de internet en Nairobi UN News",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyZEgzUWR1Y2FRajZmWjA3V08zNTBLMnUtTk14WFBISjUzbzl1Wl91bUFXTkFtQTViWWdTRHdCTDd1ZDVjVmhfVDJxemE2OG1VbHNlcXVaWQ?oc=5",
+    "source": "UN News",
+    "language": "es",
+    "published": "2026-12-15T16:30:17+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-16",
+    "title_es": "La ONU pide una gobernanza de la IA inclusiva en el foro global de internet en Nairobi",
+    "summary_es": "La ONU pide una gobernanza de la IA inclusiva en el foro global de internet en Nairobi UN News"
+  },
+  {
+    "id": "f926dd2887e4",
+    "title": "Mustafa Suleyman, CEO de Microsoft AI, contra MoltBunker: «Una IA creada para no ser apagada es una amenaza existencial»",
+    "summary": "Mustafa Suleyman, CEO de Microsoft AI, contra MoltBunker: «Una IA creada para no ser apagada es una amenaza existencial» Profesional Review",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUR2ck94bGx0M01KTUViQkRKRUZWbVBsMDQtYlFySmJIdzJjRFlIV3RYX1lzcVRZcUI2elJQc25lSmkxQVAwd2Zad3pydS0wc1h0cEtfc3JKRmp2Um9KTThURDIzTnVwbkp0N2d1QlV3VU9TdTZZQWJvOG9pOGZoeGdveGhpaDZ0b2o1RHRJTVdLdER3X3N1cUYySlZWNlXSAaQBQVVfeXFMTVczcFJpcEVEWl9seUhOVkUxNlE3cVNsMXY5TGJOb1c3YWhucGVnT1VhSWlRTjB0SS10bHRmR3hJcUZlYllKLTZTamU1bUNqdTZaa3JNOE5Pd0x4RTMySW1OdHRXN3l4UDNUWjAtZkRjM0U0UElhMDkyejFWOXktQlRzRjZ6d1RLV1FldkRQWW9KeWw3MmVWSkVoQmNvLXJXV08wZG4?oc=5",
+    "source": "Profesional Review",
+    "language": "es",
+    "published": "2026-12-15T15:00:18+00:00",
+    "feed_name": "Mustafa Suleyman (Español)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-16",
+    "title_es": "Mustafa Suleyman, CEO de Microsoft AI, contra MoltBunker: «Una IA creada para no ser apagada es una amenaza existencial»",
+    "summary_es": "Mustafa Suleyman, CEO de Microsoft AI, contra MoltBunker: «Una IA creada para no ser apagada es una amenaza existencial» Profesional Review"
+  },
+  {
+    "id": "6fccbf66fd86",
+    "title": "Two Legendary AI Scientists Go Onstage and Demolish Sam Altman and Dario Amodei as Charlatans Who Have \"Grabbed\" the Tech and Warped It to Their Own Purposes",
+    "summary": "Two Legendary AI Scientists Go Onstage and Demolish Sam Altman and Dario Amodei as Charlatans Who Have \"Grabbed\" the Tech and Warped It to Their Own Purposes Futurism",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWEVXZVllRzEtT1RVQUgzcnNvTjVtdXVIc2tpRTZJQ1ZyMjRUSTlOS2xxZ2wybTJlbE9uQkZPZ3RQODRSbFhaNUZ2SVZEcldIM2xtWHNKSGRFdkx1aVVUTmw2OC1MdDFRc3lfajZ0N3B1OXNub0NrNW5FTWdsWHNmZHdoTmE0R0JjenI2QUxjZ3JvU2hsLWc?oc=5",
+    "source": "Futurism",
+    "language": "en",
+    "published": "2026-12-15T14:54:58+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-16",
+    "title_es": "Dos científicos legendarios de la IA suben al escenario y derriban a Sam Altman y Dario Amodei como charlatanes que han \"agarrado\" la tecnología y la han deformado para sus propios fines.",
+    "summary_es": "Dos científicos legendarios de la inteligencia artificial suben al escenario y derriban a Sam Altman y Dario Amodei como charlatanes que han \"agarrado\" la tecnología y la han adaptado a sus propios fines. Futurismo"
+  },
+  {
+    "id": "8fe1ca1f3724",
+    "title": "Ai4 2027 Announces Return of Nobel Prize-Winning AI Pioneer Geoffrey Hinton as Keynote Speaker",
+    "summary": "Ai4 2027 Announces Return of Nobel Prize-Winning AI Pioneer Geoffrey Hinton as Keynote Speaker Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOV8zYWctTVdyT2dFem5pT3JqaVhzb05zX3JVcXlWb2RYcXNSRXNkb3BOWDRLYzdnYS1IMFlfdEltZDhuT09HcV9qSWtGb1pEMEtLblZRUTV3dDFncFR2bnNBTEJZVzljR192ckZRUWtjTDZkUHZUMUlrYmtrejA1RFJiblVISm9yTlhVdXZlTGJPNnRaWmxQalBlVQ?oc=5",
+    "source": "Yahoo Finance",
+    "language": "en",
+    "published": "2026-12-15T13:00:00+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Geoffrey Hinton"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-16",
+    "title_es": "Ai4 2027 anuncia el regreso del pionero de la IA Geoffrey Hinton, ganador del Premio Nobel, como orador principal",
+    "summary_es": "Ai4 2027 anuncia el regreso del pionero de la IA Geoffrey Hinton, ganador del Premio Nobel, como orador principal Yahoo Finanzas"
+  },
+  {
+    "id": "65e0655b4e79",
+    "title": "Microsoft AI Boss Tells Anthropic Chief Dario Amodei To Show Humility Over Zuckerberg And Huang Comments",
+    "summary": "Microsoft AI Boss Tells Anthropic Chief Dario Amodei To Show Humility Over Zuckerberg And Huang Comments ETV Bharat",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcjNzZ0pEa3N6ejR2M05hazJhdWNFTjhrdkxUM21JSEF1Uy1oLVRUR3ptbWI4LXYxUDQ0Z09iVnZia01DZUx3OEdncmw0eFZaX0tqMnJ0c3JGRUZZVURNZmxzVlhOZ3BqaHRMbUt6Q0JfMnJ6VHIwcTFHMXVVdklzbWRsSmtyZGFBTkpDb2dlRnZYWGVNLTI2M1YzV1NkaTBiekQ4VVdIOEVZWVFkWGJjZVdHOXhNSWxYc19SMXY2RF9sVjFZY3N0NW5lUXdVTllRT0Jwa095aVhReDIza0p4ZXZrLTUtN2VOUVpWdmhB0gHzAUFVX3lxTE5VTFVCZmxqOFlFUmNXUkhaZGpKN1hUYVNnTWI3c3FZTnA3VjMyTlZ1TWxIRW9uQ09OWjRXU2RRLUQxUWVtVjR2QzdCM0FxSUhBdTJGOVRkTGJraFI5WXhaaGJab0t4X25DMkowOHdva3ZrMXZrUk9EMXhpSG9aT2hYZFJlVHFBTGZ3emtQYXNxQ3o4Z29abHFtNUZZSmFXNUlQR1ZhbDA4aURRQmxHdVJEUFVVOWdhZVU4NVJKblhJM1JNanNzR3pMV2hMc0llU2c1NktYQldFUkx5LWNJUzBLWFB5a1pkOXBCdlZjVS1rRWpOQQ?oc=5",
+    "source": "ETV Bharat",
+    "language": "en",
+    "published": "2026-12-15T10:54:15+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-16",
+    "title_es": "El jefe de IA de Microsoft le dice al jefe antrópico, Dario Amodei, que muestre humildad ante los comentarios de Zuckerberg y Huang",
+    "summary_es": "El jefe de IA de Microsoft le dice al jefe de Anthropic, Dario Amodei, que muestre humildad ante Zuckerberg y Huang Comentarios ETV Bharat"
+  },
+  {
+    "id": "efab62012ed4",
+    "title": "How to tell whether AI is safe",
+    "summary": "How to tell whether AI is safe Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aLTNoUVgzdEpsenRUcmVIcUIwQkcyMGtkU1RRUDJ6dG1XX3VGMFg0MlVTdnhiOTM2S0E3UmdPN0FfeTJBSmZPeU05S3U0SFBrb1R5QTJpMnV6dU4wSDZCWVZxeURUeFo0cmdjdUlzQlQ?oc=5",
+    "source": "Financial Times",
+    "language": "en",
+    "published": "2026-12-12T05:01:19+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-16",
+    "title_es": "Cómo saber si la IA es segura",
+    "summary_es": "Cómo saber si la IA es segura Financial Times"
+  },
+  {
     "id": "346181a68b99",
     "title": "New Zealand sharpens focus on cyber security and AI governance",
     "summary": "New Zealand sharpens focus on cyber security and AI governance Reseller News",
