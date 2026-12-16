@@ -1,5 +1,246 @@
 [
   {
+    "id": "037fcf04169b",
+    "title": "Who will govern AI in the Philippines? Inside the proposed National AI Governance Act",
+    "summary": "Who will govern AI in the Philippines? Inside the proposed National AI Governance Act Gulf News",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaDZQLWJhSGVZYmpZZHh4dF95VUR5cjBUeHg4Z0ZIVmktbHJPTUF5TV9uMVBtZ2NkZGtYdG1HbFJ3b3JSZEIyY3RSNHZtM2hsbkhIcUExX25fMWRTRWNsZzdBczE2VTVDMUdRYko1V19Qa19MMDhDaFRVRmxMOFVnT1daNGtXdFY2cFI5YjZzVFc5S0ZnUmQzWE9hMlpGZXBPcXcyeHVxUU8xRTlIVFB0R1RaaEZQb2ZNS1pkajNTZWszQ03SAdMBQVVfeXFMTWFrdmkwQVlfbmlpTHRVdzJLaUgwWHk5THYwdHh1RWh1MEplSTNkSnV0U2lKTk5mSVBCd0ROYUE1Q0VwUi1USGNJZkpYVGsxUzBhY2dRdFcyMHZaMlNfV043cngtUmVqcmttQnVNUHB5ZjZTb3hmLUZQcXF1NHBWNHRJa0gySHQydTNabm82TkdyNjAxNlhEbTBrMWdiT0pydzNlRURVZjZPZUtLRmpFVVkzWmRkaHlDMEYwd2E3S0JBdDNTMXg0bzRPdXJycGctczg2aw?oc=5",
+    "source": "Gulf News",
+    "language": "en",
+    "published": "2026-12-16T22:32:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-16",
+    "title_es": "¿Quién gobernará la IA en Filipinas? Dentro de la propuesta de Ley Nacional de Gobernanza de la IA",
+    "summary_es": "¿Quién gobernará la IA en Filipinas? Dentro de la propuesta de Ley Nacional de Gobernanza de la IA Gulf News"
+  },
+  {
+    "id": "ce152b805b1a",
+    "title": "UK vows to prioritize AI safety at G20 summit in 2027",
+    "summary": "UK vows to prioritize AI safety at G20 summit in 2027 Semafor",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ3NhNTAxSHkxbXNHRDA3b004dE1ESmk5WEQ1X1l3NEV1RDdpUE9QelpVQVY1ekFqY09rVk90Z1poVnJESHk2S2hBT2V1Wnh5bTNSb0dCYUk4ZExTT0lic0dGT3NwYmZtSm1ObkVkOXJZT1lSVmctU2VybUVkOWZsQjdUaFA3NHd1bWpGNFVKeUJ1S1BiVTZNTnhWT3k?oc=5",
+    "source": "Semafor",
+    "language": "en",
+    "published": "2026-12-16T22:18:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-16",
+    "title_es": "Reino Unido promete priorizar la seguridad de la IA en la cumbre del G20 en 2027",
+    "summary_es": "El Reino Unido promete priorizar la seguridad de la IA en la cumbre del G20 en 2027 Semafor"
+  },
+  {
+    "id": "7e42bf4d4947",
+    "title": "States Sue OpenAI, Anthropic, Google and Meta Over AI Safety Risks and Potentially Dangerous Models",
+    "summary": "States Sue OpenAI, Anthropic, Google and Meta Over AI Safety Risks and Potentially Dangerous Models Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWk1ubVhsdHZzUnRkZDZMblJsX05MWUlxNkJBT2NkMjg5bUprTG9RZ0lIdTFud0FtRm12NkQtWXFyeW5rNW5zYWk4MklwTmVzYWlEWXB6TTd0VHVhd0tXa1g4bmRuRmdXUlVGM19Dd1FnTTBzS2VKY3VQN0E0cGRpdnlITEozQUZWNXFucVpXU0VpX09uMzFmWUM0MFRaeDFJUkhON2JNZVNValFydXlrNTNyaG9zVW9WcWlPd1BTM2w5ejk3RDB6TENlOG53RWhYeTVUSXVTS0w2NWhFZjZCTFU0Mko2MEJXcFhFdGNzVjVsSjA?oc=5",
+    "source": "Benzinga",
+    "language": "en",
+    "published": "2026-12-16T21:51:30+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "opensource"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-16",
+    "title_es": "Los estados demandan a OpenAI, Anthropic, Google y Meta por riesgos de seguridad de la IA y modelos potencialmente peligrosos",
+    "summary_es": "Los estados demandan a OpenAI, Anthropic, Google y Meta por riesgos de seguridad de la IA y modelos potencialmente peligrosos Benzinga"
+  },
+  {
+    "id": "e79a8d3927d0",
+    "title": "Yann LeCun Challenges the LLM Scaling Paradigm With a 109-Million-Parameter AI Model",
+    "summary": "Yann LeCun Challenges the LLM Scaling Paradigm With a 109-Million-Parameter AI Model Rebellion Research",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSnN1S2tfWnNZNW93S0I4ZGNwaC0tMFBSVmdDMUY1LW91VUlBcG12em5Wd3hFLUN0SjA4UVhDYjNwSF9PSjg5cGJleVBua18taGxsWEIxNGRNTG96Rmo0aE1oWFROT3FfR1lBaEtHUFlPaUNtTURjaUtGa3RfZEhCY1FmdF9ISmtyLVVjVVNneU5jNVplTUptLVBJbjBsdVl0ckl1X0ZNMDRQNHBFbW13OFExckJmU3huM1E?oc=5",
+    "source": "Rebellion Research",
+    "language": "en",
+    "published": "2026-12-16T21:33:45+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-16",
+    "title_es": "Yann LeCun desafía el paradigma de escalamiento del LLM con un modelo de IA de 109 millones de parámetros",
+    "summary_es": "Yann LeCun desafía el paradigma de escalamiento del LLM con un modelo de inteligencia artificial de 109 millones de parámetros Rebellion Research"
+  },
+  {
+    "id": "c24eabf5f1b1",
+    "title": "4 states suing Anthropic, OpenAI, Meta, SpaceX, Alphabet over AI safety concerns: Here's what they're demanding",
+    "summary": "4 states suing Anthropic, OpenAI, Meta, SpaceX, Alphabet over AI safety concerns: Here's what they're demanding Fast Company",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOGxRdzlsLVFnOVhSeXcxYVpabER1UFlkWUFRVG5oUjcwd19KUVpiOElmSTgyM0JnT2xUb0xfeEhMb29mUDJOeVhXWjBZbFNsOWRVVUUxOGwyWDlXUGlxdmxOeUdOWGpZWmVIV0MxQVVKV3A0WmIxaTNpUEtqYmQzdXlqMUFKT0VoaFJuSHBwcUEtbXlRZ2RUYU5NM2h2NXZ3c3pvd0Nqc0NhWmIzQjJtQlllWlZUNTNjM0JVZUtLclBmUW5KekFILUpXUFN5dw?oc=5",
+    "source": "Fast Company",
+    "language": "en",
+    "published": "2026-12-16T21:14:42+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "opensource"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-16",
+    "title_es": "Cuatro estados demandan a Anthropic, OpenAI, Meta, SpaceX y Alphabet por preocupaciones sobre la seguridad de la IA: esto es lo que exigen",
+    "summary_es": "Cuatro estados demandan a Anthropic, OpenAI, Meta, SpaceX y Alphabet por preocupaciones de seguridad de la IA: esto es lo que exigen Fast Company"
+  },
+  {
+    "id": "bc339a39a187",
+    "title": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
+    "summary": "Incoming House Speaker Jeffries backs mandatory AI safety tests Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3JEa0ZUb01kcm9hNjNLRVV0QnFkR0ZEMFotQjQ0U2tVcUowek5rU3BwaU9aWGZTNHBrUTdVdFFDX3ppY2lRSGNQd0thQjhFd3E5OEczaUN1SjNQbU05dXgtUW56WlI5ZXQ2RUJsSEE0aVdCRUVvOU9CeVZfNy15RXByTlRMV1ZiSVlBdGV5dTA1UmlEaDdyaEItMW4zQWtsZXB1RmQxOHQ?oc=5",
+    "source": "Reuters",
+    "language": "en",
+    "published": "2026-12-16T19:04:39+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-16",
+    "title_es": "El presidente entrante de la Cámara de Representantes, Jeffries, respalda las pruebas obligatorias de seguridad de la IA",
+    "summary_es": "El presidente entrante de la Cámara de Representantes, Jeffries, respalda las pruebas obligatorias de seguridad de la IA Reuters"
+  },
+  {
+    "id": "2a7a8f0f63c8",
+    "title": "WA lands commissioner urges action on AI safety, seeks data center moratorium",
+    "summary": "WA lands commissioner urges action on AI safety, seeks data center moratorium MyNorthwest.com",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11Wk0wX3dqX2dmVTUtMGRxX1N2REtQUUNRQTYwZDBJNTA1aVQtc1dMRFRkb1FzaHhNaUVBZWNjU0EwdWFfamloMWNvT0tvN3k4SWhTNmRkTldBQXVkR3BHeUpHTHdsR0lxVHV2eWRBQi1WUVky?oc=5",
+    "source": "MyNorthwest.com",
+    "language": "en",
+    "published": "2026-12-16T18:17:01+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-16",
+    "title_es": "El comisionado de tierras de WA insta a tomar medidas sobre la seguridad de la IA y busca una moratoria para los centros de datos",
+    "summary_es": "El comisionado de tierras de WA insta a tomar medidas sobre la seguridad de la IA y busca una moratoria para los centros de datos MyNorthwest.com"
+  },
+  {
+    "id": "e3beb84ecca8",
+    "title": "Nuix obtiene la certificación ISO/IEC 42001 para una gobernanza de la IA verificada de forma independiente",
+    "summary": "Nuix obtiene la certificación ISO/IEC 42001 para una gobernanza de la IA verificada de forma independiente TradingView",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaFNVTkZBclN6ajZGeVJWMjhzQnh1b0M2OWN5eVM3dTQzYU5wSDJOYnBfOTBXRVZTcGxNRG1pNmYzUzIxcnFhVGxfVUJzb1k1RHpnbVFDQWtLWnJ5SHhSVDJCV05wWGgzUWk5endWX0dQVHBvQ19JdEJtaEVPTnF5cDRYUjJPQQ?oc=5",
+    "source": "TradingView",
+    "language": "es",
+    "published": "2026-12-16T18:10:00+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-16",
+    "title_es": "Nuix obtiene la certificación ISO/IEC 42001 para una gobernanza de la IA verificada de forma independiente",
+    "summary_es": "Nuix obtiene la certificación ISO/IEC 42001 para una gobernanza de la IA verificada de forma independiente TradingView"
+  },
+  {
+    "id": "a05edf2bae95",
+    "title": "Video AI safety leader weighs in on lawsuit against top tech companies - ABC News",
+    "summary": "Video AI safety leader weighs in on lawsuit against top tech companies ABC News - Breaking News, Latest News and Videos",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XNWx4YUFhM3ZrWTVSamxESjlLNFN0UkJVRVR4RXhmd2ItdU9qQXFuVmJTTUtZZTdNUGxKU09GRzlHUTFHeDRVTVBNV1U?oc=5",
+    "source": "Breaking News, Latest News and Videos",
+    "language": "en",
+    "published": "2026-12-16T18:08:51+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-16",
+    "title_es": "El líder de seguridad de IA interviene en una demanda contra las principales empresas de tecnología - ABC News",
+    "summary_es": "El líder de seguridad de la IA en video interviene en la demanda contra las principales empresas de tecnología ABC News - Breaking News, Latest News and Videos"
+  },
+  {
+    "id": "8496b7d6e5c8",
+    "title": "Rep Rob Menendez Introduces Legislation to Create First-of-its-kind Independent AI Safety Commission - Benton Institute for Broadband & Society",
+    "summary": "Rep Rob Menendez Introduces Legislation to Create First-of-its-kind Independent AI Safety Commission Benton Institute for Broadband & Society",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNzFhUHhjZ3ltdWUtOXViemtBMzhlTWpQbUdaUnF5VUhKYXVDRGNwYzM5c3ZRTGY1Ul82Zm9ZYk52OHFWM2tLWGpwZlJ1QjN5X0piZlFMUzNnMzV6SVc5Umc0NDVOMXh4cGtDQy1WRVRjeDNrMEVNN05icGFCWlhNZWFkd3lUVzgwdVJJcFk0a3Z5TEo2OG9PdjZpRVZka0JnREZjenBIRF9NSGowdjJ2SEQ0dUgxLWM?oc=5",
+    "source": "AI Safety & Alignment (Global)",
+    "language": "en",
+    "published": "2026-12-16T18:01:30+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "sociedad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-16",
+    "title_es": "El representante Rob Menéndez presenta legislación para crear la primera comisión independiente de seguridad de IA en su tipo - Benton Institute for Broadband & Society",
+    "summary_es": "El representante Rob Menéndez presenta legislación para crear la primera Comisión de Seguridad de IA independiente de su tipo Benton Institute for Broadband & Society"
+  },
+  {
+    "id": "f6b666f88a33",
+    "title": "Four states sue OpenAI, Google, Anthropic and others over AI safety risks",
+    "summary": "Four states sue OpenAI, Google, Anthropic and others over AI safety risks MobiHealthNews",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVAxYThnT1BDVkREaEEtdkVpUzd2Y01kb1Zla2k2Nm12ckNETXVFd2VTQ1hRYmNTc2pkUG95TlQ5UGJXeVY3WWYySmpDelJaMk43bDQzbzdzSl9kZUVWcU9aTVBHS3VGLTdKVXRhQmtxWmE2SWtTVTBmSkw4VmJ5Z21OR3VnbFhRTk83WkVsWHBXNGdTSklYX0otTkJlTEh6dFl6TmxFWmt6dzg?oc=5",
+    "source": "MobiHealthNews",
+    "language": "en",
+    "published": "2026-12-16T17:30:18+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-16",
+    "title_es": "Cuatro estados demandan a OpenAI, Google, Anthropic y otros por riesgos de seguridad de la IA",
+    "summary_es": "Cuatro estados demandan a OpenAI, Google, Anthropic y otros por los riesgos de seguridad de la IA MobiHealthNews"
+  },
+  {
+    "id": "09738183716a",
+    "title": "New Hampshire Joins Federal Lawsuit Seeking AI Safety Checks, Pause on High-Risk Models",
+    "summary": "New Hampshire Joins Federal Lawsuit Seeking AI Safety Checks, Pause on High-Risk Models Patch",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnVqckdaaFM0bmFrTlBFeUU2dkFfbEcteVhTRDBGZGJZQ212bWtPVnVuclJMMWs4R29VMXlIOWdBMUhpci1iRWx2T1hVbmwxOWpEa0gzQjFOWHRkTDJSMWQxaVE3dEhieWxvTlZ1ZDlRel9wT3NDZW45ZWlMcnpRQzc5S1hSdENPYWhGbllzSjVuYzBOaHhvLW90VFlRUXllYWhtYUZNMWZteHVyQWtQSkZoMlDSAdoBQVVfeXFMTVhvT01lUGtnVjc2dWxOVjd2WWx4WTAyaC05cENSVWJUc0pyYmQ0cm1qRjJzUlJIR01jbzRsRXZkT1ZLUWdlR0I1SDNQVFlmS2NxRXZkeEdpVFgwTjk0U0Nlc0E3Z1hSODdQakdUNnZCdnBHN1NUdjFGUU85b2UyRXk2OWRldlBLMW1mc2dmVUFVTGttSG9DcURoZ1lQbEI4Zk16cjNzWEp2Rm9heU9LeWQ0SjRud0Jpay1RSmJKN2FWdWZaQVlPXzRsSHhPZlNKQm95aEVtUV9WWmc?oc=5",
+    "source": "Patch",
+    "language": "en",
+    "published": "2026-12-16T17:28:15+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-16",
+    "title_es": "New Hampshire se une a una demanda federal que busca controles de seguridad de IA y pausa en modelos de alto riesgo",
+    "summary_es": "New Hampshire se une a una demanda federal que busca controles de seguridad de IA y pausa en el parche de modelos de alto riesgo"
+  },
+  {
+    "id": "80df17247e1b",
+    "title": "Shield AI Is Hiring a Senior Engineer for AI Governance",
+    "summary": "Shield AI Is Hiring a Senior Engineer for AI Governance DroneXL",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVJTWHBxSUxnQWxrN2RRZHpFdmMteTVzMXRJeWtXVlVNRUU4cE1mdG9tZjlndHBfdDJFTDFRTUxmekc4aXhjMXZxUFllQ016ZkVKTkthbWdsVTNSdzA2aXRtUmFMd2Q5cEJ5M2ZUNndTT21XTHRsc2E3YXVVRnFzb1A3bHN6SjBzdzUxMFp1dw?oc=5",
+    "source": "DroneXL",
+    "language": "en",
+    "published": "2026-12-16T17:00:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-16",
+    "title_es": "Shield AI está contratando un ingeniero senior para la gobernanza de la IA",
+    "summary_es": "Shield AI está contratando un ingeniero senior para la gobernanza de IA DroneXL"
+  },
+  {
     "id": "93f1def5338d",
     "title": "GS건설 CVC backs physical-AI safety startup SurePoint in Series A",
     "summary": "GS건설 CVC backs physical-AI safety startup SurePoint in Series A Dealroom",
@@ -145,6 +386,26 @@
     "date_added": "2026-12-16",
     "title_es": "RIAG se une a la demanda que exige supervisión de la seguridad de la IA",
     "summary_es": "RIAG se une a la demanda que exige supervisión de la seguridad de la IA WarwickPost.com"
+  },
+  {
+    "id": "14b2d2c9ed3f",
+    "title": "Building Credible AI Safety Evaluation and Auditing: Workshop Summary Report",
+    "summary": "Building Credible AI Safety Evaluation and Auditing: Workshop Summary Report Stanford HAI",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkFFelUyVWpvWHM3bHcxZ0JjTXMxZ3VycXhBTXNGQjlPN2ZFX0t0dy1OZTdsbk9WQWV4UlBPVUNxOV80OVpod2k2SXNJVjAxUWRZengtNGVvUENMMFc1QlBrZEpTS2QwYjNtUVI3eUVlT0tlWXhSZThoa2hWT0xfTWx3ZGhfVHZlYnNzQURTVVFLQVkwdmY3Y0FXdDZ2RVRSeW9fN3pmSmpmSkU?oc=5",
+    "source": "Stanford HAI",
+    "language": "en",
+    "published": "2026-12-16T13:57:29+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-16",
+    "title_es": "Creación de evaluaciones y auditorías de seguridad de IA creíbles: informe resumido del taller",
+    "summary_es": "Creación de evaluaciones y auditorías de seguridad de IA creíbles: Informe resumido del taller Stanford HAI"
   },
   {
     "id": "0ef7d53c2a2d",
@@ -783,6 +1044,26 @@
     "date_added": "2026-12-16",
     "title_es": "El jefe de IA de Microsoft le dice al jefe antrópico, Dario Amodei, que muestre humildad ante los comentarios de Zuckerberg y Huang",
     "summary_es": "El jefe de IA de Microsoft le dice al jefe de Anthropic, Dario Amodei, que muestre humildad ante Zuckerberg y Huang Comentarios ETV Bharat"
+  },
+  {
+    "id": "7ea3fb558044",
+    "title": "Microsoft AI chief Mustafa Suleyman asks Dario Amodei for humility over remarks on Zuckerberg, Huang",
+    "summary": "Microsoft AI chief Mustafa Suleyman asks Dario Amodei for humility over remarks on Zuckerberg, Huang Moneycontrol.com",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaEF5MWtXU3lXWFhhMDg3ZmJhdDBCQnBGQ3hxT2x6TFZQUjUxZVg4VFVwa0E3ajlzZGtadkF2S3g1NHlEQVQzbFFLcjVJRDJ4NTE2YnNPQjZOS3RqWF81TUg0elVYWXJrTmYwSGhEd2VqbmZrT21MX21nemk2YmU5aW1EX21LLS1UV2p0MWVXOFY0TUNxQVd0SVRMZ084UVZiQVVVclVJUGlHYUx2ZmhZejJkNmNoeFFaWC1keWxBV2tyMUxzZjRUeGQxR0oxSUl6WTJYTHdWN2xzQ2E0eUw2QlBhd2NIcUhRRlZJVURqVFNEMXPSAfgBQVVfeXFMTmtwNHpXT1BIQVpaZXl3a1dZMDRwMzZqY2l6UWgyZUw5SDFWSEtrZnI5ekp2R3pmV0M5eDVadFU1ejVSTlVaNXRZZldBLTFyYWhBN2EyRG9SeWQ1MlZRcDFjSm9pbDYzM2IwR2ZxWlBNUmxDN3FNNFVlXzFTWEVHT0VYNGhqbXp3VTdXeGdlS3RqUmFwRUFhT0lpcXRvVjJ3WlVIeUw3cFJfYWJwWk9UQ0cwN3VLanpsSm5fZl80SjIyd0lsZzhKaUlTN0NBZUpPdEJzRW9ZVFFHXzlaZm9wRnY5ckctMFpUVzZrY05raHFDQURZSzF3OGc?oc=5",
+    "source": "Moneycontrol.com",
+    "language": "en",
+    "published": "2026-12-15T04:16:53+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-16",
+    "title_es": "El jefe de inteligencia artificial de Microsoft, Mustafa Suleyman, pide humildad a Dario Amodei por sus comentarios sobre Zuckerberg y Huang",
+    "summary_es": "El jefe de inteligencia artificial de Microsoft, Mustafa Suleyman, pide humildad a Dario Amodei por sus comentarios sobre Zuckerberg, Huang Moneycontrol.com"
   },
   {
     "id": "efab62012ed4",
