@@ -1,5 +1,177 @@
 [
   {
+    "id": "4e6b75b49b86",
+    "title": "GPT-6.3 Astra can reconstruct destroyed documents and identify hidden information from audio and video",
+    "summary": "GPT-6.3 Astra can reconstruct destroyed documents and identify hidden information from audio and video NEWS.am TECH",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pWHJEX1lNZ3BDODEtcDFRNlRHbDZFRUpGUWxoRHdfcUpqSjh6RHI2Q0tMU01hcVhxTmVWeDVIXzZDRXVveG56Yw?oc=5",
+    "source": "NEWS.am TECH",
+    "language": "en",
+    "published": "2026-12-17T11:40:00+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-17",
+    "title_es": "GPT-6.3 Astra puede reconstruir documentos destruidos e identificar información oculta en audio y video",
+    "summary_es": "GPT-6.3 Astra puede reconstruir documentos destruidos e identificar información oculta de audio y video NEWS.am TECH"
+  },
+  {
+    "id": "de59c00f49d7",
+    "title": "AIDA puts inclusive AI governance into practice at IGF 2026",
+    "summary": "AIDA puts inclusive AI governance into practice at IGF 2026 Digital Watch Observatory",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tWjRMR3h0S2R6OGxaX0xxYkMza3ZfemhhWkJWNVNsX3ljV0ZKWHJMVWZBUUlrdi0xV0JxVlFrZHdNZG4zcGRtN2JkZU56TVJTM0w5TVZWNlExd2FEaFBvcmV2VC1QOVBjN1ZUY3B1dU4?oc=5",
+    "source": "Digital Watch Observatory",
+    "language": "en",
+    "published": "2026-12-17T10:44:30+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-17",
+    "title_es": "AIDA pone en práctica la gobernanza inclusiva de la IA en el IGF 2026",
+    "summary_es": "AIDA pone en práctica la gobernanza inclusiva de la IA en el Observatorio Digital Watch del IGF 2026"
+  },
+  {
+    "id": "4e819b8c837a",
+    "title": "Why AI can’t be considered safe even if it passes every test: Yuval Noah Harari compares AI developers to mammoths",
+    "summary": "Why AI can’t be considered safe even if it passes every test: Yuval Noah Harari compares AI developers to mammoths NEWS.am TECH",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtMG8xTEIzSFZTOVRsSXA1VVN5cFhOb1NaVWs3eEFaSFlGR0J5TmhqVXdHUFpZdmo4ZWVMLVdKMzNldHRHRXdDRA?oc=5",
+    "source": "NEWS.am TECH",
+    "language": "en",
+    "published": "2026-12-17T10:40:00+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-17",
+    "title_es": "Por qué la IA no puede considerarse segura incluso si pasa todas las pruebas: Yuval Noah Harari compara a los desarrolladores de IA con mamuts",
+    "summary_es": "Por qué la IA no puede considerarse segura incluso si pasa todas las pruebas: Yuval Noah Harari compara a los desarrolladores de IA con mamuts NEWS.am TECH"
+  },
+  {
+    "id": "6aae7ce1da09",
+    "title": "SOC 2 draft brings AI governance into enterprise security audits",
+    "summary": "SOC 2 draft brings AI governance into enterprise security audits AI News",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORVZYM1NKSWZzNi1IMW9FdW0yNWtEU1dqc2NKS1QtdlYzbDRpRWh4M3ZWZHo0ckg3NkQ5SVRIYUV5bHZ6Rm1rRW9tanR5bGpLb3FvSHk2UFlSMnFmOXZ6eWxoZFlVY09hOWMyS3dnUl9BVFdUQ19aTE1oY2JSZGllUmt0X3ktc0J6RFJaeFF6NG43V3hJY2c?oc=5",
+    "source": "AI News",
+    "language": "en",
+    "published": "2026-12-17T09:11:11+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-17",
+    "title_es": "El borrador de SOC 2 incorpora la gobernanza de la IA a las auditorías de seguridad empresarial",
+    "summary_es": "El borrador de SOC 2 incorpora la gobernanza de la IA a las auditorías de seguridad empresarial AI News"
+  },
+  {
+    "id": "dfef1400a392",
+    "title": "AI may become better than humans at office jobs by 2028, Microsoft AI chief Mustafa Suleyman warns",
+    "summary": "AI may become better than humans at office jobs by 2028, Microsoft AI chief Mustafa Suleyman warns MSN",
+    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPRTZJYnFDN1puS19uVkdNV0xtX2ZpSWFqYm1OTHpFNWxjdFBFQXZaYk9HTW5hd0ZySUw3TVI2cTByZ0F2U0dONXRlM24zSnJ0Uld2OVlSYUk3dWtTQnJ6UGl2MjlLaHdWQUVmNnlhWHRTLWhMUHFydWJib1JrLVpkLTZwS1RTdHFfNUpLMDVLdGZJWmlmQ1RYY1k0U2hTQjZSakowLU80MTZSLVhXR0ZXbThaQ1ZwZlN6em10XzVVRDlKV0lOdlRYZjR6N1kwX2p5cGxfZ2ZNWGQ0aTRXT3hZR2tWV1hLczB1b2M0eXRwbDMxZENXTWlaQU5mT2MtYkhVUUFpTHBsVWwwWENoQlVqa2FvSWRSbWVzVDZWTjRwSUN4dw?oc=5",
+    "source": "MSN",
+    "language": "en",
+    "published": "2026-12-17T07:34:32+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-17",
+    "title_es": "La IA puede llegar a ser mejor que los humanos en los trabajos de oficina para 2028, advierte el jefe de IA de Microsoft, Mustafa Suleyman",
+    "summary_es": "La IA puede llegar a ser mejor que los humanos en los trabajos de oficina para 2028, advierte a MSN el jefe de IA de Microsoft, Mustafa Suleyman"
+  },
+  {
+    "id": "d8114bf0d059",
+    "title": "Wales launches national AI governance framework for public services",
+    "summary": "Wales launches national AI governance framework for public services THINK Digital Partners",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMTRYakZvWlJRb19kVWZfZW5GQmlIUzEzVVZqYXNGTU1CaTVJVC1BcUcyN3JjLVRkazUwZzdDWW56a1hHQVFqTlJNd0I2UHlRV0lvR3ZPOWdhejdZbjMxX2QxYjRhbGdERnNSdDNETWY2a09BQkgzUkJ0dnpIVDFHRmlGQzNDcENKV1d3TW5xWDkwdEp3eDFuZUN1dXMyNk5MWGNRVThCV0lNdFpsS1p0WXZ1Slg4ZXcyakFFcm9n?oc=5",
+    "source": "THINK Digital Partners",
+    "language": "en",
+    "published": "2026-12-17T06:52:13+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-17",
+    "title_es": "Gales lanza un marco nacional de gobernanza de la IA para los servicios públicos",
+    "summary_es": "Gales lanza un marco nacional de gobernanza de la IA para los servicios públicos THINK Digital Partners"
+  },
+  {
+    "id": "24e820eba677",
+    "title": "Viet Nam calls for stronger AI governance for people, sustainable development",
+    "summary": "Viet Nam calls for stronger AI governance for people, sustainable development Nhan Dan Online",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRU1WWnBoU2tKdkVkWFliRUprX1FDT01Mdm9EUVhsMm9rcE1MdDN6d1RSNm1qVWhveFBxZnY1WXlLUFUwMzliNl93MWNraHg4MVQyaTFQcnpsRUZaTzJvNTkxa3RUbG9FRjctTVFKNW9VdXA3M2RUMXE3dEozZXUwNXFlS29BT0hBT2Rib2Z1aHdzamNyMEZaWXh0WUFiWUFjVTBuM1doTURmcE5kZS1mM096NzY?oc=5",
+    "source": "Nhan Dan Online",
+    "language": "en",
+    "published": "2026-12-17T06:24:25+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-17",
+    "title_es": "Vietnam pide una gobernanza más sólida de la IA para las personas y el desarrollo sostenible",
+    "summary_es": "Vietnam pide una gobernanza más sólida de la IA para las personas y el desarrollo sostenible Nhan Dan Online"
+  },
+  {
+    "id": "03f8514d0d5d",
+    "title": "Is AI Coming For Your Job? Microsoft AI Chief Predicts What Could Happen By 2028",
+    "summary": "Is AI Coming For Your Job? Microsoft AI Chief Predicts What Could Happen By 2028 Mashable India",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb0JQWXItblhmUndLNTNucG9ZUUF6RDh3OTdDWXE2SHZodFRvT0Myb19PMVoxYkpRT2hpYW9ZdFRKM1dkZUo1UzB2ZnZzXzJ0WmJnZXhtamI0dnZFSGlrdF9DX1ZQcnEwc2FuMFRCUkhibGFNeDZNRVVFa19GVVV1dko4Ri1MS2xxWEhxd2NvRFU0VzJrWnVHTGdTR1JVeUpYalFtN3kwNGRJdEphMmg5U2JDcHlSZw?oc=5",
+    "source": "Mashable India",
+    "language": "en",
+    "published": "2026-12-17T05:55:19+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-17",
+    "title_es": "¿La IA viene a por su trabajo? El jefe de IA de Microsoft predice lo que podría suceder en 2028",
+    "summary_es": "¿La IA viene a por su trabajo? El jefe de IA de Microsoft predice lo que podría suceder en 2028 Mashable India"
+  },
+  {
+    "id": "399c26c5e41d",
+    "title": "Microsoft AI CEO Mustafa Suleyman responds to view that there is someone who can 'talk, think and see' in",
+    "summary": "Microsoft AI CEO Mustafa Suleyman responds to view that there is someone who can 'talk, think and see' in The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQb2tyX1NpOTZDWDM4MURIZ0RGNTVQT080MGhDN183Sk0tSjEtb3BTWlczejNaTlJvejJRUzMtZzlfOEFpU3FGZ0tOUUt0ckVieS1uYWllVXNaVUNUNGZ2SmpTWjdWYkNRbkFRVEVaUmpzbEFnc190X1A1MWpPTHhFQkI2cVRTdDM3Nl82em5IVzBVOGJGbF83and2UTJEUGtjVFZXR1ZQZ2dKRFZrdmpKSTZUZVRkVUhkcUxkcDZGZENTMk42VVptbUl1aF9zV1Z6Tmp2WGpzOHBJYlIwNXBxelVCN1c1bGtKNV9rMmp3TE1tS3pOeFhDQ3B0MkNRU3d0ZWRDaWpuWE5TeXNMMm1MQkNDb2ZVZk5mSVlmNS12d0M4VjBJbWfSAasCQVVfeXFMTW8tNHFlZkxiYzBMU051aVZsYkpTSGp5MmhrZ2t4aDVMY3RsTE5zZWp3NmR0RVNWMWM4WWFPREVsa1JhcDdZem5vcXJfdy10TDdSMXNycmFjbzFIMnAyMlh6VThsU0hKVkp5ZHh6VUFISmJyc0R3d0tPbnFLVWdmQlB3SkhXcFBkZ180Rm5ydlIxczBwR0Z4Q1QwazBwNGk0aUM3NXVFYWJEdmxrUzRyQk1CRmRmX0ExM3dfQXVBQXRhUllUdTRsYW1iQ1JNWDJmd01sMkp0SkpHY2YxalVJYzVQSXhucUFjVE5LTVNGa2RaYkhUNUFxaXE3d2IwM3hIZnhFSHZzaUY3OFFYbnRzS2F4WHB4MjFLTXh3M29SenN6M2xZZ1RqWWxsZ3c?oc=5",
+    "source": "The Times of India",
+    "language": "en",
+    "published": "2026-12-17T04:53:00+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-17",
+    "title_es": "El CEO de Microsoft AI, Mustafa Suleyman, responde a la opinión de que hay alguien que puede \"hablar, pensar y ver\" en",
+    "summary_es": "El CEO de Microsoft AI, Mustafa Suleyman, responde a la opinión de que hay alguien que puede \"hablar, pensar y ver\" en The Times of India"
+  },
+  {
     "id": "233f5f7646fe",
     "title": "Keeper Security Insight Report Reveals Global AI Governance Gap as Autonomous Agents Redefine Enterprise Risk",
     "summary": "Keeper Security Insight Report Reveals Global AI Governance Gap as Autonomous Agents Redefine Enterprise Risk iTWire",
@@ -220,6 +392,87 @@
     "date_added": "2026-12-17",
     "title_es": "Filósofo Harari: Los sentimientos aún distinguen a los humanos del rápido avance de la IA｜Archivo｜Asahi Earth Conference 2025",
     "summary_es": "Filósofo Harari: Los sentimientos aún diferencian a los humanos del rápido avance de la IA｜Archivo｜Asahi Earth Conference 2025 Asahi Shimbun"
+  },
+  {
+    "id": "e24e374a8772",
+    "title": "Godfather of AI warns banks could be ‘taken down’ by attacks as experts explain how much cash to keep at home",
+    "summary": "Godfather of AI warns banks could be ‘taken down’ by attacks as experts explain how much cash to keep at home LADbible",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeDc4bmRCN2trVHQ2Z1pfaTVxVVRJemI4X1dYWm85ekNJZDhLdzVfT3k0ai0yOFFhZVNwRVZQclpvc01TS3AxSThsaW1qR1ZrUUltaU8xZ05qOHd0cU9tbE5FXy1nOHMwWEk2TmZpdkI1bmVsYVBTUUdoVzNsc3VFV0VQY3Z4ZG1TbDM0RlNQbnRFUHQ2ZEhZTUpadGRjNGhZNlE?oc=5",
+    "source": "LADbible",
+    "language": "en",
+    "published": "2026-12-15T20:00:26+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-17",
+    "title_es": "El padrino de la IA advierte que los bancos podrían ser \"derribados\" por ataques mientras los expertos explican cuánto efectivo se debe tener en casa",
+    "summary_es": "El padrino de la IA advierte que los ataques podrían \"derribar\" a los bancos mientras los expertos explican cuánto efectivo se debe tener en casa LADbible"
+  },
+  {
+    "id": "9e9d5185bfbe",
+    "title": "Get ready for banks to be 'taken down', says Godfather of AI",
+    "summary": "Get ready for banks to be 'taken down', says Godfather of AI This is Money",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRmxZVENFVUpsYXRUWmFocFRpOE1RbHhZS1l3X19nSHh0dHB0WEJlMUVFYWo0S0xxQ3JrWVVFa19uQnVYWndaWU9jb3FNTUFrSU51cWZGQkFfWTQ5YnlUdTVwZlRoZ2Z6a0lfU3Q5blBOVWY2TU9jNWVyRU02ZDJEa1phdG5kY001NjdDb3VZdzhhZ2xnWHN4dHZFNmstT3FnSmc1T2tMaWFMOGNISjUxUFg1eWg1ZUkwSU5VeVJUT2IwT0pa?oc=5",
+    "source": "This is Money",
+    "language": "en",
+    "published": "2026-12-15T16:56:34+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-17",
+    "title_es": "Prepárense para que los bancos sean \"derribados\", dice el padrino de la IA",
+    "summary_es": "Prepárense para que los bancos sean \"derribados\", dice el padrino de la IA This is Money"
+  },
+  {
+    "id": "a6fbae23acc2",
+    "title": "YEAR-ENDER - From human extinction to ‘machine gods’: AI leaders sound like science fiction in 2026",
+    "summary": "YEAR-ENDER - From human extinction to ‘machine gods’: AI leaders sound like science fiction in 2026 Anadolu Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNVhWWXhiWExtN2FPbkJVRVRCa3Y0b0Y5ZGRIaGx5Zm5pZ0hYeVdkcThrd25hM1E0QUVLRFU0N0pkTldTYXF0clRJSkNjd01WcFJiRlhGTG9yeWlGbTF1MXNWMXhKenJ3d0dvSmIyT2cxMHN4R3VMRHR1QWhmUU5saDlOTS1OOHQyYXJEZHoycDJ5bno4MTRvRmEwYUhRc0pqTTZVREZwNnVqSkRUcFBLZGZLbzlQS0JQd3FDdEVjeFQ0S2FzWmlsNg?oc=5",
+    "source": "Anadolu Ajansı",
+    "language": "en",
+    "published": "2026-12-15T14:13:40+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-17",
+    "title_es": "FIN DE AÑO - De la extinción humana a los “dioses máquinas”: los líderes de la IA suenan a ciencia ficción en 2026",
+    "summary_es": "FIN DE AÑO - De la extinción humana a los “dioses máquinas”: los líderes de la IA suenan a ciencia ficción en 2026 Anadolu Ajansı"
+  },
+  {
+    "id": "89d11fe96a5b",
+    "title": "Geoffrey Hinton Divides His Savings Among Three Banks",
+    "summary": "Geoffrey Hinton Divides His Savings Among Three Banks Brief IA",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ1FFZlRGNFJTektDUnNITXJoNW1LUFhFQ0g2bFJJMDFLd1pZbEJFSmZVSXpXX2hPcWwzMDBoTUZMbU5vX3pIWDdxSDIwZmhVT1BQNHBRc1B5S1NZSVpoemNYYTFnSGhFdnlDYnlsYV9obHcyV3lxZ1JscGxzNzRuaUw1cXpTcDJ0UU5ObTFuU0E?oc=5",
+    "source": "Brief IA",
+    "language": "en",
+    "published": "2026-12-15T11:37:17+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Geoffrey Hinton"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-17",
+    "title_es": "Geoffrey Hinton divide sus ahorros entre tres bancos",
+    "summary_es": "Geoffrey Hinton divide sus ahorros entre tres bancos Brief IA"
   },
   {
     "id": "037fcf04169b",
