@@ -475,6 +475,170 @@
     "summary_es": "Geoffrey Hinton divide sus ahorros entre tres bancos Brief IA"
   },
   {
+    "id": "22ad76b93114",
+    "title": "Ambitious mechanistic estimation",
+    "summary": "This document lays out ARC's approach to indefinitely scalable alignment : how we might be able to robustly constrain the intentions of an arbitrarily intelligent AI system. [1] Many of the ideas here are ones we have been discussing for several years, but we now have a clearer picture of how all the different pieces could fit together. This wor...",
+    "link": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
+    "source": "Alignment Forum (Técnico)",
+    "language": "en",
+    "published": "2026-12-11T16:51:10+00:00",
+    "feed_name": "Alignment Forum (Técnico)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-17",
+    "title_es": "Estimación mecanicista ambiciosa",
+    "summary_es": "Este documento establece el enfoque de ARC para la alineación indefinidamente escalable: cómo podríamos limitar de manera sólida las intenciones de un sistema de IA arbitrariamente inteligente. [1] Muchas de las ideas aquí son las que hemos estado discutiendo durante varios años, pero ahora tenemos una idea más clara de cómo todas las diferentes piezas podrían encajar. Esta obra..."
+  },
+  {
+    "id": "e8b6ce141f07",
+    "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+    "summary": "arXiv | Apollo Blog | Data | Code This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics. The research agenda and broader judgments about the role of RL dynamics in reducing AI risk are those of the Apollo Research authors and do not necessarily reflect the views of the other authors or their institutions. ...",
+    "link": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
+    "source": "Alignment Forum (Técnico)",
+    "language": "en",
+    "published": "2026-12-03T16:57:23+00:00",
+    "feed_name": "Alignment Forum (Técnico)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-17",
+    "title_es": "Hacia una ciencia de la dinámica de RL: introducción a la descomposición de la selección de rasgos",
+    "summary_es": "arXiv | Blog de Apolo | Datos | Código Esta es la segunda de dos publicaciones. El primero describe la visión de Apollo Research sobre la dinámica RL. La agenda de investigación y los juicios más amplios sobre el papel de la dinámica de RL en la reducción del riesgo de IA son los de los autores de Apollo Research y no reflejan necesariamente las opiniones de los demás autores o sus instituciones. ..."
+  },
+  {
+    "id": "7aa5cef080d8",
+    "title": "Toward a science of RL dynamics",
+    "summary": "TL;DR . In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety [1] to enable principled mitigations that remain robust for future RL training. [2] This is the first post in a series of two. In our second post ( arXiv ), we describe a specific direction we pursued. Which training pressures cause misaligned trait...",
+    "link": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
+    "source": "Alignment Forum (Técnico)",
+    "language": "en",
+    "published": "2026-12-03T16:46:24+00:00",
+    "feed_name": "Alignment Forum (Técnico)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-17",
+    "title_es": "Hacia una ciencia de la dinámica RL",
+    "summary_es": "TL;DR. En esta publicación de blog, defendemos una ciencia de la dinámica de RL como un pilar crucial en la seguridad de la IA [1] para permitir mitigaciones basadas en principios que sigan siendo sólidas para la futura capacitación de RL. [2] Esta es la primera publicación de una serie de dos. En nuestra segunda publicación ( arXiv ), describimos una dirección específica que seguimos. ¿Qué presiones de entrenamiento causan un rasgo desalineado..."
+  },
+  {
+    "id": "1c47d80bde25",
+    "title": "Import AI 477: In which I tell the IMF the Singularity has begun",
+    "summary": "What do you think?",
+    "link": "https://importai.substack.com/p/import-ai-477-in-which-i-tell-the",
+    "source": "Import AI (Jack Clark)",
+    "language": "en",
+    "published": "2026-10-19T12:31:37+00:00",
+    "feed_name": "Import AI (Jack Clark)",
+    "thinkers": [],
+    "categories": [
+      "newsletter"
+    ],
+    "slot": "newsletter",
+    "date_added": "2026-12-17",
+    "title_es": "Importación AI 477: En el que le digo al FMI que ha comenzado la Singularidad",
+    "summary_es": "¿Qué opinas?"
+  },
+  {
+    "id": "2cd8559d5284",
+    "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
+    "summary": "Will we give robots the moon?",
+    "link": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
+    "source": "Import AI (Jack Clark)",
+    "language": "en",
+    "published": "2026-10-12T12:30:39+00:00",
+    "feed_name": "Import AI (Jack Clark)",
+    "thinkers": [],
+    "categories": [
+      "newsletter"
+    ],
+    "slot": "newsletter",
+    "date_added": "2026-12-17",
+    "title_es": "Importar AI 476: Creatividad y RSI; modelos de peso abierto peores que los de China; La IA va al espacio",
+    "summary_es": "¿Le daremos la luna a los robots?"
+  },
+  {
+    "id": "af6d38483106",
+    "title": "Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy",
+    "summary": "Who chooses what AI gets to do?",
+    "link": "https://importai.substack.com/p/import-ai-475-swarm-scaling-google",
+    "source": "Import AI (Jack Clark)",
+    "language": "en",
+    "published": "2026-10-05T12:32:30+00:00",
+    "feed_name": "Import AI (Jack Clark)",
+    "thinkers": [],
+    "categories": [
+      "newsletter"
+    ],
+    "slot": "newsletter",
+    "date_added": "2026-12-17",
+    "title_es": "Importar AI 475: escalamiento de enjambre; Biología de las marcas de agua de Google DeepMind; y la economía científica de la IA",
+    "summary_es": "¿Quién elige lo que puede hacer la IA?"
+  },
+  {
+    "id": "c761e1abd5b2",
+    "title": "Import AI 474: Platonic mindspace; TPUs in space; Zhipu starts an outer RSI loop",
+    "summary": "Where do you exceed the capabilities of an LLM?",
+    "link": "https://importai.substack.com/p/import-ai-474-platonic-mindspace",
+    "source": "Import AI (Jack Clark)",
+    "language": "en",
+    "published": "2026-09-28T12:32:03+00:00",
+    "feed_name": "Import AI (Jack Clark)",
+    "thinkers": [],
+    "categories": [
+      "newsletter"
+    ],
+    "slot": "newsletter",
+    "date_added": "2026-12-17",
+    "title_es": "Importar AI 474: Espacio mental platónico; TPU en el espacio; Zhipu inicia un bucle RSI externo",
+    "summary_es": "¿Dónde se exceden las capacidades de un LLM?"
+  },
+  {
+    "id": "6311a1c3e68e",
+    "title": "Import AI 473: The US's superintelligence strategy; human brain in a mouse skull; and machine hermeneutics",
+    "summary": "Is the wall AI is hitting in the room with us right now?",
+    "link": "https://importai.substack.com/p/import-ai-473-the-uss-superintelligence",
+    "source": "Import AI (Jack Clark)",
+    "language": "en",
+    "published": "2026-09-21T12:31:04+00:00",
+    "feed_name": "Import AI (Jack Clark)",
+    "thinkers": [],
+    "categories": [
+      "newsletter",
+      "seguridad"
+    ],
+    "slot": "newsletter",
+    "date_added": "2026-12-17",
+    "title_es": "Importar AI 473: La estrategia de superinteligencia de Estados Unidos; cerebro humano en el cráneo de un ratón; y hermenéutica de las máquinas",
+    "summary_es": "¿Es la pared que la IA está golpeando en la habitación con nosotros en este momento?"
+  },
+  {
+    "id": "638af70b66c0",
+    "title": "Import AI 465: Open vs closed gaps; Kimi K3; Demis' big policy plan",
+    "summary": "The singularity will be seen in hindsight as an interregnum",
+    "link": "https://importai.substack.com/p/import-ai-465-open-vs-closed-gaps",
+    "source": "Import AI (Jack Clark)",
+    "language": "en",
+    "published": "2026-07-20T12:31:45+00:00",
+    "feed_name": "Import AI (Jack Clark)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "newsletter"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-17",
+    "title_es": "Importar AI 465: brechas abiertas versus cerradas; Kimi K3; El gran plan político de Demis",
+    "summary_es": "La singularidad se verá en retrospectiva como un interregno."
+  },
+  {
     "id": "037fcf04169b",
     "title": "Who will govern AI in the Philippines? Inside the proposed National AI Governance Act",
     "summary": "Who will govern AI in the Philippines? Inside the proposed National AI Governance Act Gulf News",
