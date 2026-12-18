@@ -1,5 +1,436 @@
 [
   {
+    "id": "1f8dfbd8ad4d",
+    "title": "Kentucky AG explains his reasons for joining AI safety suit",
+    "summary": "Kentucky AG explains his reasons for joining AI safety suit WUKY",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemlZanE0Y2lXTy1qRHI0UHlSWEticFBJNWkwd2lHaGpmUEZiUGlETmtxSkVLZFpZVklqWEFlcGVPS08zcldQLVdINi1VX25wX3FqSjhqTTNaRzZRaG84UHhibU9ydVN1ZHkwN1BOcmJKcFBFWVpxc3A1bzM4OFVTWTZrNUI0Q05nQVIzV3Rmb051emtPS1poWkExWUt0MGJMV0hJ?oc=5",
+    "source": "WUKY",
+    "language": "en",
+    "published": "2026-12-18T01:43:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "Kentucky AG explica sus razones para unirse a la demanda de seguridad de IA",
+    "summary_es": "Kentucky AG explica sus razones para unirse a la demanda de seguridad de IA WUKY"
+  },
+  {
+    "id": "9e88d81edc62",
+    "title": "Illinois’ nation-leading AI regulations take effect Jan. 1",
+    "summary": "Illinois’ nation-leading AI regulations take effect Jan. 1 WAND",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdG91OE9xLUNmOHNvb09DZ3I2RUJfY1pyS1JCNGM3a2dBc1dYb1hTTUNBQU1pelZNTXNWMEFsYVF4TDdjekpsX2ZnUVRHRUpUM0tJWlppcWNUcnY4SFRsUk8wM3dKWFJNanhaal9NX0NVY0J4RVpDNWFkMGJuNEdMSk83NGp5T010clJiUWREYUlwenVjc0HSAaoBQVVfeXFMUDNwd0FiNWIwbHVPbDRZUE5tTG5tYk1CUGVuRjhrZ3FWeE9IQWtDYTlRQngwbmdpZS1oOEpkSWxVU3JlX1lqcjhFdEpTQkk1bEVoZFZiSnF1OUQ5YTF2YnJGazBoQUVId3BqN3JkeklSN0h3NjFyYjNHY1J6Zk9peXI1QjVPWGdlUFlTOTFhTVZuM3hEeU5LOUJJQmw0RXg5TVl4bmU4NER2Wnc?oc=5",
+    "source": "WAND",
+    "language": "en",
+    "published": "2026-12-18T00:25:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "Las regulaciones de IA líderes en el país de Illinois entran en vigor el 1 de enero",
+    "summary_es": "Las regulaciones de IA líderes en el país de Illinois entran en vigor el 1 de enero WAND"
+  },
+  {
+    "id": "8372910d3aea",
+    "title": "hilosopher Harari: Feelings still set humans apart from rapidly advancing AI｜Archive｜朝日地球会議2025",
+    "summary": "hilosopher Harari: Feelings still set humans apart from rapidly advancing AI｜Archive｜朝日地球会議2025 朝日新聞",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVm0zSGJMZzRMVE9Fb0NLM0pxREpjQ2JVaURFdHVCSEc2Tm9JWDJSMU5jSGRsSE1IWHB2VzhZX2lURGZWQnoySi1DbnNHZjN6Wk9FVW1GQmhqVkxZZkhGcFhKWlpkY0k2OEJWWDE3WGVERklFZ2trQS1KeHNhaWw0QUFHM2taQQ?oc=5",
+    "source": "朝日新聞",
+    "language": "en",
+    "published": "2026-12-17T23:15:36+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-18",
+    "title_es": "Filósofo Harari: Los sentimientos aún distinguen a los humanos del rápido avance de la IA｜Archivo｜Asahi Earth Conference 2025",
+    "summary_es": "Filósofo Harari: Los sentimientos aún diferencian a los humanos del rápido avance de la IA｜Archivo｜Asahi Earth Conference 2025 Asahi Shimbun"
+  },
+  {
+    "id": "d127f1b28ba8",
+    "title": "La autonomía de la IA avanza más rápido que los controles empresariales",
+    "summary": "La autonomía de la IA avanza más rápido que los controles empresariales reseller.com.mx",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BWkxTaUpTM3dSbTlHbktiNWRSeE9lTW14LVNOVzYxMFBkM3R3RUdabllJb1AyMkVpVFpGanZlYlpQaWV3T1k5Slgwb0plZ01JaUdNNmdNQlZUMzBpdWtQV0k4RUU4Z1BvaXlUdjNUQ1A?oc=5",
+    "source": "reseller.com.mx",
+    "language": "es",
+    "published": "2026-12-17T23:00:50+00:00",
+    "feed_name": "Seguridad y Riesgo Existencial (Español)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "La autonomía de la IA avanza más rápido que los controles empresariales",
+    "summary_es": "La autonomía de la IA avanza más rápido que los controles empresariales reseller.com.mx"
+  },
+  {
+    "id": "7cdb3df3ca34",
+    "title": "AGPD plantea observaciones a la indicación sustitutiva del proyecto de ley de inteligencia artificial",
+    "summary": "AGPD plantea observaciones a la indicación sustitutiva del proyecto de ley de inteligencia artificial EstadoDiario",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVEwxbjlBQUEzS1YwQXcxSGhDSHlKdE5KbjVhU2Zvd21yamZ1MGlZWFV3elBWY0plQTVXUkU2QWJqTHBqY0lVYUx0MHRrWVJqT1BmVFg5T1g0X3JtZ29LQ3MwaEdYckRfdVVSdzBndERoYVo2aGNxX2Yyd2haMUtYamdCTEhtWlJsaFNmTzhDR2FNSWkxc2dSRFN0WEl3dkdaYUFsV0ZuaHUyRTJCUE1aanYxaTFpWGVBZDc5Y2MxcDZicy1fUEZSVW1MQUdSLWx4REE?oc=5",
+    "source": "EstadoDiario",
+    "language": "es",
+    "published": "2026-12-17T21:55:07+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "AGPD plantea observaciones a la indicación sustitutiva del proyecto de ley de inteligencia artificial",
+    "summary_es": "AGPD plantea observaciones a la indicación sustitutiva del proyecto de ley de inteligencia artificial EstadoDiario"
+  },
+  {
+    "id": "7e7cb2622bc7",
+    "title": "Sherrill proposes AI safety regulations as other states move to rein in tech companies",
+    "summary": "Sherrill proposes AI safety regulations as other states move to rein in tech companies The Jersey Vindicator",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV3I4aE5lNnBMbmtGT0J1ZlF5a1kwQmpndVl2MnZiWF8tRjMyaFdiRmoyVFU3MzRCZFhSMi0tek90MndsR1VjcXdGNVk2SVBCaTVSYnRrWXAzUFB2a3pNaVZmMzhKb0dEdkIxcUdKSzh0QlJpajZpVUtuNm9aWmhueUhtU3g5QlJwQXNtbDZlTWVHd2pVNEdGR1JfVWRQVWw3WjdhV2xndnFNUXRxcElkbUpGQlZvY29Na3NEUFIwWHJraE4wT2c?oc=5",
+    "source": "The Jersey Vindicator",
+    "language": "en",
+    "published": "2026-12-17T21:52:15+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "Sherrill propone regulaciones de seguridad de la IA mientras otros estados toman medidas para controlar a las empresas de tecnología",
+    "summary_es": "Sherrill propone regulaciones de seguridad para la IA mientras otros estados toman medidas para controlar a las empresas de tecnología The Jersey Vindicator"
+  },
+  {
+    "id": "addf900d570f",
+    "title": "AG Hilgers announces new AI safety and consumer privacy protections",
+    "summary": "AG Hilgers announces new AI safety and consumer privacy protections KLKN",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUVNcEFDV2w2NUVRUlpsaXFCWkZMeHVyby1GWExULVcxeWE0QzF4cXU1UDlPbFA4R0kxaUZ6V1FsNzlNNU5TMVpDWDVfVHlPUTd2YVc2R3N6VFAzRDZ1ZUVyUDBWRW1IcmZ4ckdkV0QyQXNPOEZuM3BUNVYzb1VFdEVKYlJmc2xMUlQ4dG9jVEFzNDkwUWc?oc=5",
+    "source": "KLKN",
+    "language": "en",
+    "published": "2026-12-17T21:27:40+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "AG Hilgers anuncia nuevas protecciones de privacidad del consumidor y seguridad de la IA",
+    "summary_es": "AG Hilgers anuncia nuevas protecciones de privacidad del consumidor y seguridad de la IA KLKN"
+  },
+  {
+    "id": "888be12876f5",
+    "title": "Australia to legislate 6 AI safety duties in 2027, Albanese tells AI chiefs",
+    "summary": "Australia to legislate 6 AI safety duties in 2027, Albanese tells AI chiefs PPC Land",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcENsOUUxWTlYSlZrSDdZdzFTR21RZlhEYy13NHN2a2FlMUFJNElsU00xSE5kWWtLSndtcGo1N1hKODVjNWp3SjBhTnNnS1lqVGRjQ1F3c3V4NzMyblZhUXpFdnUwTVNjc0ZVNS1KUTJlaHdLX1laY05YZUl1RGlGSzBaUzFVX3JqeXV6ZlBIM0dFM2ZCbENv?oc=5",
+    "source": "PPC Land",
+    "language": "en",
+    "published": "2026-12-17T21:15:41+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "Australia legislará seis deberes de seguridad de la IA en 2027, dice Albanese a los jefes de IA",
+    "summary_es": "Australia legislará seis deberes de seguridad de la IA en 2027, dice Albanese a los jefes de IA PPC Land"
+  },
+  {
+    "id": "ebc9df783132",
+    "title": "Demand for AI governance training boomed in 2026",
+    "summary": "Demand for AI governance training boomed in 2026 CIO Dive",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOXzFJbkdoVTNXY2VzdzNodXNZVElONTJ6Y3JHcUltb2hrZEhMTjgyNFp0aDdxQklBcThWeFhienNld1IydDV3ZEhMX3gzZDI4bXdUT0hESUJFeWFBeEcwYjdGTEdJVkZHaFlmTGJjend6Z21aaWNMRWlRWlJrd3liTXFCbl9GcUNWc1E?oc=5",
+    "source": "CIO Dive",
+    "language": "en",
+    "published": "2026-12-17T21:11:03+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "La demanda de formación en gobernanza de la IA se disparó en 2026",
+    "summary_es": "La demanda de formación en gobernanza de IA se disparó en 2026 CIO Dive"
+  },
+  {
+    "id": "bd6a6fba7f3b",
+    "title": "Sherrill and legislative leaders advance New Jersey AI safety framework",
+    "summary": "Sherrill and legislative leaders advance New Jersey AI safety framework ROI-NJ",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44Y0w5UFVwa3hMOGhZb05TY2lsUS1NMEprakpQZlMzNmFnOEhodU5va3V2RmtETVZUVXdDSVhaYmZpUThkN3dxN19zLWpuelMzY1R5eFpnNmNoSmhRaUNtTzRzODhLLUFma2xCODl5NFRuN3NpUjYxSUsxWFNvazA?oc=5",
+    "source": "ROI-NJ",
+    "language": "en",
+    "published": "2026-12-17T20:45:59+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "Sherrill y los líderes legislativos avanzan en el marco de seguridad de la IA de Nueva Jersey",
+    "summary_es": "Sherrill y los líderes legislativos avanzan en el marco de seguridad de la IA de Nueva Jersey ROI-NJ"
+  },
+  {
+    "id": "06ed49c3d43c",
+    "title": "Microsoft AI chief urges officials and industry leaders to slow AI development",
+    "summary": "Microsoft AI chief urges officials and industry leaders to slow AI development Superpower Daily",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZHhwaUlOT3VsOWQwWFc4Znd5V3VVWENLVXlLMEJMYzR2enNaVEhkeEMwRjNEQmlVa3M4amhLU2NhUjdKczNVQ25GcVY5aFBETXlFR3gtZ2ozM2pGMDBCVU5OQXRmTVdWNS1nYXE3MXd3RXFoQ2FZM0lmWV93Y3hJblNMb2ItUnFyVlNTY1hWanRkbXRkbWI0R1ZJdGdwOEdpOGRGQVF6VFlXMHhaSHlQMS1B?oc=5",
+    "source": "Superpower Daily",
+    "language": "en",
+    "published": "2026-12-17T19:58:00+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-18",
+    "title_es": "El jefe de IA de Microsoft insta a los funcionarios y líderes de la industria a frenar el desarrollo de la IA",
+    "summary_es": "El jefe de IA de Microsoft insta a los funcionarios y líderes de la industria a frenar el desarrollo de la IA Superpower Daily"
+  },
+  {
+    "id": "03eee006d4d1",
+    "title": "Sherrill, legislative leaders unveil sweeping AI safety framework",
+    "summary": "Sherrill, legislative leaders unveil sweeping AI safety framework New Jersey Globe",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGV0WWhfcjdKam9nMFhTWXI1emRtWHpKY21JQ0FEOGNoS25WZ1FCSmZpd3dRSDFhUEFRZmJzalBoenpDRGZTbUtZd01naDBWajVwc3ZPcmJ0OEtScGdRTWs5NDFIc0VmNkdWcVczRnE3a1NwTmVRY290dmU3VF82bVJpTHNLTmphaXFMblVnU3JSV0xGSXBoQVMzLTZzT0E4U01v?oc=5",
+    "source": "New Jersey Globe",
+    "language": "en",
+    "published": "2026-12-17T19:37:53+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "Sherrill y los líderes legislativos revelan un amplio marco de seguridad de la IA",
+    "summary_es": "Sherrill y líderes legislativos revelan amplio marco de seguridad para la IA New Jersey Globe"
+  },
+  {
+    "id": "c0da85cb2eb1",
+    "title": "Foundation Source Appoints Jayant Sonsurkar as CISO to Lead AI Governance and Cybersecurity",
+    "summary": "Foundation Source Appoints Jayant Sonsurkar as CISO to Lead AI Governance and Cybersecurity FF News",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWUlMMDktVHpUT0NoLURjN0xOeHZFUVR5Z044eVI3Zl9RdzdDUXgyV2x6Ullxd2xfdkxCX0xQeDJZOWFENDFpT3FRWmh1amJnc1RDUWI0Y2pUa1UyWTg3OTg4QndhWTZHNGVkSlRBaWRnblMwUEYxV01qajZaV0dPaUVYUnhfZ0loRVlaSFFRNnRsY2V5RWZoRzk3UDltTktITzVUdkpQS19yZGlw?oc=5",
+    "source": "FF News",
+    "language": "en",
+    "published": "2026-12-17T19:26:40+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "Foundation Source nombra a Jayant Sonsurkar como CISO para liderar la gobernanza de la IA y la ciberseguridad",
+    "summary_es": "Foundation Source nombra a Jayant Sonsurkar como CISO para liderar la gobernanza de la IA y la ciberseguridad FF News"
+  },
+  {
+    "id": "335edbb15c75",
+    "title": "Microsoft AI Head Says Humans Are Frogs Boiling in Water",
+    "summary": "Microsoft AI Head Says Humans Are Frogs Boiling in Water Futurism",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNXBQX3A2a0w1aHI2cERGS3kxWFd6OHFHWUkwMTRKZ210X3BkVFlwN1ZJbGdESllEcERZLXZZN1hLaWFoMnQ1Q0tTMnpBYnUtRzFaamdDRk54enlhY1lEQng2VWV4b3NwcS0tQ0pKX1BoTlhGdmJvYmpKSkh3WkVXSE9QM2FaSGc3RVR6RXc1WjJBLVQyajd5bHZ3TkZHT1VZMExF?oc=5",
+    "source": "Futurism",
+    "language": "en",
+    "published": "2026-12-17T19:14:04+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-18",
+    "title_es": "El jefe de inteligencia artificial de Microsoft dice que los humanos son ranas hirviendo en agua",
+    "summary_es": "El jefe de inteligencia artificial de Microsoft dice que los humanos son ranas hirviendo en el agua Futurismo"
+  },
+  {
+    "id": "5e3ff3851333",
+    "title": "EC-Council​ launches industry's first hands-on AI audit certification as White House Accord backs independent AI audits",
+    "summary": "EC-Council​ launches industry's first hands-on AI audit certification as White House Accord backs independent AI audits USA Today",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYWk3akRVNWdtdy1ncm5hRTlDZFYtU3dtUXZZemRSVTQtOW1Wa1B4VjJVWFp0V0hLcDhnOTVTTEVHNWpKUURsZlFZM3NwNUxKOGYwNEVYQ1VPZnRQZnZmejEzeWpBUTlZclBrVUp1OE5aQmF5dnJZS3lxeWtBaHFGdXpQb2gtUGd1S1lfczhuaTdrNHU4eVRhcEZpODk0c1FDeHgxVmE5ZlQ3MGFQclJQVEVtOTJSbnRzRjdLNV9Hc1gxRWtaRW91a2hTZkQ2d3dhRG1ZNi1UN2NlZFVSd2tSMW16LWFoT2FGRVJsVGUzeG9YUXVlSGY0QklOczdwWUN4?oc=5",
+    "source": "USA Today",
+    "language": "en",
+    "published": "2026-12-17T18:54:04+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "El Consejo CE lanza la primera certificación de auditoría de IA práctica de la industria mientras el Acuerdo de la Casa Blanca respalda las auditorías de IA independientes",
+    "summary_es": "El Consejo CE lanza la primera certificación de auditoría de IA práctica de la industria mientras el Acuerdo de la Casa Blanca respalda las auditorías de IA independientes USA Today"
+  },
+  {
+    "id": "42ccc121c467",
+    "title": "AI agents learned to build bureaucracy faster than they could get work done",
+    "summary": "AI agents learned to build bureaucracy faster than they could get work done NEWS.am TECH",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5EQS1SN25aM3hNX3hXNURaWENxWEFPR2hDenNrTGgxdlkxcE1xbi1BTjVTOGdrSmtuU0M4eU5rTUxGWmZrY2FIaA?oc=5",
+    "source": "NEWS.am TECH",
+    "language": "en",
+    "published": "2026-12-17T18:30:00+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-18",
+    "title_es": "Los agentes de IA aprendieron a crear burocracia más rápido de lo que podían realizar el trabajo",
+    "summary_es": "Los agentes de IA aprendieron a crear burocracia más rápido de lo que podían realizar el trabajo NEWS.am TECH"
+  },
+  {
+    "id": "4b700172dd78",
+    "title": "The EU AI Act: Transparency Requirements for Companies Using AI",
+    "summary": "The EU AI Act: Transparency Requirements for Companies Using AI The National Law Review",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeXBWM2pxUW9Uck53eE50c0ZWRmxkSVdDdHBGNFNYd0tOc3c1LUNFNWxjYU5NUDlNYlpRWDJaOTV6RTNVcmFEWHBxYnpiNmhVS0c0cGlsX1R5VW5kbE1DdGhGUm1zR0pWejNWZVhNNjdoRHJmOE9zNHBsLTJWUlltaHVGckNVdDVGODZ4ZzJTQU3SAZYBQVVfeXFMTmNLX29tRWNCd3RHbUNlZGxEUG9kOHpzYkdCQ2MtZmF5cklNX2tRU2lMbmp0U3FicklOcldmWW5VY0ZQNTUxZ2Y5eXdFV2JNT3VIVEd2R1ltX293eWFjcWRHMnZpSlVET0p2SXc0QTl2RmdxOWpJMUE1SXpBNXN3MW40N1pmX2NLbFJTQnRoN2M1dWtBamp3?oc=5",
+    "source": "The National Law Review",
+    "language": "en",
+    "published": "2026-12-17T18:12:29+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "La Ley de IA de la UE: requisitos de transparencia para las empresas que utilizan IA",
+    "summary_es": "La Ley de IA de la UE: requisitos de transparencia para las empresas que utilizan IA The National Law Review"
+  },
+  {
+    "id": "1d848a4719bc",
+    "title": "Xi dice que China y Francia deben abordar conjuntamente retos globales como gobernanza de la IA, seguridad energética y cambio climático",
+    "summary": "Xi dice que China y Francia deben abordar conjuntamente retos globales como gobernanza de la IA, seguridad energética y cambio climático confirmado.net",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSVJGYXVTZk9sLXdaRnpQQVVudmU2MjNVdGxVcnhnbWdZR2xWWWZlUFZVX3NvTnJFUlV4SU5NNWZ1ZWYwNWtkLWYwMnhNQXlKNlNZcjBTb1hBWjdXZTJ6RzVmcEQwV0tBUHRyMnYzSUFpay1UX3hBMVdkWkE3Y2Y4ZmtWeFB6NG1sbTJLZTVyZDJjd2JIN1VhMTBlZVAyOTI0MnJCLU1velpKMXZlTklITEU2TlA4NzZFaFdlcVYzZGtEdUI1UDJiVjY2XzhHYkM2TUtReWVaUXRtUHBfbFhFTnFZTzJYM1dhWHRHSF8wNnA?oc=5",
+    "source": "confirmado.net",
+    "language": "es",
+    "published": "2026-12-17T16:31:28+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "Xi dice que China y Francia deben abordar conjuntamente retos globales como gobernanza de la IA, seguridad energética y cambio climático",
+    "summary_es": "Xi dice que China y Francia deben abordar conjuntamente retos globales como gobernanza de la IA, seguridad energética y cambio climático confirmado.net"
+  },
+  {
+    "id": "39d7079eea75",
+    "title": "The G20 Summit - a chance to focus on international AI safety thrown away by Trump 2.0's dogma",
+    "summary": "The G20 Summit - a chance to focus on international AI safety thrown away by Trump 2.0's dogma diginomica",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQnY3MHZndFk4cVhRSlJ5dGRaRmJneWlfemJKZWNSQ21oUUxiUEJyUWcxU0Vpa3pZX0FnZ2FfWFN6MXg0UkVtaDNmbFN5aEp3bEM0cVBBWktvWkdFOEFkYllZb2dWN2UtR3hBQUhLWnZ2VTRCd09zaVBaNFpRQVo4MnhKYVMydWx3TDRNSF94ZkNGcnplcFB6aWRqNUNoNzg?oc=5",
+    "source": "diginomica",
+    "language": "en",
+    "published": "2026-12-17T11:35:47+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "La Cumbre del G20: una oportunidad para centrarse en la seguridad internacional de la IA desperdiciada por el dogma de Trump 2.0",
+    "summary_es": "La Cumbre del G20: una oportunidad para centrarse en la seguridad internacional de la IA desperdiciada por el dogma diginomica de Trump 2.0"
+  },
+  {
+    "id": "53aaf707a2fc",
+    "title": "Cerrando la brecha en la gobernanza de la IA",
+    "summary": "Cerrando la brecha en la gobernanza de la IA infoPLC.net",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUU1uc3RrWEFkV1loOG9ORXc1ZF9pY2paeWFEd0V0dU1GUG1IbHNyS2pLVDVXdVR3VURVUTRPV1NYaEZmSjlJTjUwUXZJV3RaLVdJV3FaNWRYUkdVMEZ6WjVSZ002SXdoYTNaaGVSc19URnVZWVRON24zSTF5Nk1nbFVlRjE?oc=5",
+    "source": "infoPLC.net",
+    "language": "es",
+    "published": "2026-12-17T11:32:04+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "Cerrando la brecha en la gobernanza de la IA",
+    "summary_es": "Cerrando la brecha en la gobernanza de la IA infoPLC.net"
+  },
+  {
+    "id": "c04c15996198",
+    "title": "Geoffrey Hinton AI Cyberattack Warning Raises Banking Security Concerns",
+    "summary": "Geoffrey Hinton AI Cyberattack Warning Raises Banking Security Concerns Electronics Media",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZGQyWVp4THY4MF9Iem5KTWpTZWp5ZURyN0RpdEVZZDZabXpCdDdJdFUxZk53UTdOTXp5Q1R1RUdoQkZLdzM1c2RCd2dWNFIzNGJ3V283ajd1bl9oYURNVFpxcmFoZFJwaUZWdlhZb09WMTVDaU40Um1ob1BqeUZaTlBvblRIWndsWGJRYw?oc=5",
+    "source": "Electronics Media",
+    "language": "en",
+    "published": "2026-12-17T07:33:17+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Geoffrey Hinton",
+      "Hinton & Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-18",
+    "title_es": "La advertencia de ciberataque de Geoffrey Hinton AI plantea preocupaciones sobre la seguridad bancaria",
+    "summary_es": "La advertencia de ciberataque de Geoffrey Hinton AI plantea preocupaciones sobre la seguridad bancaria Electrónica Medios"
+  },
+  {
+    "id": "42f51d9de00a",
+    "title": "Did a PhD Student Solve JEPA? Claim vs Verified (Dec 2026)",
+    "summary": "Did a PhD Student Solve JEPA? Claim vs Verified (Dec 2026) explainx.ai",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUmFBci1meWpUWlQ1V2EtMnRVd3UtOFRrUzk4b1VIcmFzNUs4NHBXZ2RhUEJTandpbml4NW1wWjB5dmVBUWFuNmhmYTFuQXZTZUppR2xYbnY4YTBBeUx2WWJLWk52RDdhWm9xZHNnanJubTBhU0FvMl9jMUlfQUJ0U2Z0Umw1XzVNdWN6UmQ4ZWpZdDVOSzZSdS00bGs5cFhU?oc=5",
+    "source": "explainx.ai",
+    "language": "en",
+    "published": "2026-12-17T00:00:00+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-18",
+    "title_es": "¿Un estudiante de doctorado resolvió JEPA? Reclamo vs Verificado (diciembre de 2026)",
+    "summary_es": "¿Un estudiante de doctorado resolvió JEPA? Reclamo vs Verificado (diciembre de 2026) explicax.ai"
+  },
+  {
+    "id": "f72160d56e74",
+    "title": "AI Video Through the Lens of Fei-Fei Li’s Atlas: Learning 3D Space from 2D Video, Sumeru AI Closes the Loop with 3DGS Digital Humans",
+    "summary": "AI Video Through the Lens of Fei-Fei Li’s Atlas: Learning 3D Space from 2D Video, Sumeru AI Closes the Loop with 3DGS Digital Humans GameDev.net",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVms2QWVWS1JfaklmVG9wLVFlLVNEX3psN1BUQ1RhaFNHUy1yZU5pQXlpLWRONUVLUUhfLWtyTV9xYU54Nmk5OVRNOU5QamQtclI2QURCUVJUZXg1SXhSNXBrcTRrT2tzZUFfUkV6dzMydzZfTE5kcC16cWNmS1hJSkowTndzWjJwck45QXQ1NEVaV1lhOFE?oc=5",
+    "source": "GameDev.net",
+    "language": "en",
+    "published": "2026-12-15T14:24:34+00:00",
+    "feed_name": "Fei-Fei Li (English)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-18",
+    "title_es": "Vídeo de IA a través de la lente del Atlas de Fei-Fei Li: aprendiendo el espacio 3D a partir de vídeo 2D, Sumeru AI cierra el círculo con los humanos digitales 3DGS",
+    "summary_es": "Video de IA a través de la lente del Atlas de Fei-Fei Li: aprendiendo el espacio 3D a partir de video 2D, Sumeru AI cierra el círculo con humanos digitales 3DGS GameDev.net"
+  },
+  {
     "id": "4e6b75b49b86",
     "title": "GPT-6.3 Astra can reconstruct destroyed documents and identify hidden information from audio and video",
     "summary": "GPT-6.3 Astra can reconstruct destroyed documents and identify hidden information from audio and video NEWS.am TECH",
