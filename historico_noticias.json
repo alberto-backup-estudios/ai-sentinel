@@ -1,5 +1,354 @@
 [
   {
+    "id": "603ebe4bfa2e",
+    "title": "Fields Medalist's AI safety institute lands US$50M grant",
+    "summary": "Fields Medalist's AI safety institute lands US$50M grant Dealroom",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXZLMEloSXphdnlTUy1rekFjemozSlB0eThTeGtKTmltMlBIZy1aY1JHbEYxNmJ4d1NBdWZPeDV4TWpYMEtKdnNfV09rVm51UlJXMS1YeERINjh3NW95bmNoV0ZlamwyS096R215X0pkMWJXSi1odEJpX2tDYm02U1YtM2tGUDBBaENVWGF5OVZyOFEt?oc=5",
+    "source": "Dealroom",
+    "language": "en",
+    "published": "2026-12-18T21:35:18+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "El instituto de seguridad de IA de Fields Medalist obtiene una subvención de 50 millones de dólares",
+    "summary_es": "El instituto de seguridad de IA de Fields Medalist obtiene una subvención de 50 millones de dólares"
+  },
+  {
+    "id": "19af4f970878",
+    "title": "China’s Vision Amid Divided Global AI Governance - United Nations Sustainable Development Group",
+    "summary": "China’s Vision Amid Divided Global AI Governance United Nations Sustainable Development Group",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWXRKbG4wclJmWDNORDM3RlVSQ3dhVWxpTmpyUHdJRG5YY0dtT19rR2pVUl9aWUxOWEQ2M0hnRzJBQjlOZ0Ryc1BKNnRrU2VnRzRXTEdhT1ExWEczeVJaZFB0c1l3RzJDMHlydGVLUWF5Wmk1MmZ5Z0ZUM2hlTjdCZE9ySl9pa2NHRkhYemdpYUhPRDBMaTI0?oc=5",
+    "source": "AI Governance & Policy (Global)",
+    "language": "en",
+    "published": "2026-12-18T21:23:34+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "La visión de China en medio de una gobernanza mundial dividida de la IA - Grupo de las Naciones Unidas para el Desarrollo Sostenible",
+    "summary_es": "La visión de China en medio de una gobernanza mundial dividida de la IA Grupo de las Naciones Unidas para el Desarrollo Sostenible"
+  },
+  {
+    "id": "dd12a093882b",
+    "title": "Control evals are pretty cursed",
+    "summary": "This post was written in my own time and does not necessarily reflect the views of my employer. It's not intended as a critique of the control methodology used as a conservative way to improve control protocols. It's mostly a bid to be clear about how weak the evidence is for justifying safety. System cards from all major labs test monitors agai...",
+    "link": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed",
+    "source": "Alignment Forum (Técnico)",
+    "language": "en",
+    "published": "2026-12-18T20:33:14+00:00",
+    "feed_name": "Alignment Forum (Técnico)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "Las evaluaciones de control están bastante malditas.",
+    "summary_es": "Esta publicación fue escrita en mi propio tiempo y no refleja necesariamente las opiniones de mi empleador. No pretende ser una crítica de la metodología de control utilizada como forma conservadora de mejorar los protocolos de control. Es principalmente un intento de dejar claro cuán débil es la evidencia para justificar la seguridad. Las tarjetas de sistema de los principales laboratorios prueban de nuevo los monitores..."
+  },
+  {
+    "id": "24728989f678",
+    "title": "Microsoft and Amazon join White House AI safety accord",
+    "summary": "Microsoft and Amazon join White House AI safety accord Buttondown",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRThwNk10RkZXcnVLZXd5RGhHRTdpVE5ZSGFzTG5JU3YwMmk4QUYzbEhHMGVKLTRhVE1FbDdxR1N4WUNqRzlFRGJVV05EazUxRzltYTlRckxhdEtyUGhkYXFscnYzYXR0ekVCNU1WQTNZc00yMXdINFh6bWdPbHhwQ21HZnNsRjB2MHNZVVZZUmVUdw?oc=5",
+    "source": "Buttondown",
+    "language": "en",
+    "published": "2026-12-18T20:14:44+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "Microsoft y Amazon se unen al acuerdo de seguridad de la IA de la Casa Blanca",
+    "summary_es": "Microsoft y Amazon se unen al acuerdo de seguridad de IA de la Casa Blanca"
+  },
+  {
+    "id": "6f2ff365d5a9",
+    "title": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
+    "summary": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability StateScoop",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVXNKNy1RRWtReldZczdXRHJUZkxSU2dCdmwyN3dtSWtkOEhFWXBaRlhWa1VMN3kwa2pzdkQwc3VuSk4zNTdTTlFWUERQTUlhUU9hcHYtcnREWS03YmUzMzBFQmNNY1E3Z28zT3VoSlVMOWNvM3E2eVlsSGttZThDU0tSN1RJaGZ5QnlETFVGM1FFd3JfeEZIcFYwdGFjb21ZMkhmUjQtaGEzWDRGT1QwdjJTYjloTnJCbU9fVg?oc=5",
+    "source": "StateScoop",
+    "language": "en",
+    "published": "2026-12-18T19:28:19+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "El gobernador de Nueva Jersey presenta un marco de seguridad de la IA centrado en los cierres de emergencia y la responsabilidad",
+    "summary_es": "El gobernador de Nueva Jersey presenta un marco de seguridad de la IA centrado en los cierres de emergencia y la rendición de cuentas StateScoop"
+  },
+  {
+    "id": "0e938fa33209",
+    "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions",
+    "summary": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions El Paso Times",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOc3F4MHZPamVjUGh5TTVvRXAzZDhxTmhYSjZrWXhOSlh6SUVhYWNyektYNkM4V2pjbVJ0OTdtaS1acy1UQTR6d0NkU0FiUDFkV01pa2lJdE10Tk1kWFZ6TUVWclJXSkd6WC1abE9INUhNSTFZUjlYb0EtWG1HRHRzN0FHZ3V0U19pS2xoZVJQZmVSVmVtSUp5MmpEMFpVZXNHdnNhaDRwc01xZklkc0hpOTNsM2Y3dUZzQXc2d3ZLd1M1Y09zX1dKZXp5MEttTUlIbHZBTjFzZ1kzcWxfQ3hpLW1aSmFnOFN3cU8zSjItRQ?oc=5",
+    "source": "El Paso Times",
+    "language": "en",
+    "published": "2026-12-18T19:08:23+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "La Alianza Mundial de IA en Enfermería avanza en la representación de la enfermería en los debates sobre la gobernanza de la IA en las Naciones Unidas",
+    "summary_es": "La Alianza Mundial de Enfermería y IA avanza en la representación de la enfermería en los debates sobre la gobernanza de la IA en las Naciones Unidas El Paso Times"
+  },
+  {
+    "id": "ca2304c95f1f",
+    "title": "AI governance: NOL8’s CEO says coverage ‘breaks first’ as rules grow",
+    "summary": "AI governance: NOL8’s CEO says coverage ‘breaks first’ as rules grow The Next Web",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVRFWGo2T2VIbjdTek4yUEJOOEc1eXBoVThBYWhPTmFpMnYyejNkbThodjB3OVBvc0Rvd2Q3dy1TQVgxSlh5X0pEWGtpbkNYQlJzaW10dlRLamV1VjgyR2tvMlAzTW8xSTJ6eF9ESzVzWjYyM3pjYnlNczlNM0dKZG5neWY2aFE?oc=5",
+    "source": "The Next Web",
+    "language": "en",
+    "published": "2026-12-18T18:00:34+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "Gobernanza de la IA: el director ejecutivo de NOL8 dice que la cobertura \"se rompe primero\" a medida que crecen las reglas",
+    "summary_es": "Gobernanza de la IA: el director ejecutivo de NOL8 dice que la cobertura \"se rompe primero\" a medida que crecen las reglas The Next Web"
+  },
+  {
+    "id": "ddb2c2b7a09f",
+    "title": "Senate Appropriators Press for Increased AI Safety Funding",
+    "summary": "Senate Appropriators Press for Increased AI Safety Funding Legis1",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yN2IyX0NrS2NPcC13V3lDVjJYV1RUSWJOcEc5ZHp5eGFvRVVsZzlOaWtYc0RHQy1FbVZrOVgzYkpDSkxXM0JRT3RHc3FuQm9qX1F2YTQ0dVlEVTBSUHFDWTVRbk4xbWQtV3RPLXNTanJ4b1JwbUZrVUp3?oc=5",
+    "source": "Legis1",
+    "language": "en",
+    "published": "2026-12-18T17:12:08+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "Los encargados del presupuesto del Senado presionan para que se aumente la financiación para la seguridad de la IA",
+    "summary_es": "Los encargados del presupuesto del Senado presionan para aumentar la financiación de la seguridad de la IA Legis1"
+  },
+  {
+    "id": "314103a3e76d",
+    "title": "Microsoft's AI Chief Says You'll Live Like a Millionaire in a Decade. But First, Inequality Is 'Gonna Get Worse'",
+    "summary": "Microsoft's AI Chief Says You'll Live Like a Millionaire in a Decade. But First, Inequality Is 'Gonna Get Worse' Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNanQzV3ZhU2hsU1lBb0txVWhpQ3ZsNmhyaXp0M1BzLXE1Z3RTaERzVWV3cmxTV3otTTFJc1NVakpuZkFiT3dYaUFObk5kQVF5c3dvOUdhSTZSUnVMb0RnT3ZGLVU0dDlzeVIwVmRLM19WREpBd2tZeThVdHg3SEd0dXB1M0NBdUdmb2VhQ2paNlVXNmZyRDdya3ZSVWNvUzNhZHZJaGtiWm1wMkIyMmZUdjNJUnhBdW9KdGNQOWpjMGJaSHdSZHJ6a1pzaS0wdHM5ejBqZHhidjBLMmNKM0dwOWdKTXNtbWxKWU5fUDIyd0I?oc=5",
+    "source": "Benzinga",
+    "language": "en",
+    "published": "2026-12-18T17:00:05+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-18",
+    "title_es": "El jefe de inteligencia artificial de Microsoft dice que vivirás como un millonario en una década. Pero primero, la desigualdad \"va a empeorar\"",
+    "summary_es": "El jefe de inteligencia artificial de Microsoft dice que vivirás como un millonario en una década. Pero primero, la desigualdad \"va a empeorar\" Benzinga"
+  },
+  {
+    "id": "e0b517e9470f",
+    "title": "Arcfra Releases Neutree 1.3 to Advance Enterprise AI Governance, Inference Performance and Availability",
+    "summary": "Arcfra Releases Neutree 1.3 to Advance Enterprise AI Governance, Inference Performance and Availability StorageNewsletter",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTDlfUDYzdEFzdy1iNEhfamc4azFfU1R5UnNyamlpTlhQMk9tY3Y5V19rUnFqYkgyQ3RtSWwySDdaOF9PR3BFNEVaTzhMV0JWVzBqNzNJNU94a212VElOQkw4SFpKai1ob2xYbHJ1MUlDYl81b3FDMHRpNExBbkJWajFiNlFDclZXZTdIeEljSWJxU1NQSHN4ai1XRmc4NGM3Y1M1Y3RMU0o1SFBLVEM4R254Wk9tbWRTWTNOY2VMdGlZR1cySTZoTUNwRE5YdHJPR3NYeDRZUnZBaTNwZU53cHJn?oc=5",
+    "source": "StorageNewsletter",
+    "language": "en",
+    "published": "2026-12-18T16:42:09+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "Arcfra lanza Neutree 1.3 para mejorar la gobernanza, el rendimiento de inferencia y la disponibilidad de la IA empresarial",
+    "summary_es": "Arcfra lanza Neutree 1.3 para mejorar la gobernanza, el rendimiento de inferencia y la disponibilidad de la IA empresarial"
+  },
+  {
+    "id": "cb9219fb5acf",
+    "title": "North Shore meetup Nerds Like Me centers AI safety",
+    "summary": "North Shore meetup Nerds Like Me centers AI safety The Record North Shore",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc0dmLVVlYmhBV0JNNjk1Qm9WR1lTTjNXSVQ1a3pzWWpGc2RDQzFONjFfV1lQNy1MVGxNMGNkRFEyZDBIN1FzT0tZYUlEeTJETGpNaUhIOEZrcDM5bWZ2Wm1QM0pwUE9aLXRvLUFxaW4zYWVJTlhKY01hdEFONzRHNzhjUGF2YjhzUkwxbFVQRGdQTmQ2UmVReXhXZ2xudWs?oc=5",
+    "source": "The Record North Shore",
+    "language": "en",
+    "published": "2026-12-18T16:26:16+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "La reunión de North Shore Nerds Like Me centra la seguridad de la IA",
+    "summary_es": "Encuentro de North Shore Nerds Like Me centra la seguridad de la IA The Record North Shore"
+  },
+  {
+    "id": "392bbd881e72",
+    "title": "Repario Completes ISO/IEC 42001 Certification Spanning AI Governance and Information Security",
+    "summary": "Repario Completes ISO/IEC 42001 Certification Spanning AI Governance and Information Security azcentral.com and The Arizona Republic",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdEdKTktwSmVqZzFqSkg4M2E3WHRSNnd0bzk0T3JMQ0gwMl9QeWZhNGozV21HWEd3UGY0WFF0SW1VbEZuWG1NeG93eXpJSF9tYUt6d0pNMnBNajBUS1hMRHB0eDZsQnlUVmRUMzBNTkFGeVkwSGs2NmppdE03bm9LS2VfU1piUWFaUF9qb0tvcXZIRi1sSldZTlV4WlBYTTFlYmNKdm52UDNfUWZKTVIwRFhPcGIwUkVIVDFDV2UzdTREYkhmWjNwaHN5bHRaWkFXemo5STJ2eUpuSmNwYjBN?oc=5",
+    "source": "azcentral.com and The Arizona Republic",
+    "language": "en",
+    "published": "2026-12-18T15:47:55+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "Repario completa la certificación ISO/IEC 42001 que abarca la gobernanza de la IA y la seguridad de la información",
+    "summary_es": "Repario completa la certificación ISO/IEC 42001 que abarca la gobernanza de la IA y la seguridad de la información azcentral.com y The Arizona Republic"
+  },
+  {
+    "id": "e969089507db",
+    "title": "Attorney General Raoul Secures Major Privacy And Ai Safety Protections In Character.AI Bankruptcy Sale",
+    "summary": "Attorney General Raoul Secures Major Privacy And Ai Safety Protections In Character.AI Bankruptcy Sale RiverBender.com",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNDBRVjNZcHlGS2xCb3g4UDkydzA4SGc5N21Tdy1KMHlpcnlWUVZSVV9BNXBTRWlmMVNxRTF1eHdNZTRSVHZqdFhxdkhVSDVMUUMzekFXb1dtN3hUY2FudHdnREs0bDN5eEVmQXlVd0NQckludHNZTWVLX0RPNE9tTTlsMWNBZXJzSk9YRVl4cXhJVjRRY2VOUThnLU10N3gzMjdNWUVldTBiQ1l3QTkwOXc2Z3I2cTJlU3NJX0cyNVRfbHhkZjFMdDljMWhVWDFhbnpjRnlLYTdJdU94em1ER21FTHBhZlk?oc=5",
+    "source": "RiverBender.com",
+    "language": "en",
+    "published": "2026-12-18T15:35:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "El Fiscal General Raoul Garantiza Importantes Protecciones De Privacidad Y Seguridad De Ai En Carácter. Venta De Bancarrota De AI",
+    "summary_es": "El fiscal general Raoul garantiza importantes protecciones de privacidad y seguridad de IA en carácter. Venta por quiebra de AI RiverBender.com"
+  },
+  {
+    "id": "0d37ff4c73e1",
+    "title": "Microsoft AI CEO Says Humans Are 'Boiling the Frog' and Models Could Match Us by Autumn 2027",
+    "summary": "Microsoft AI CEO Says Humans Are 'Boiling the Frog' and Models Could Match Us by Autumn 2027 International Business Times UK",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaU44cVBMNUc2QlZKOXVHRXhpTGdyR3hDa2tPc3o0b1F1UDhYRHZJT2EweVVJRTZidzBONnRGOWc4XzVaS2gyMnAxMHZhLTdYOW1FcjZjbi1oUlBqZlcyVmVQTHNacGRBT2dNeU96V0pWQmx1aUszTlFObEt0N1R3c2FydVgtSDVnX3dIRU5B?oc=5",
+    "source": "International Business Times UK",
+    "language": "en",
+    "published": "2026-12-18T15:21:09+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-18",
+    "title_es": "El director ejecutivo de IA de Microsoft dice que los humanos están \"hirviendo la rana\" y que los modelos podrían igualarnos en el otoño de 2027",
+    "summary_es": "El CEO de Microsoft AI dice que los humanos están \"hirviendo la rana\" y que los modelos podrían igualarnos en el otoño de 2027 International Business Times UK"
+  },
+  {
+    "id": "010fa2e72f12",
+    "title": "Attorney General Hilgers Secures Major Privacy and AI Safety Protections in Character.AI Bankruptcy Sale",
+    "summary": "Attorney General Hilgers Secures Major Privacy and AI Safety Protections in Character.AI Bankruptcy Sale chadronradio.com",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMDNBV1Y0bkZLUXhsR0duZG9zaERfcE80SU4yZ2tyRDNBNG4wWUVpV0twRkpyN1k2MVN5bHl2Qnc1aUNOeWZtY3NlNFFIRjZuS3d5eTVJdmV0X3BZS3EyMnBxMVNlUmxOamJQWVNqYmdib2VIOUl0VGhrVUJLUTNnWC1vQk5CR0t3UjViM24xRG5kMGhWTFZVNHlPZzYtWndWcWFyY2tWRnBILXp4aG9JZnV3VHhKaDZNRC1idWhuVHRfWnlEYXJCbW53?oc=5",
+    "source": "chadronradio.com",
+    "language": "en",
+    "published": "2026-12-18T14:46:57+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "El Fiscal General Hilgers garantiza importantes protecciones de privacidad y seguridad de la IA en Character.AI Venta por quiebra",
+    "summary_es": "El Fiscal General Hilgers garantiza importantes protecciones de privacidad y seguridad de la IA en Character.AI Venta de Bancarrota chadronradio.com"
+  },
+  {
+    "id": "fd107ae6e491",
+    "title": "New IOSH President Prioritizes AI, Safety Through Design and Professional Competence",
+    "summary": "New IOSH President Prioritizes AI, Safety Through Design and Professional Competence Occupational Health & Safety",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV3JIWEJrZWh0VG1zb0hVY1VUTk1GTnk2eWljWjVQOTlNa3ZNUGdpZ051VkdCUjNKbGduUkp6dnFaTTFSbkZjUkZXVGhVcnNqMnNJbGhxc3JSWmFneW5pWkl4dkdxcEJ1UmJYZkd6YjZlT2h0UWlkWG1FejhXSEJaei1oVFRyZHowM2M2Z2dsNF9iakxERUcyWFZZZEtyWGdvd2h4MktvTnZfdFlMRU50Rlh1ZzZUUnN2S0pRZU9ibkR2MzI1NlBFdnNB?oc=5",
+    "source": "Occupational Health & Safety",
+    "language": "en",
+    "published": "2026-12-18T14:30:44+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "El nuevo presidente de IOSH prioriza la IA, la seguridad a través del diseño y la competencia profesional",
+    "summary_es": "El nuevo presidente de IOSH prioriza la IA, la seguridad a través del diseño y la competencia profesional Seguridad y salud ocupacional"
+  },
+  {
+    "id": "e0f8b631ade5",
+    "title": "SharePoint Permissions Reporting for AI Governance | Cavelo",
+    "summary": "SharePoint Permissions Reporting for AI Governance | Cavelo Security Boulevard",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONllXamRhSUtwNjNmQWt0SWJlN0hzLTZId01UQ184ZTV4UHVPTzMzS1ZVSVJmSDE2cEdjNG03NkthWVJNdnV4TjBzYjFocXd2Sk44LU9lNnFWYkF6N0NkQ0U1WGh1U2hyUEZTSHlBVjVMVGFYY2IyYWdJWkVjYUh2eFR2Zms5U2x5RW5jZ3ZoS2FQV1hFdmJSS0c5b2E?oc=5",
+    "source": "Security Boulevard",
+    "language": "en",
+    "published": "2026-12-18T14:04:10+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "Informes de permisos de SharePoint para la gobernanza de la IA | cavelo",
+    "summary_es": "Informes de permisos de SharePoint para la gobernanza de la IA | Bulevar de Seguridad Cavelo"
+  },
+  {
+    "id": "bfd1ca2538ee",
+    "title": "AI Governance: Why Regulatory Compliance isn’t Enough to Protect Your Enterprise",
+    "summary": "AI Governance: Why Regulatory Compliance isn’t Enough to Protect Your Enterprise Infosecurity Magazine",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1psSTJhblFCc0VGNmxyclFOaXpjRHh5TGQtR1lUUW5weFFKTjhPMUR1anhxZE53dzlqWXNCYTg1UkNVWEFYZjFxQkFrUHVacWRGRjhidEIyMnQ4aDJtclJjeGkwOGJtbUdheTJQZTdzRE1BM3NZUUp0ZXFNSzJqVlY2bw?oc=5",
+    "source": "Infosecurity Magazine",
+    "language": "en",
+    "published": "2026-12-18T13:00:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "Gobernanza de la IA: por qué el cumplimiento normativo no es suficiente para proteger su empresa",
+    "summary_es": "Gobernanza de la IA: por qué el cumplimiento normativo no es suficiente para proteger su empresa Revista Infosecurity"
+  },
+  {
+    "id": "ab84500a7008",
+    "title": "Chinese doctoral student claims to have 'completely solved' AI framework pioneered by Yann LeCun",
+    "summary": "Chinese doctoral student claims to have 'completely solved' AI framework pioneered by Yann LeCun VnExpress International",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdnhqRFhmTEpMcDhUaENmeHBzUVh2QW9QUlZOWUNuMXgzVlZsUGFLYjUtOU9LbXdMYmJwNFdhelBpRUhMUHduRDNkX1VxUlgyaVY5RW9YOTdmM3lCWDRPSnhab1o4YkJzTXhzbjFvcS16R09MSWJ5enlyRnloZWpWQ0syajVPbmRkN0dwN0V5VlVUQUJNdldoVjdRc3lHN3YwZUl5ZFcyS2h3Y1JlNDNHX3FnT1hvVlZSMFBOWV9ablNzT0dLdWtZM1dGdi1xTXBRYWRvMVp4dE41bW9KbUNjTFQycjZRVWJFYkhF?oc=5",
+    "source": "VnExpress International",
+    "language": "en",
+    "published": "2026-12-18T12:36:05+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-18",
+    "title_es": "Un estudiante de doctorado chino afirma haber \"completamente resuelto\" el marco de IA del que fue pionero Yann LeCun",
+    "summary_es": "Estudiante de doctorado chino afirma haber \"resuelto completamente\" el marco de IA iniciado por Yann LeCun VnExpress International"
+  },
+  {
     "id": "7d487dde7acc",
     "title": "The OG AI safety group siding with OpenAI",
     "summary": "The OG AI safety group siding with OpenAI Politico",
