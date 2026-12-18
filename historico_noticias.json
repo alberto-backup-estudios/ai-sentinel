@@ -1,5 +1,344 @@
 [
   {
+    "id": "7d487dde7acc",
+    "title": "The OG AI safety group siding with OpenAI",
+    "summary": "The OG AI safety group siding with OpenAI Politico",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUzZfOW1XTTV4R1EtN1FaZkFldjBFS013TkI1Tl9yYmloRUhtT0o3cWZFeDlmUndhZmNYQ2dSSGNXUzhBV2lxb3VnandkZnFpMFVDcWIyQ2pyU2NPVXkyV1hlYTVjc0NKd0d1aVc2RmE2dXlUMzJOTUt4MndzQWcybWRZSGxwSW53aFNDclp0MkdkTXc5aTJzaVo3dDNKRlIxLWxOUDA3VWpfYVJNSTIwdXMtaXNLZy0yM3c?oc=5",
+    "source": "Politico",
+    "language": "en",
+    "published": "2026-12-18T11:55:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "El grupo de seguridad OG AI se pone del lado de OpenAI",
+    "summary_es": "El grupo de seguridad OG AI se pone del lado de OpenAI Politico"
+  },
+  {
+    "id": "92d471f0191f",
+    "title": "\"Godfather Of AI\" Geoffrey Hinton Says There's \"A Good Chance That Major Banks Will Get Taken Down\" By AI Cyberattacks. Here Is How He's Protecting His Money - 24/7 Wall St.",
+    "summary": "\"Godfather Of AI\" Geoffrey Hinton Says There's \"A Good Chance That Major Banks Will Get Taken Down\" By AI Cyberattacks. Here Is How He's Protecting His Money 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxONnhJY18tWE1feUQ4SU5BM0tMWGFubmd3WXNUUXVuUmFyZElfd1pJZm5tYU1ZdHBWdURlT3hYOUxiQldEZmtmNzRrSWVMZ2tGWmpTMnRXdlduekZVVmZTT2dRakhXLTJmMzY5UlNZOC1MREVRTUIyLWFTd0RrTEVSX3d2S3l6TDU1V3UtUW5Ka2l4YVFDS2tlZm0wUjNQTUJzaS1mblRkTlhndGhVeVZTXzJWYzlFVms5TWpZLXVCWWlFYXFzamlTenNLT0FVdGRRenZrN0pyWEFBbDRkVFZ1bDF6SVBlY2pqU2xpTmFCMk9VWE1VajJpcXFqNFZfRkxXdWppWmZyVzZMUGhaQXFKZXViY2tadGVfX2RqbW5ScXF5WkxYenUtSQ?oc=5",
+    "source": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "language": "en",
+    "published": "2026-12-18T11:40:00+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Geoffrey Hinton",
+      "Hinton & Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-18",
+    "title_es": "El \"padrino de la IA\", Geoffrey Hinton, dice que hay \"buenas posibilidades de que los principales bancos sean derribados\" por ciberataques de IA. Así es como protege su dinero - 24/7 Wall St.",
+    "summary_es": "El \"padrino de la IA\", Geoffrey Hinton, dice que hay \"buenas posibilidades de que los principales bancos sean derribados\" por ciberataques de IA. Así es como protege su dinero las 24 horas del día, los 7 días de la semana Wall St."
+  },
+  {
+    "id": "b2e9aa2359f6",
+    "title": "Only 41% of enterprises have a formal AI governance framework – here’s how that could hamper transformation",
+    "summary": "Only 41% of enterprises have a formal AI governance framework – here’s how that could hamper transformation IT Pro",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNR1IxWkpfOXRWNjl4WVlJNlpGcnh6bG11YkZ2TWxVbDFQdFE3UjBjWTh6NmRUU2M4U3RDZ05rME9ReVB3MDNkR01ZM09FYjZhdTdhTWNZNUU4VzNWNTlpRGRTTEM5Tm1FWHAzd0VDOWlpR1BuRGw3anhCN1dLZVo0cGhXRVdkeHZmX1ZBWFNCR2k4MFNLa0N2VEZPeFVvUlZnTnFPb29CRXYwRmx4a2xoUkV4Sk0yX2FDLXgwbnBkcERWemR1OGlMRWx0UERkMEczejdncFVRanBNRTJkdG9ORl91QnBaeXNna2Z2dnMzeDN6LXFXd1ZYSUwxbjFObXJi?oc=5",
+    "source": "IT Pro",
+    "language": "en",
+    "published": "2026-12-18T11:15:22+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "Solo el 41% de las empresas tiene un marco formal de gobernanza de la IA: así es como eso podría obstaculizar la transformación",
+    "summary_es": "Solo el 41% de las empresas tiene un marco formal de gobernanza de la IA: así es como eso podría obstaculizar la transformación IT Pro"
+  },
+  {
+    "id": "7b0e6fa1531e",
+    "title": "AI cannot suffer: Microsoft AI CEO Mustafa Suleyman | He weighed in on Anthropic's model welfare team | Inshorts",
+    "summary": "AI cannot suffer: Microsoft AI CEO Mustafa Suleyman | He weighed in on Anthropic's model welfare team | Inshorts Inshorts",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLVJsZGZEQmhUUVFYS3JoMFdPSkJzbFRxa3RUY190ajQ2TU0ySV96YlZQQjd6WVgwaHdaQ0lSSGpndGxPcWx2OW1JZU53NjRsbW9NNWpGN0l4dFhUSUQ4SS1RMVNwYWJqUVNmRlpSdk81SDVPRlJWZ05GT2NMenRGYlNlX1R5NTVyT1dhbzVGWThkWG42VXo0OFZn0gGfAUFVX3lxTE1QODNHZmEyN1pxNjRxakl6ZWZ0dF8tYW9VQmhhbnFMaTBhSVlsR3RUbDVYeEpTbU5Qak9idFJFRE5qbHI0S2hJWUJQYnFMVjlwQVp5VzNnU0N0Z0hwS1k5UVI3a2xaanZ0ZnRQV0sxcmhRRnZLa2dFNHhaUTUtTzZwOWd2N0xaWjNXLU5VY0RnSGh5WDZZamVaZ1dmRThKQQ?oc=5",
+    "source": "Inshorts",
+    "language": "en",
+    "published": "2026-12-18T11:03:32+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-18",
+    "title_es": "La IA no puede sufrir: Mustafa Suleyman, director ejecutivo de IA de Microsoft | Opinó sobre el equipo de bienestar modelo de Anthropic | pantalones cortos",
+    "summary_es": "La IA no puede sufrir: Mustafa Suleyman, director ejecutivo de IA de Microsoft | Opinó sobre el equipo de bienestar modelo de Anthropic | Pantalones cortos"
+  },
+  {
+    "id": "5b4d5c8c73fc",
+    "title": "Strong AI governance could lower law firm premiums",
+    "summary": "Strong AI governance could lower law firm premiums Intelligent Insurer",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZGpHaDk1Sy1RUVNZOWVxUzhoM1FGVGRFbFpsV3VDMFVTbUVGamQwbTZRclJMYjFrVUZWcjZycUZSczlFRWllSnlwcFU3ZHYtN1hJTEtzdE9JaXVoLU5ZU2dzaFc3UFI5ZWtXaC1YZUNaT1ZSMTlSTEx5MWp6am9sXzVOeE53cWJneTF3WGN3?oc=5",
+    "source": "Intelligent Insurer",
+    "language": "en",
+    "published": "2026-12-18T10:37:25+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "Una gobernanza sólida de la IA podría reducir las primas de los despachos de abogados",
+    "summary_es": "Una gobernanza sólida de la IA podría reducir las primas de los despachos de abogados Insurer inteligente"
+  },
+  {
+    "id": "05f3939d5d28",
+    "title": "AI is learning to uncover personal secrets from everyday photos and videos—even about people who never use it",
+    "summary": "AI is learning to uncover personal secrets from everyday photos and videos—even about people who never use it NEWS.am TECH",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5BaDJ2RjhyVjVzOW1nNUloSFFhWTdDMGlGS0s1emItYk1KME9GS3k3Z1Uzb1dsWmp3QUJibElDWngyejRGQkR3Zw?oc=5",
+    "source": "NEWS.am TECH",
+    "language": "en",
+    "published": "2026-12-18T10:31:00+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-18",
+    "title_es": "La IA está aprendiendo a descubrir secretos personales a partir de fotografías y vídeos cotidianos, incluso de personas que nunca la utilizan",
+    "summary_es": "La IA está aprendiendo a descubrir secretos personales a partir de fotos y videos cotidianos, incluso de personas que nunca los usan NEWS.am TECH"
+  },
+  {
+    "id": "e746baebf457",
+    "title": "EU AI Act unpacked #35: Application in Northern Ireland – what global businesses need to know",
+    "summary": "EU AI Act unpacked #35: Application in Northern Ireland – what global businesses need to know Freshfields",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMEdmZTl1WXVmQ3pLZUN4SjFZMlkwSVhXNy0xNEtzTFJuNkdFOVpBaU1FVVBBaUlGUEJYd1ZBQ3V6ME9UcmNPUnVUYXhpQTVaODRVRnlPUldmYXVNRm96LUxEQ1VVcVdRenJxbWk5dkk5WXpUdGRsTWRJV1hVN3VrTjdvdFphRzBHQXV6bTkzQUZvaHZINkZ0Qm51WUlsOG9nZVNCcTVwaDE4ZmlFLVdCUDMyd2MtYVBnNTVyQXVtaG12T2E5bVRXc1k5NEpadGM0cE5xYjNXbUhJV3NORmhkMEdPYTZPM05mSEE?oc=5",
+    "source": "Freshfields",
+    "language": "en",
+    "published": "2026-12-18T10:22:20+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "Ley de IA de la UE #35: Aplicación en Irlanda del Norte: lo que las empresas globales necesitan saber",
+    "summary_es": "Ley de IA de la UE #35: Aplicación en Irlanda del Norte: lo que las empresas globales necesitan saber Freshfields"
+  },
+  {
+    "id": "016f7dbfaebf",
+    "title": "Gov. Sherrill unveils AI safety framework, partners with legislative leaders to develop safeguards for New Jersey residents",
+    "summary": "Gov. Sherrill unveils AI safety framework, partners with legislative leaders to develop safeguards for New Jersey residents WRNJ Radio",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUGdqYnRSVS1UVG5hUVpRS2pwLTBhSEhDbGJQRy1adnEyODd1RlhyUzRULVViSGxGbkhfOFhXN0l3emhaUEQtbGo3X3lMbVlMZ1RhVmxLM1NWNzlNaDVyVEZ6TG5pbGlNNE5qWE54UUtwVWltc2dWVGpudVRGem1XSVlWdmk5Y2JoTVZaOUlQX0NjNVFpTzU5MEg4YXdLWnZMaG9sRkZpZ2J5ZVBPYnRXTGhocWplSnNwcUE3UDF0bVhlVVl4bGNRUGZYV3d0R2E3cmZaRlR5cFFKSi1P?oc=5",
+    "source": "WRNJ Radio",
+    "language": "en",
+    "published": "2026-12-18T10:03:24+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "La gobernadora Sherrill presenta el marco de seguridad de la IA y se asocia con líderes legislativos para desarrollar salvaguardias para los residentes de Nueva Jersey",
+    "summary_es": "La gobernadora Sherrill presenta un marco de seguridad de IA y se asocia con líderes legislativos para desarrollar salvaguardias para los residentes de Nueva Jersey WRNJ Radio"
+  },
+  {
+    "id": "a9855dd565c7",
+    "title": "Waxell Launches Quantum-resistant AI Governance For Enterprise Agents",
+    "summary": "Waxell Launches Quantum-resistant AI Governance For Enterprise Agents Quantum Zeitgeist",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVh3cV9YbmdETUx1OGtOTHdfLUtSc2U5TDNFWFNxTWNXMURjNEFoYUowQmhzNU9BZnNoWXEzdXhjQVMzaXhtSEhuY1V2alF5U1VEZEhPT0l0Sm1tMUpXbldXVkEtWG9Od3V5VTliT0ZTMkliVDdPeDNZaDVRNVRvYXZZQTQzYzdfeGpB?oc=5",
+    "source": "Quantum Zeitgeist",
+    "language": "en",
+    "published": "2026-12-18T09:33:45+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "Waxell Launches Quantum-resistant AI Governance For Enterprise Agents",
+    "summary_es": "Waxell lanza gobernanza de IA resistente a los cuánticos para agentes empresariales Quantum Zeitgeist"
+  },
+  {
+    "id": "2badffb1d496",
+    "title": "Modulos named in the 2026 Gartner® Market Overview for AI Governance Platforms",
+    "summary": "Modulos named in the 2026 Gartner® Market Overview for AI Governance Platforms Democrat and Chronicle",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUxlOGFaOWw3c251Q09RMl9BVmFIMHZqWmVidGZtWk03eE5CS0w4amNSX1lNRkhEbXRDUFF1SkRQRU1zQUxXTkRkX25LclBEbzZxYWxfbUt5Rm1uLWZhUmtUQlFhSzkzUXVjNzFrUzBFaEx0Uno0RXN0QndkSFVLNHU4MWtGSFdGeXJkNnVzNkFFdEpFOUZIYkFobm5VZC1YNnZKZHQ2d2FxWjIzSnd4RkotYnJTYmVzMW1TV1hmcjlwNm5neG1kZFJFclY2X1JLSVVmTTIzcF9KQQ?oc=5",
+    "source": "Democrat and Chronicle",
+    "language": "en",
+    "published": "2026-12-18T09:14:02+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "Módulos nombrados en la descripción general del mercado de Gartner® 2026 para plataformas de gobernanza de IA",
+    "summary_es": "Módulos nombrados en la descripción general del mercado de Gartner® de 2026 para plataformas de gobernanza de IA democrat and Chronicle"
+  },
+  {
+    "id": "356e3dee8d07",
+    "title": "AI safety and new security standards: The challenges facing Europe’s tech leaders in 2027",
+    "summary": "AI safety and new security standards: The challenges facing Europe’s tech leaders in 2027 Fortune",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCS0V5Y2ZkTFVrd3c3Z2dTVC16b0VUREpBajJUY3dwcEw2ZmQzUDMtYkQ5bTRzOERGZlhpdEtfTTd3S09mNDAwaXF1dTJEU3NsUFlGMnJTZFdjVmY0TUZQd1lyTi1kTmd4YnhkRmdDSDI?oc=5",
+    "source": "Fortune",
+    "language": "en",
+    "published": "2026-12-18T09:00:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "Seguridad de la IA y nuevos estándares de seguridad: los desafíos que enfrentarán los líderes tecnológicos de Europa en 2027",
+    "summary_es": "Seguridad de la IA y nuevos estándares de seguridad: los desafíos que enfrentarán los líderes tecnológicos de Europa en 2027 Fortune"
+  },
+  {
+    "id": "80523bdd2980",
+    "title": "U.S. advocacy groups ask court to freeze development of advanced AI models",
+    "summary": "U.S. advocacy groups ask court to freeze development of advanced AI models NEWS.am TECH",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4ZTZ0UTlLOVc3cl9zRnB6RVBUU2ItSnJUWVJ1MFZQRVNMSlhuMUxpajQwYUxoXzZqcFRlNkRqeUtHWDVmTlBYbA?oc=5",
+    "source": "NEWS.am TECH",
+    "language": "en",
+    "published": "2026-12-18T08:30:00+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-18",
+    "title_es": "Grupos de defensa estadounidenses piden a los tribunales que congelen el desarrollo de modelos avanzados de IA",
+    "summary_es": "Grupos de defensa estadounidenses piden a la corte que congele el desarrollo de modelos avanzados de IA NEWS.am TECH"
+  },
+  {
+    "id": "f61ed724925a",
+    "title": "‘Machines cannot suffer’: Microsoft AI CEO dismisses claims of AI consciousness",
+    "summary": "‘Machines cannot suffer’: Microsoft AI CEO dismisses claims of AI consciousness Firstpost",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbEllTG5ob2NQOVBGd1VibEs1WTRFZGpYR1VoNzVUdlVUUVBFU01ORi1abGhpTVBXR2gzVDIyQXNLd0trakpPNnpWTGFhRUlGcDRDSk11Y2JOcmZKTjlYdTFXQXpTb0h1bTk2NHdxSlhCaEc5X3NyVVd5elJfWnFEWjYtWXQyb1FrQzExanlDNFRGdFROTVBYRjlUZGgxQXlSS0VUX0JKT1B5Y0NjSnFKNW5EbEYtZ1Y4ODJna2xR0gHDAUFVX3lxTE1renQxbHVPZGJ5YXRaeUlrOFlLRUZDWmlIVVFQbmJ4UVo4d3F2bEtlNG5sbDM0cG9hSTJpUU5EejNYRXJHbC1FVXV2UnNkcDNxc2FadTB0dWxIeVAzcXhNTk5Gb1FoT3U0QzZFLTlOS3FTeFNOQk5ocGU5Vkk4R1NPVmZlRlUzbjJBN0dRZ0NSTThZSGdaUGR6XzkyMTJKclNUczJ6MGR3QVp5TnFQLUV5bWhNZWZyRDJxZ054ZXdDN0E3UQ?oc=5",
+    "source": "Firstpost",
+    "language": "en",
+    "published": "2026-12-18T07:37:20+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-18",
+    "title_es": "“Las máquinas no pueden sufrir”: el director ejecutivo de IA de Microsoft rechaza las afirmaciones sobre la conciencia de la IA",
+    "summary_es": "“Las máquinas no pueden sufrir”: el CEO de Microsoft AI rechaza las afirmaciones sobre la conciencia de la IA Firstpost"
+  },
+  {
+    "id": "597db2d5bdbb",
+    "title": "Former Anthropic and OpenAI Researchers Allege Commercial Pressure Shaped AI Safety Decisions",
+    "summary": "Former Anthropic and OpenAI Researchers Allege Commercial Pressure Shaped AI Safety Decisions AI Insider",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPejJTZ2p3dVVrUEwzeGlIWWFDSzBORkd3c2t0cWhCVHhLaTJXVmhoT1J6V3M2Tm03R0Y1RlNoTHN3T3pVNGZnUWJuTzJaMHFqSTRGb3RPSGdKeHhnemMyQUVMTElkTjQ5dlhuX3hZX3lyUS10WFpSY29zZDdCLWdfVmxiRGJIUUtxbXBxTmZVMmJ5YWtpaUFGaEM2cmI3cE1UN0t0bmNUa0NkUGRqZW53eWFzMXJQVTVHV21XdjdMWm9iN3BLUzdEbkltYw?oc=5",
+    "source": "AI Insider",
+    "language": "en",
+    "published": "2026-12-18T07:20:42+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "Antiguos investigadores de Anthropic y OpenAI alegan que la presión comercial influyó en las decisiones de seguridad de la IA",
+    "summary_es": "Antiguos investigadores de Anthropic y OpenAI alegan que la presión comercial influyó en las decisiones de seguridad de la IA AI Insider"
+  },
+  {
+    "id": "1b723c221a25",
+    "title": "Geoffrey Hinton Warns of AI-Powered Banking Disruptions",
+    "summary": "Geoffrey Hinton Warns of AI-Powered Banking Disruptions varindia",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRUNINmgtbmNCOW5IVDFQa3A5eE1SN2NMMVRXZ1QtWE9mMWlPSU54bEdGdy1zWnNvRzlDUDRUZ0c3TTIxTTFVTlJOMTRGSFIzSkNIVlVETnRHLTdoZThNRkJFTFhwNDNTclotNWNGYmVQSHFCYWp3WnAzMjBqZjJGOFVTd1ptRHNmcU5RanJn?oc=5",
+    "source": "varindia",
+    "language": "en",
+    "published": "2026-12-18T06:43:53+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Geoffrey Hinton",
+      "Hinton & Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-18",
+    "title_es": "Geoffrey Hinton advierte sobre disrupciones bancarias impulsadas por la IA",
+    "summary_es": "Geoffrey Hinton advierte sobre las disrupciones bancarias impulsadas por la IA"
+  },
+  {
+    "id": "274e54d555a7",
+    "title": "What Is AI Governance and Why Does It Matter?",
+    "summary": "What Is AI Governance and Why Does It Matter? Nasscom",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON3FNN3VkZ1FuMjVSQl8tUnBEajZNQVBzbFFNZ0NqNjFEOUlCUzJHWFJ5cnNkZ2NPd2JiWmhCTGhhSHpyZm55eHM1U0RMR2wtSWc3dEtaSml2ckFHcnFfSlhobWNXS1VPM1Vsc3pmaU9EcDY5Wk56MHBXMHBMRVlpNEgtSmxySjNoR0x4SkhLVUREVnRqVkdr?oc=5",
+    "source": "Nasscom",
+    "language": "en",
+    "published": "2026-12-18T05:37:29+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "¿Qué es la gobernanza de la IA y por qué es importante?",
+    "summary_es": "¿Qué es la gobernanza de la IA y por qué es importante? nascom"
+  },
+  {
+    "id": "745a9b52a0d3",
+    "title": "2027 forecasts put AI governance & data control first",
+    "summary": "2027 forecasts put AI governance & data control first SecurityBrief Australia",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNEVwRUpuSldpT1hsYWxnSmVrMmt0NmF1MkFMRzF1cTJnYzFweGhELVg0a2oxT2lBUEROV0FhaW9DRFpJYWpnci05aW9NZDBSNGYwZGMxYlBiUEFGMkJxWkY2OHZYRzRMRGs5YXN0OG04cFU4MUgwTHhtdDgzV0tnUkQ0RTZKVE1XclRqTnctZw?oc=5",
+    "source": "SecurityBrief Australia",
+    "language": "en",
+    "published": "2026-12-18T04:48:37+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-18",
+    "title_es": "Las previsiones para 2027 sitúan la gobernanza de la IA y el control de datos en primer lugar",
+    "summary_es": "Las previsiones para 2027 sitúan la gobernanza de la IA y el control de datos en primer lugar SecurityBrief Australia"
+  },
+  {
+    "id": "f45ee404c82c",
+    "title": "Amazon and Microsoft Join White House AI Safety Accord",
+    "summary": "Amazon and Microsoft Join White House AI Safety Accord CDO Magazine",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzBrV2hJTk04cEpFUWoyN1JPU0VtRktHa3VXby0xWWYyM2R3eHJhUDlXUktDZFVGaW8yRk9VUzAwUEdqYU1EVmppNkJsMjN0R1BySWlIZG12UmtyaVNCXzZzeEMtRnpDQll5bU1sU0hpd2t6SXN1TzdjQUFQOFVrTkNGaTN5Ty0ySzR3d2s3QlA1bVhLcEduYzFxU29FVG1KX0VVdHdOTjFLdw?oc=5",
+    "source": "CDO Magazine",
+    "language": "en",
+    "published": "2026-12-18T04:22:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-18",
+    "title_es": "Amazon y Microsoft se unen al acuerdo de seguridad de la IA de la Casa Blanca",
+    "summary_es": "Amazon y Microsoft se unen al acuerdo de seguridad de la IA de la Casa Blanca CDO Magazine"
+  },
+  {
     "id": "1f8dfbd8ad4d",
     "title": "Kentucky AG explains his reasons for joining AI safety suit",
     "summary": "Kentucky AG explains his reasons for joining AI safety suit WUKY",
