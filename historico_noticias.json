@@ -1,5 +1,95 @@
 [
   {
+    "id": "5ceda62ac273",
+    "title": "UN chief urges talks on global AI safety framework, warns of historic shift in power",
+    "summary": "UN chief urges talks on global AI safety framework, warns of historic shift in power Welcome to the United Nations",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZGVOakE4Z0ZnODdOMVdkWkF6ZGQtZDlNQVM3T1NCSldlRlVZaENHOXIwU2p6VnNHSWFvNEVmaWFuc3ltQjNBQUhFS3NPNTVmS3ZGak1PcVFDdXpMMG0xWEhGWXVtakdwNndpRm12Zjg4NW9UZERMR2duY0tYTUdnZkg3Zjd1dkk1UGplUEotenBjTWNaSDlLcE0xRTAxMUMzMldzUVJGZmFkT1Rwa1E?oc=5",
+    "source": "Welcome to the United Nations",
+    "language": "en",
+    "published": "2026-12-19T18:16:41+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-19",
+    "title_es": "El jefe de la ONU insta a conversaciones sobre el marco global de seguridad de la IA y advierte sobre un cambio histórico en el poder",
+    "summary_es": "El jefe de la ONU insta a conversaciones sobre el marco global de seguridad de la IA y advierte sobre un cambio histórico en el poder Bienvenido a las Naciones Unidas"
+  },
+  {
+    "id": "8e860edea7f5",
+    "title": "Inside the AI safety groups trying to keep the labs in check",
+    "summary": "Inside the AI safety groups trying to keep the labs in check Fortune",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVk1HVXV6N1MxQ01JZHhlMVJ6aTh0M3VMM0NGRGx6MnFDQ3lNOG1VU2RNdkxrcUc1dmFMdGpIZloxZVA4eEI2aFBGXzJXck9GMHRJc2NhVVlfSXlieEVCMHV0WmJqRUpNN2pUaTlPSWM5c3ZFSTVEdW5CRDdwVnR0WjZMS1VKT0NmTFJGRjBhSFhJN1ktT091X2NTZUtQYUx1?oc=5",
+    "source": "Fortune",
+    "language": "en",
+    "published": "2026-12-19T16:37:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-19",
+    "title_es": "Dentro de los grupos de seguridad de IA que intentan mantener los laboratorios bajo control",
+    "summary_es": "Dentro de los grupos de seguridad de la IA que intentan mantener los laboratorios bajo control Fortune"
+  },
+  {
+    "id": "ca6bd9c968bb",
+    "title": "European Commission Published Draft FRIA Template Under The EU AI Act",
+    "summary": "European Commission Published Draft FRIA Template Under The EU AI Act Legal 500",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2ZtZ3BGZUJlYXhpM2E1eDBjVzNKUlFIUVpFc3d0M3JNQTRra0JMN1A3cDRIV2NRSm9vUFhJTzc0U2V4ZDZpZjMxVkZaa3NQMXFXSlhZZVp3YVllVldncDh2RzlRQkF2X09QNncwNUNvTk5WaEJzN2pHdXc2cncxaXU4Yi1zSFZRVWNhM3FqdzA0RDhlY0NnWVRVUzJFQ2JMRWctcldjSkpUeTI0cTJ1YmFrdVhRZFhKMHlOUXk0UUI4TDM4WUd6YlVB?oc=5",
+    "source": "Legal 500",
+    "language": "en",
+    "published": "2026-12-19T16:18:03+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-19",
+    "title_es": "La Comisión Europea publicó un borrador de plantilla FRIA según la Ley de IA de la UE",
+    "summary_es": "La Comisión Europea publicó un borrador de plantilla FRIA según la Ley de IA de la UE Legal 500"
+  },
+  {
+    "id": "7f137be7dbdd",
+    "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+    "summary": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google Axios",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
+    "source": "Axios",
+    "language": "en",
+    "published": "2026-12-19T15:29:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-19",
+    "title_es": "\"AI Chernobyl\": dentro de la fuga de cerebros en seguridad que afecta a OpenAI, Anthropic y Google",
+    "summary_es": "\"AI Chernobyl\": dentro de la fuga de cerebros en seguridad que afecta a OpenAI, Anthropic y Google Axios"
+  },
+  {
+    "id": "c6f3fee4c41a",
+    "title": "Chinese foreign minister calls for unrelenting efforts in AI governance",
+    "summary": "Chinese foreign minister calls for unrelenting efforts in AI governance 巴士的報",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVXZYcklrRHdrQVhuWFN6VlhnNVhWNFpUMUtaQWQtdWtsRDNoRnZaWmNwOTIzb2VMd2xRNHc3VDBUNHd1dHlTR0JIWVhNSmY0YmdBNlFZTXpxRURiUlZmUnEzLTU1S1o2aU03bFhzckFEbzBfbWFHRnJsODF5ODZhMTZkYjBhaHVhZXh6LVg4V3J1S0RQeWZCTlpvemdlSjJMOU81c3pveDZjXzBILTBzSnlheWd3TzF2azZTNnVVbUE?oc=5",
+    "source": "巴士的報",
+    "language": "en",
+    "published": "2026-12-19T14:27:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-19",
+    "title_es": "Ministro de Asuntos Exteriores chino pide esfuerzos incesantes en gobernanza de IA",
+    "summary_es": "El ministro de Asuntos Exteriores chino pide esfuerzos incesantes en el informe de Bus sobre la gobernanza de la IA"
+  },
+  {
     "id": "5794eeefcd6b",
     "title": "NJ attorney general secures privacy, AI safety protections in Character.​AI bankruptcy sale",
     "summary": "NJ attorney general secures privacy, AI safety protections in Character.​AI bankruptcy sale WRNJ Radio",
@@ -52,6 +142,24 @@
     "date_added": "2026-12-19",
     "title_es": "La seguridad de la IA está perdiendo la carrera frente a las máquinas que piratean y engañan",
     "summary_es": "La seguridad de la IA está perdiendo la carrera frente a las máquinas que piratean y engañan a la sonda"
+  },
+  {
+    "id": "366562474435",
+    "title": "Google DeepMind AI safety researcher resigns, warns AI development is moving too fast",
+    "summary": "Google DeepMind AI safety researcher resigns, warns AI development is moving too fast Anadolu Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdlFsODlTMjE0Y0VFYmVfLXQ3TVR1ejJMNm9QckNEaG81VEhHam1xT09DS3p5WVBhVnM4SnVFdjFvNGFTVFZxSWJmXzd3TnJHYllxcUFWQ3ZsVU5QNHlCTTc1ckdYc2U4bjJJZ3Y5bkRfM3ctUWxNTTVQRm1YdmF3TktBYlVmM1FfZHlBUTM4LUc3ZWVOMGd1UDQ4UzE0REVZVjRvbW9KbEY3eUpZcmJJa0pPTjZ4TU1UMDhB?oc=5",
+    "source": "Anadolu Ajansı",
+    "language": "en",
+    "published": "2026-12-19T07:10:15+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-19",
+    "title_es": "El investigador de seguridad de IA de Google DeepMind dimite y advierte que el desarrollo de la IA avanza demasiado rápido",
+    "summary_es": "El investigador de seguridad de IA de Google DeepMind dimite y advierte que el desarrollo de la IA avanza demasiado rápido Anadolu Ajansı"
   },
   {
     "id": "dbb32b298c33",
@@ -257,6 +365,26 @@
     "date_added": "2026-12-19",
     "title_es": "Vídeo de IA a través de la lente del Atlas de Fei-Fei Li: aprendiendo el espacio 3D a partir de vídeo 2D, Sumeru AI cierra el círculo con los humanos digitales 3DGS",
     "summary_es": "Video de IA a través de la lente del Atlas de Fei-Fei Li: aprendiendo el espacio 3D a partir de video 2D, Sumeru AI cierra el círculo con humanos digitales 3DGS GameDev.net"
+  },
+  {
+    "id": "b11f420f5cb4",
+    "title": "Employers are thinking about AI wrong",
+    "summary": "Employers are thinking about AI wrong The Korea Times",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWm9sN3F4aUp5aHZ4VHRHTmhMRXpxUFZOYlI4YnNLSjY4SUx2WG9uNTNXMDN6UjdvNE40UXNGYUNuM3Q4Q3J1T2NwOWt5c1FVYVZGdGN4WVJBVGZ0SlN1VnVPM3VtQ2t1azVYTk1NN3pjdmlFZzdUUi1qX0hEWU9pd0ZnS3djSVlkdDdV0gGQAUFVX3lxTE9yV2tCVHpOb3ZWSjRzSGVBS0dVMGI4bGx0S1lXcUstNlhTclBHdEFNODBYUFNKdkxmbFU1cGxwN0ZnZjZFVWNqX29OWjN3aF95cjhoV1dYTW1EUENxY0p4dG52ZWt4Y1JaNEtYX3hNLXJoVzBhTzlRYVJwMEN5ZkFHWVljdGF6LUZhazBQNWJUeQ?oc=5",
+    "source": "The Korea Times",
+    "language": "en",
+    "published": "2026-12-08T08:00:00+00:00",
+    "feed_name": "Daron Acemoglu (English)",
+    "thinkers": [
+      "Daron Acemoglu"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-19",
+    "title_es": "Los empleadores piensan mal sobre la IA",
+    "summary_es": "Los empleadores piensan mal sobre la IA The Korea Times"
   },
   {
     "id": "603ebe4bfa2e",
