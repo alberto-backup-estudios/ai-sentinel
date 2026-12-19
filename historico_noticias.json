@@ -203,6 +203,24 @@
     "summary_es": "Repario completa la certificación ISO/IEC 42001 que abarca la gobernanza de la IA y la seguridad de la información Milwaukee Journal Sentinel"
   },
   {
+    "id": "d10456f9c015",
+    "title": "Open-sourcing replications of 12 system card alignment evaluations",
+    "summary": "Research done as part of the Anthropic Fellows Program. Evaluations and data: safety-research/open_prosaic_evals Interactive website recommended! We’re sharing 12 model evaluations that cover a variety of prosaic misbehavior: dishonesty, deception, fabrication, and overeagerness. Each of the evaluations is heavily inspired by evaluations found i...",
+    "link": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment",
+    "source": "Alignment Forum (Técnico)",
+    "language": "en",
+    "published": "2026-12-18T08:03:32+00:00",
+    "feed_name": "Alignment Forum (Técnico)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-19",
+    "title_es": "Replicaciones de código abierto de 12 evaluaciones de alineación de tarjetas del sistema",
+    "summary_es": "Investigación realizada como parte del Anthropic Fellows Program. Evaluaciones y datos: safety-research/open_prosaic_evals ¡Se recomienda un sitio web interactivo! Compartimos 12 evaluaciones de modelos que cubren una variedad de malas conductas prosaicas: deshonestidad, engaño, invención y exceso de entusiasmo. Cada una de las evaluaciones está fuertemente inspirada en evaluaciones encontradas en..."
+  },
+  {
     "id": "761fe0903092",
     "title": "La Santa Sede reclama ante la ONU avanzar hacia un sistema de gobernanza de la IA más coherente e inclusivo",
     "summary": "La Santa Sede reclama ante la ONU avanzar hacia un sistema de gobernanza de la IA más coherente e inclusivo Religión Digital",
