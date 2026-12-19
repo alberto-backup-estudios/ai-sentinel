@@ -1,5 +1,134 @@
 [
   {
+    "id": "dbb32b298c33",
+    "title": "AI safety advocate hospitalized after 26-day hunger strike",
+    "summary": "AI safety advocate hospitalized after 26-day hunger strike KTVU",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0VpTFVocVlSSjNiY3gybWNmNnE4d25HckVnR3ktWjF1NVZVMjdXNl9UVDRDX0lkVkpRRktudWJLZEN6Q3lNYnBTQ2wzQ1JTVXJTOXdoamRuYUVaRGZXcGxnNEZsRjJ2LTZSSTdXdmdkX2Y5UVJOV0ZyUjlRSW40RjlBQTREMEp3TEZuTdIBkgFBVV95cUxPMWczOGNwUnFSbHZIX3c2MFFsTUlocl9YLV9DNW9wckJTdUV0eEFsckdLU3ZCZmk2dlozQS1XbkJBMWVpQ0RyanVrLTcyaEZjbzBNeVM2cXlBMEVia1hQMl96cHFrWkhsUmFHN0dGRWluRkxxRTktS3J3NllwQUFGWmdoWnViN0c2YUl6em9Ja01VUQ?oc=5",
+    "source": "KTVU",
+    "language": "en",
+    "published": "2026-12-19T03:02:31+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-19",
+    "title_es": "Defensor de la seguridad de la IA hospitalizado tras una huelga de hambre de 26 días",
+    "summary_es": "Defensor de la seguridad de la IA hospitalizado tras una huelga de hambre de 26 días KTVU"
+  },
+  {
+    "id": "13284d30f86d",
+    "title": "AI safety activist ends hunger strike outside Anthropic after 25 days",
+    "summary": "AI safety activist ends hunger strike outside Anthropic after 25 days Mission Local",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkxlQ3NhU3RsbUdKU1paejE1aWRkY3pXbU5JdlQxbVUzMzZBSEpLZzlwNmVadnF4QXRPTmZFal9QOTd3anF4d3FGaEI2SW5xcG5pdm5naEhWTzR3c0RoU3JSUy1iNDBZbXJMSW5WWm5UYW53RFJkT1JTVjlMQ2FjX095bnA5R0dGQm81ag?oc=5",
+    "source": "Mission Local",
+    "language": "en",
+    "published": "2026-12-19T01:28:16+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-19",
+    "title_es": "Activista de seguridad de AI pone fin a la huelga de hambre en las afueras de Anthropic después de 25 días",
+    "summary_es": "Activista de seguridad de AI pone fin a la huelga de hambre fuera de Anthropic después de 25 días Mission Local"
+  },
+  {
+    "id": "52e24c916387",
+    "title": "Microsoft AI CEO Mustafa Suleyman says higher taxes should fund UBI as AI displaces jobs",
+    "summary": "Microsoft AI CEO Mustafa Suleyman says higher taxes should fund UBI as AI displaces jobs Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qa3BNdGtrWjUzRTNCM1J2QVRMaWlLUjc1aE81UkZqVDFQcWxpMjVFLU1CNHR1LV9uM0pKX2xRcnBabzJSUTFGT0ZKdzRaejRWSk5PZ3ZIRGZKbHFKSTB1cXIxbnl6SzlIcVhvQmdEVDY?oc=5",
+    "source": "Crypto Briefing",
+    "language": "en",
+    "published": "2026-12-18T23:29:55+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-19",
+    "title_es": "El director ejecutivo de IA de Microsoft, Mustafa Suleyman, dice que los impuestos más altos deberían financiar la RBU a medida que la IA desplaza puestos de trabajo",
+    "summary_es": "El CEO de Microsoft AI, Mustafa Suleyman, dice que los impuestos más altos deberían financiar la RBU a medida que la IA desplaza empleos Crypto Briefing"
+  },
+  {
+    "id": "3df98b8949af",
+    "title": "Jacob Tsimerman’s AI safety institute lands $50-million grant from Coefficient Giving",
+    "summary": "Jacob Tsimerman’s AI safety institute lands $50-million grant from Coefficient Giving BetaKit",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVkZXeUh4dl9BdU82NzFmVk9GblRWNms1UDktYi11emh2X1RfUlpMTXdLS0dzQnJyMjhER3Z2TUE1YS1aQ1JJdjBvNlQ1UE5MM3F3T2s3SmxoeTFCSVEtdFhfdTQ5dTZkQi0yZFM1RnZJbGMyT0VNMnRhMnRfTmFuM2RWQnBRQ2hydHZyajBYeXhLdVRLM1ZjTjFHb0NMVmpHUF9kODdJOA?oc=5",
+    "source": "BetaKit",
+    "language": "en",
+    "published": "2026-12-18T22:04:06+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-19",
+    "title_es": "El instituto de seguridad de IA de Jacob Tsimerman obtiene una subvención de 50 millones de dólares de Coficient Giving",
+    "summary_es": "El instituto de seguridad de IA de Jacob Tsimerman obtiene una subvención de 50 millones de dólares de Coficient Giving BetaKit"
+  },
+  {
+    "id": "4157aef38cf3",
+    "title": "Neel Nanda deja Google DeepMind por la seguridad de la IA",
+    "summary": "Neel Nanda deja Google DeepMind por la seguridad de la IA KarloBag.eu",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmxKRGw5VjZkZUluY2NubUExazN1MjhIRjRUN1hKNnVzakVfMURHZmczYlpJaUZnRV9lWWJ2MldZN0ZseE8tR0NaeVhDUDJoZUxoRGlUZW1udW9YeFAxNFN2cXN5cTRXY0ZxOEpoUks3Rzg1ZUJtcUl3aVR6UWFwNG0wRFk1ZmZZbmp4YnZCR3B6WTJ5RDJSZlU0VmFIbmd1R2p4dUtTX1c2bV9fanRhMmdsejNEWkdIWmtla1dn?oc=5",
+    "source": "KarloBag.eu",
+    "language": "es",
+    "published": "2026-12-18T21:53:50+00:00",
+    "feed_name": "Seguridad y Riesgo Existencial (Español)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-19",
+    "title_es": "Neel Nanda deja Google DeepMind por la seguridad de la IA",
+    "summary_es": "Neel Nanda deja Google DeepMind por la seguridad de la IA KarloBag.eu"
+  },
+  {
+    "id": "25ecdcded35f",
+    "title": "How Global Reinsurers Are Approaching AI Governance and Risk Management",
+    "summary": "How Global Reinsurers Are Approaching AI Governance and Risk Management Beinsure",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHI2UVN5WHpTLTZGRnQ1OGFRbFRzbzB5S25KUFlwelY0bjlWc3NldExINVpWdEFwbEdHVTVhazZyQ3ZnNFBjZC1nbzRFR1h1aHlaRW9uSThfaGRCWXcxa1FKUjdTVjdzcDVYZDUwOGh5cnBYa05KMmNMV1pnb0N1bnd3?oc=5",
+    "source": "Beinsure",
+    "language": "en",
+    "published": "2026-12-18T20:29:38+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-19",
+    "title_es": "Cómo las reaseguradoras globales están abordando la gobernanza y la gestión de riesgos de la IA",
+    "summary_es": "Cómo las reaseguradoras globales están abordando la gobernanza de la IA y la gestión de riesgos Beinsure"
+  },
+  {
+    "id": "2be26da9ca14",
+    "title": "Repario Completes ISO/IEC 42001 Certification Spanning AI Governance and Information Security",
+    "summary": "Repario Completes ISO/IEC 42001 Certification Spanning AI Governance and Information Security Milwaukee Journal Sentinel",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa1FsSjRuckRKUk9BY0dKdjRtVWRwWHJhcXIxa3YyZHphSWlMZ1FieFdzZTNaS1lVczZkUVNQZkJWM2ZXVXB6ZWcyTXM0anhQVGdZZWNsLVFZUllpeTRSY1p1LV9yNmJaYlBfVmFhM3JXa1JGRy1uMVZoMEtKb2Jud3FwVVJpeWtLQkI0Qk9KR3VQUTJ4Nm1VV21VX25yc1ctSUpYQnczbkpvZlR6STdUR2p5VEJuR1lzSDl5eEsyYlB0VFUtb245cm1KNUNHS2tjM1pMYmM1dTFmdkRfXzlF?oc=5",
+    "source": "Milwaukee Journal Sentinel",
+    "language": "en",
+    "published": "2026-12-18T15:54:37+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-19",
+    "title_es": "Repario completa la certificación ISO/IEC 42001 que abarca la gobernanza de la IA y la seguridad de la información",
+    "summary_es": "Repario completa la certificación ISO/IEC 42001 que abarca la gobernanza de la IA y la seguridad de la información Milwaukee Journal Sentinel"
+  },
+  {
     "id": "603ebe4bfa2e",
     "title": "Fields Medalist's AI safety institute lands US$50M grant",
     "summary": "Fields Medalist's AI safety institute lands US$50M grant Dealroom",
