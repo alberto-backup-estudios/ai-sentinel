@@ -1,5 +1,59 @@
 [
   {
+    "id": "5794eeefcd6b",
+    "title": "NJ attorney general secures privacy, AI safety protections in Character.​AI bankruptcy sale",
+    "summary": "NJ attorney general secures privacy, AI safety protections in Character.​AI bankruptcy sale WRNJ Radio",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb3VUSjFadHo0VVBBMW5Kb1AyYzU4X2RDYk4xMFQ0c3BOTFcwU0ZFNE9MbjhDNFcwRGprQVBnb2pMeXJfc3RsZEhMRXJzNFBOMHVpbWhtMXVMNEJqT01taDBOSFBqdjc3cXBad0dsdFpOLVhxQ3FfUWZ6RERFWXdQdUVZYjZ5T2tNSW4tOUxZSHhZRUVJZ09sdWFVX244Njd3TjhBci1fQ2ZpQkU3bE5RTGxR?oc=5",
+    "source": "WRNJ Radio",
+    "language": "en",
+    "published": "2026-12-19T09:45:51+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-19",
+    "title_es": "El fiscal general de Nueva Jersey garantiza la privacidad y las protecciones de seguridad de la IA en Character. Venta por quiebra de IA",
+    "summary_es": "El fiscal general de Nueva Jersey garantiza la privacidad y las protecciones de seguridad de la IA en Character. Venta por quiebra de IA WRNJ Radio"
+  },
+  {
+    "id": "57187f07bc47",
+    "title": "Google AI safety researcher quits over fears technology is advancing too fast",
+    "summary": "Google AI safety researcher quits over fears technology is advancing too fast Howl.link",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBtZElTSmdJb1EzcmVHTjRsV1FMTGtQNkdkUk5XaE54Z01EX1gtNDUzQTVkS2NwNmJhelRJ?oc=5",
+    "source": "Howl.link",
+    "language": "en",
+    "published": "2026-12-19T09:45:11+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-19",
+    "title_es": "El investigador de seguridad de IA de Google renuncia por temor a que la tecnología avance demasiado rápido",
+    "summary_es": "El investigador de seguridad de IA de Google renuncia por temor a que la tecnología avance demasiado rápido Howl.link"
+  },
+  {
+    "id": "6bae94b7199c",
+    "title": "AI Safety Is Losing the Race to Machines That Hack and Deceive",
+    "summary": "AI Safety Is Losing the Race to Machines That Hack and Deceive The Probe",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2N5aWhLbWZXMVVmNTdZWlZ1LVRtSW4wT0VVZmVIS2N1TFR4YW95dFBZMzRTSHllYVNUU3lNaVhlN212UVVuVmVBNHd2UkthWG1NNndBSjFNVVkwZVF1cGY2UGVIUUNscFRpMVZCZGNNMnRrYzdPTEdwT1h3SmE4OWstTTdYaWEtZWhuVFdRZEdFUWx5TXfSAZYBQVVfeXFMT0djeWloS21mVzFVZjU3WVpWdS1UbUluME9FVWZlSEtjdUxUeGFveXRQWTM0U0h5ZWFTVFN5TWlYZTdtdlFVblZlQTR3dlJLYVhtTTZ3QUoxTVVZMGVRdXBmNlBlSFFDbHBUaTFWQmRjTTJ0a2M3T0xHcE9Yd0phODlrLU03WGlhLWVoblRXUWRHRVFseU13?oc=5",
+    "source": "The Probe",
+    "language": "en",
+    "published": "2026-12-19T08:56:41+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-19",
+    "title_es": "La seguridad de la IA está perdiendo la carrera frente a las máquinas que piratean y engañan",
+    "summary_es": "La seguridad de la IA está perdiendo la carrera frente a las máquinas que piratean y engañan a la sonda"
+  },
+  {
     "id": "dbb32b298c33",
     "title": "AI safety advocate hospitalized after 26-day hunger strike",
     "summary": "AI safety advocate hospitalized after 26-day hunger strike KTVU",
@@ -34,6 +88,26 @@
     "date_added": "2026-12-19",
     "title_es": "Activista de seguridad de AI pone fin a la huelga de hambre en las afueras de Anthropic después de 25 días",
     "summary_es": "Activista de seguridad de AI pone fin a la huelga de hambre fuera de Anthropic después de 25 días Mission Local"
+  },
+  {
+    "id": "ce695087cebe",
+    "title": "Microsoft AI CEO Suleyman calls for higher taxes to fund UBI as AI displaces workers — Gambity",
+    "summary": "Microsoft AI CEO Suleyman calls for higher taxes to fund UBI as AI displaces workers — Gambity Howl.link",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9jdHVOMGlJdDlNQzRFdzdpSXpYR21idUp4VkRGMnBMQTc1WUhRa3U2VjJ1TkNkRjFfbEJN?oc=5",
+    "source": "Howl.link",
+    "language": "en",
+    "published": "2026-12-19T00:17:42+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-19",
+    "title_es": "El CEO de Microsoft AI, Suleyman, pide impuestos más altos para financiar la RBU mientras la IA desplaza a los trabajadores – Gambity",
+    "summary_es": "El CEO de Microsoft AI, Suleyman, pide impuestos más altos para financiar la RBU mientras la IA desplaza a los trabajadores – Gambity Howl.link"
   },
   {
     "id": "52e24c916387",
@@ -127,6 +201,44 @@
     "date_added": "2026-12-19",
     "title_es": "Repario completa la certificación ISO/IEC 42001 que abarca la gobernanza de la IA y la seguridad de la información",
     "summary_es": "Repario completa la certificación ISO/IEC 42001 que abarca la gobernanza de la IA y la seguridad de la información Milwaukee Journal Sentinel"
+  },
+  {
+    "id": "761fe0903092",
+    "title": "La Santa Sede reclama ante la ONU avanzar hacia un sistema de gobernanza de la IA más coherente e inclusivo",
+    "summary": "La Santa Sede reclama ante la ONU avanzar hacia un sistema de gobernanza de la IA más coherente e inclusivo Religión Digital",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaGFBNENxMnBxc1RQMklWZE80bGE4SzQ4RUdhYVJiRU1JU19oYVNhRTdqT3dqQ2lTeEM1M3lXd1pwUEdoamhLbkt4enpvUkxNMDZBbmVEYkdyUFZGelFJWVBaYlJiclNQMkdDQlBkdkgtLXZKNVZUV3dnTEZDUzBzT20xLUgybW9UWDFPOUlSU1gzOGFSOGMxcFB3?oc=5",
+    "source": "Religión Digital",
+    "language": "es",
+    "published": "2026-12-17T08:09:32+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-19",
+    "title_es": "La Santa Sede reclama ante la ONU avanzar hacia un sistema de gobernanza de la IA más coherente e inclusivo",
+    "summary_es": "La Santa Sede reclama ante la ONU avanzar hacia un sistema de gobernanza de la IA más coherente e inclusivo Religión Digital"
+  },
+  {
+    "id": "862ae61ed16d",
+    "title": "AI Video Through the Lens of Fei-Fei Li’s Atlas: Learning 3D Space from 2D Video, Sumeru AI Closes the Loop with 3DGS Digital Humans",
+    "summary": "AI Video Through the Lens of Fei-Fei Li’s Atlas: Learning 3D Space from 2D Video, Sumeru AI Closes the Loop with 3DGS Digital Humans GameDev.net",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNOTZqLXRDM2VEUGo2V3JrTXV5OUJoR0RMTHJEM2Q5UlVwVmYyd3RKVXVyOFJwTjNKeFNXU2xPZVMybVI0MmNSek83YlJSclNRM18tRmJBT0tWT29vM0V2QTJ3TmNOQldLeFdPWG45ZXhlM0l0MndNM0habXpSSmIzZ0FHRExIeWExMU0xZWppTkdkaURCTkhFeXdiUVRPbTdXU0liaFVVeDFtVFVBVnVaQ1VGX1lzY1JzVzlIRkY0Q3lRVnpXeWVCMU5EZ1dlLXlqTmV2TG9VZnk3ek1LSmRlOVY5TndPSXlvN2Q0WkUyV240dUNvNmw3Y1ZzM0hSZw?oc=5",
+    "source": "GameDev.net",
+    "language": "en",
+    "published": "2026-12-15T14:24:34+00:00",
+    "feed_name": "Fei-Fei Li (English)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-19",
+    "title_es": "Vídeo de IA a través de la lente del Atlas de Fei-Fei Li: aprendiendo el espacio 3D a partir de vídeo 2D, Sumeru AI cierra el círculo con los humanos digitales 3DGS",
+    "summary_es": "Video de IA a través de la lente del Atlas de Fei-Fei Li: aprendiendo el espacio 3D a partir de video 2D, Sumeru AI cierra el círculo con humanos digitales 3DGS GameDev.net"
   },
   {
     "id": "603ebe4bfa2e",
