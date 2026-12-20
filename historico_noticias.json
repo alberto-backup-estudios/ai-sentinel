@@ -1,5 +1,41 @@
 [
   {
+    "id": "6df56050a344",
+    "title": "‘We need guardrails’: Timothee Chalamet takes AI safety debate to SNL, urges action",
+    "summary": "‘We need guardrails’: Timothee Chalamet takes AI safety debate to SNL, urges action Firstpost",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONUZhM0xENTllRko2MVRrSjU4WGpLQTQ0eTdzUjlKTG5qbFV5Z3RCYUZoT3VPaU9aZFA3WkNuYnkxOUNwTE1peEVhQjZ4SHo3emFZY3ByZFJqZXVzLWJSc2huSW16TGVmT1hDSDY4bEpKcWJha3dxMHJ4SjQ1RnBhMXp2YVg5QWhIRDBBSmp5SmhicDlCOC1DdnczczlUMy1yZVo0U2NidEpTS1dQTlRsWG94NGFvZ25tOWw2VWdxV1dSUdIBxwFBVV95cUxOejdNb01jZ0NoVllEUGNIRWsyclBiWnIxUmoxanpqMlZ4Zld2VUtncEk2a2VDTHUxSFlWdlNZOXdQdTZicDA5T2RvVnNfc013STRBc2kzakVOR09nUjA3N25fYmZiamZOaHl0eE9rdUdZNFJGbnhwRm50alFQQlNMc0ZaMEJlQjF6eVlZc1h1TTlpVWcwVnBWbEhhT0RLODNGaVZ1NzJHVktmdmhCWlZLSW4wS2JHeDllSU1XblZCT29mM3JEdjhr?oc=5",
+    "source": "Firstpost",
+    "language": "en",
+    "published": "2026-12-20T18:35:26+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-20",
+    "title_es": "\"Necesitamos barandillas\": Timothee Chalamet lleva el debate sobre la seguridad de la IA a SNL e insta a actuar",
+    "summary_es": "'Necesitamos barandillas': Timothee Chalamet lleva el debate sobre la seguridad de la IA a SNL e insta a actuar Firstpost"
+  },
+  {
+    "id": "2ec0d3835e9f",
+    "title": "UN chief urges talks on global AI safety framework, warns of historic shift in power",
+    "summary": "UN chief urges talks on global AI safety framework, warns of historic shift in power Welcome to the United Nations",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaGh1bTZ0WV9ud0dkTmlqdlpVVTc5eHJ0VjVtckFOcTZkWmoxR3ZCb21MQ3N6T0xvWkgyQi1zUlRvUHRobE53RW1tMjIzRWVkNTRoMm5kcG5GbWNFWm1BZklRNEJnYzBUNmhLMmx1UU1lSjRqSUt4djFWREVITGp3eDBzMWNZd1ZDVHZiTTdZYnQ0a1lBVTFsTS03RzRwZGhpS0R0N0hRSDRsNVBialE?oc=5",
+    "source": "Welcome to the United Nations",
+    "language": "en",
+    "published": "2026-12-20T16:42:23+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-20",
+    "title_es": "El jefe de la ONU insta a conversaciones sobre el marco global de seguridad de la IA y advierte sobre un cambio histórico en el poder",
+    "summary_es": "El jefe de la ONU insta a conversaciones sobre el marco global de seguridad de la IA y advierte sobre un cambio histórico en el poder Bienvenido a las Naciones Unidas"
+  },
+  {
     "id": "b0c08fa55062",
     "title": "Timothée Chalamet goes off script and calls for pacing the AI frontier on ‘SNL’: ‘I basically have no clue'",
     "summary": "Timothée Chalamet goes off script and calls for pacing the AI frontier on ‘SNL’: ‘I basically have no clue' Business Insider",
@@ -72,6 +108,24 @@
     "date_added": "2026-12-20",
     "title_es": "El jefe de IA de Microsoft, Suleyman, pide impuestos más altos a los ricos para compensar la pérdida de empleos en la IA",
     "summary_es": "El jefe de IA de Microsoft, Suleyman, pide impuestos más altos a los ricos para compensar las pérdidas de empleos en IA BigGo Finance"
+  },
+  {
+    "id": "12ca60daa747",
+    "title": "WAICO goes operational in Shanghai for inclusive AI governance",
+    "summary": "WAICO goes operational in Shanghai for inclusive AI governance Global Times",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QTGtmZXZWUU9MdGk0QWZIMlNHdE9PLUw0bzZrb0gyXzlxQ0piOXNIRkFIU1VWakJodTRzdEFzYkJGOC1jQzJOQzU0bWVNUlBheThKTXpGSzlJRXJwV19FRnF3?oc=5",
+    "source": "Global Times",
+    "language": "en",
+    "published": "2026-12-20T14:07:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-20",
+    "title_es": "WAICO entra en funcionamiento en Shanghai para una gobernanza inclusiva de la IA",
+    "summary_es": "WAICO entra en funcionamiento en Shanghai para una gobernanza inclusiva de la IA Global Times"
   },
   {
     "id": "92bce413e942",
