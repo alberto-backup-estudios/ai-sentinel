@@ -1,5 +1,301 @@
 [
   {
+    "id": "e0c2ee9b35c4",
+    "title": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment",
+    "summary": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment Gizmodo",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVENKMDlPQUJXaWxmM3ZUdzUwS3BtVzNwaldxd3dENGJkZWtMbndFVUJJbTZKYjJwTzljTDFHZnh4OTduNFpzcHVkYjBSSHkxdlRNcGJjdU5TMHpIbmlGU3VsX3UwcktxMG80WjY2emh4RFRaX1RSWTNZUkVtX1RyTVBvNUtXTnhXSDFQcExkeDRpeEItdEt6TDRGX1ZueFZ1bHRFQVVBN0VGanF3TFUyVGl0U0xJYU9UaF9xaw?oc=5",
+    "source": "Gizmodo",
+    "language": "en",
+    "published": "2026-12-22T22:30:37+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "El organismo de control de la seguridad de la IA advierte que los humanos no pueden asumir plenamente todos los riesgos de la desalineación de la IA",
+    "summary_es": "El organismo de control de la seguridad de la IA advierte que los humanos no pueden asumir plenamente todos los riesgos de la desalineación de la IA"
+  },
+  {
+    "id": "fa9a42294350",
+    "title": "‘Godfather of AI’ Geoffrey Hinton on ‘Artificial,’ Sam Altman, Elon Musk and Why AI Must Stop Being a ‘Competition Between Sociopaths’",
+    "summary": "‘Godfather of AI’ Geoffrey Hinton on ‘Artificial,’ Sam Altman, Elon Musk and Why AI Must Stop Being a ‘Competition Between Sociopaths’ IMDb",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hYmJaaDYzWWVFNXp2OVo0NGJKenNvRnZSTlZpQV9Eb2JLd1ltaVRTa1BobGFHNS02MmpRNzNtcGxzWTJZZXJzOWJuVmZPZ3RXS015bHROOGctajFSdURIZzN1cXVEMi1E?oc=5",
+    "source": "IMDb",
+    "language": "es",
+    "published": "2026-12-22T21:28:54+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (Español)",
+    "thinkers": [
+      "Geoffrey Hinton",
+      "Hinton & Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "‘Godfather of AI’ Geoffrey Hinton on ‘Artificial,’ Sam Altman, Elon Musk and Why AI Must Stop Being a ‘Competition Between Sociopaths’",
+    "summary_es": "‘Godfather of AI’ Geoffrey Hinton on ‘Artificial,’ Sam Altman, Elon Musk and Why AI Must Stop Being a ‘Competition Between Sociopaths’ IMDb"
+  },
+  {
+    "id": "5a3b2fc7471f",
+    "title": "Attorney General Jackley Secures Privacy and AI Safety Protections In Character.AI Bankruptcy Sale",
+    "summary": "Attorney General Jackley Secures Privacy and AI Safety Protections In Character.AI Bankruptcy Sale mykxlg.com",
+    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPODQzTWF2SFJrQXZwVGVIUU5Qd3hfUkdsRDZPS0JtdU1yRnRhVEFxcmhtdEl1cU9DYVJaNk5HOGF5OVN4Q3NNdVVpMFMxbmtGV3o5SEZlTnZjdVhoN0tMd1R5UklqdlIzd3d3X1VnQkxrdVYtY2g5d3JVLTNtNzB1bnh1dEpER0NsSzhlTXQ2TDJLTWpIaDNLVGZtelZzM1JWZ1ROUGlRblhxTjU4aE9iaVhPQXlaYmZqcUY1ek5kTTc3aXQxTnRkWFpoVmwzbnJTTVV0QkZuMVBNMU9CSUhDVC1BT2Vqd2pocVZHMnd3MXk2c3RqdU9jM1dWRHVJdjZyU3pOM3dEYk84Smw4Z3RV?oc=5",
+    "source": "mykxlg.com",
+    "language": "en",
+    "published": "2026-12-22T20:53:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "El fiscal general Jackley garantiza la privacidad y las protecciones de seguridad de la IA según su carácter. Venta por quiebra de IA",
+    "summary_es": "El fiscal general Jackley garantiza la privacidad y las protecciones de seguridad de la IA según su carácter. Venta por quiebra de IA mykxlg.com"
+  },
+  {
+    "id": "f1af9e5d8e40",
+    "title": "Anthropic’s efforts at AI safety have been a failure, and a charade",
+    "summary": "Anthropic’s efforts at AI safety have been a failure, and a charade Marcus on AI | Substack",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hc19PSzZGeXpnUzdxcXloZzFEWV9kYnlqNEt3Tk9NcUJSYXBnMjdJb1UzLXlfM0ZDOXFBSU1HZmgyUHQ2V0ZFQ2RQNTBZYjNNOVFBeWlmRUI2MmREZjItcThkbXdfenhTM3dmZHA1Zm1jVWJlQXZsR3pB?oc=5",
+    "source": "Marcus on AI | Substack",
+    "language": "en",
+    "published": "2026-12-22T20:40:37+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "Los esfuerzos de Anthropic por la seguridad de la IA han sido un fracaso y una farsa",
+    "summary_es": "Los esfuerzos de Anthropic por la seguridad de la IA han sido un fracaso y una farsa de Marcus sobre la IA | Subpila"
+  },
+  {
+    "id": "4995ba932b31",
+    "title": "Arctic Wolf moves on AI governance with Rad Security acquisition",
+    "summary": "Arctic Wolf moves on AI governance with Rad Security acquisition Channel Dive",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM2pTVVE5V0dXZU5DNkJTRmlWRU9MUW9hSDFzd0dvclc1OWxlTWw1NHJxZUJlQ0VnRDA4X3o2MC1PWWFPbWhVVUdXSWtIYzYzblBCMVkzWi1JeTdyZnNZSTM3b2YxQVh2QTRkMmJHcXphZ0JYS2NzZnpQcUYwTUVVeWlLc3gwRTBHS1I3b0MwYmYzb2dDU2czZWszMjQ?oc=5",
+    "source": "Channel Dive",
+    "language": "en",
+    "published": "2026-12-22T20:34:57+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "Arctic Wolf avanza hacia la gobernanza de la IA con la adquisición de Rad Security",
+    "summary_es": "Arctic Wolf avanza en la gobernanza de la IA con la adquisición de Channel Dive de Rad Security"
+  },
+  {
+    "id": "a333df6bd0b8",
+    "title": "METR detecta fallos de supervisión y riesgos de seguridad de la IA en Anthropic",
+    "summary": "METR detecta fallos de supervisión y riesgos de seguridad de la IA en Anthropic Invezz",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdFpNS3doZDlGUnVWQmFRR3FsRnJqMUtKZ3R3YzhuSTBjTFo2eGRFTEJUeDNsUkJxZl9JRGZLTmZTYUFueWxFc3o0ZnlfUDNlRC1GZnB6aU1PUjZXWXF2QmQwZ3NlQzcwcFU1QzhyNkllSVc5NWtCZGRudlpMUS1kV0JnVzhiYkV5OFQzdkhxMS1tWTRJaUNLWTBhTVJCaWFNQUZjdHNfcnZrRW5Eb1BEUGVwYVl0eGxBUjF3RWdxZw?oc=5",
+    "source": "Invezz",
+    "language": "es",
+    "published": "2026-12-22T20:11:17+00:00",
+    "feed_name": "Seguridad y Riesgo Existencial (Español)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "METR detecta fallos de supervisión y riesgos de seguridad de la IA en Anthropic",
+    "summary_es": "METR detecta fallos de supervisión y riesgos de seguridad de la IA en Anthropic Invezz"
+  },
+  {
+    "id": "682f1ee906a1",
+    "title": "Anthropic AI safety risks exposed as METR finds gaps in internal oversight",
+    "summary": "Anthropic AI safety risks exposed as METR finds gaps in internal oversight TradingView",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQanhvNXFfOV9YMlBiSWw1TU9HcElfWVZ0VWhIcU9HcURjdkNybTRJUGxaYkFZanVVb1ZCREI0MjMyV3VUMXRrLUZKOGo5bThMSWl3Z1h6LWtlRWN5WEstZmlCZkhuRFJ6bTBkZjZJWXRqSHBFYzBSTDZYNVgtdy1sbWhFMnVheGpRMVcxSXd0Yi04ZWJmM3JvaEtYUU90VGNhOGQ3SjQ1ZWxuNy1wc3NvQmZUbTBIcmpYTGtJeUE1X3JUM2FVQjNnZUR4bw?oc=5",
+    "source": "TradingView",
+    "language": "en",
+    "published": "2026-12-22T20:09:59+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "Los riesgos antrópicos de seguridad de la IA quedan expuestos cuando METR encuentra lagunas en la supervisión interna",
+    "summary_es": "Los riesgos antrópicos de seguridad de la IA quedan expuestos a medida que METR encuentra lagunas en la supervisión interna TradingView"
+  },
+  {
+    "id": "da304b7939d5",
+    "title": "Timothée Chalamet Has Some Thoughts About AI Safety. So Should You.",
+    "summary": "Timothée Chalamet Has Some Thoughts About AI Safety. So Should You. Legal 500",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTWkzcS00LUVHeDdxQWNTU1NpWFpNYm56MWNMMFh0ZndfR3hCQnBRZ0hFY1ZVdEQwQkpwN1BXYnRkOWFaemhLUWR4Q1VJODVTWEZsRGdDTnV2MERDdDNuN0VfWkRJbV9DNWZLSUZ1X01USGxCWDkyZXFubHNjcWRNT1RldzY1WGNObW11UzdCRV9DZFlSZmw3cThjVzh0Z3Jtc0RRZzhZUmNaX0RwNEpPNnVudFJPSm1Ra1VQbDhnZzdENWxRZFBlY1dPX0hfQQ?oc=5",
+    "source": "Legal 500",
+    "language": "en",
+    "published": "2026-12-22T19:23:46+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "Timothée Chalamet tiene algunas reflexiones sobre la seguridad de la IA. Tú también deberías hacerlo.",
+    "summary_es": "Timothée Chalamet tiene algunas reflexiones sobre la seguridad de la IA. Tú también deberías hacerlo. Legal 500"
+  },
+  {
+    "id": "a1ddda361936",
+    "title": "Anthropic, OpenAI unveil new AI models amid AI safety debate",
+    "summary": "Anthropic, OpenAI unveil new AI models amid AI safety debate CNBC",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFhIMkJPckZkOXlsMHp4RW83QkFldTM1YUF4NDM1VjRUMHBvUFF3Ul9SMkxtUFZJQjF2NFkxQnFfRmpEdmZmamVWQVg4N2YtSzBaYzN6SGVSUE05RlBmTnNYZENUWS1qQ2RrTmdhQl95T19vWEJkaF9Dd2NzRW9nLS1kWXFxTV9ZNWxkZThuNDJfaUNCWU5wdHo0S1hBZmpIaTZBVg?oc=5",
+    "source": "CNBC",
+    "language": "en",
+    "published": "2026-12-22T18:54:06+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "Anthropic y OpenAI presentan nuevos modelos de IA en medio del debate sobre la seguridad de la IA",
+    "summary_es": "Anthropic y OpenAI presentan nuevos modelos de IA en medio del debate sobre la seguridad de la IA CNBC"
+  },
+  {
+    "id": "8c7e016bbaf2",
+    "title": "Geoffrey Hinton, padrino de la IA, alerta que los bancos tienen altas probabilidades de ser hackeados: ‘No creo que el sistema bancario sea seguro’",
+    "summary": "Geoffrey Hinton, padrino de la IA, alerta que los bancos tienen altas probabilidades de ser hackeados: ‘No creo que el sistema bancario sea seguro’ El Tiempo",
+    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQbkhMbk9hZHJ2YnAwUWRvU0pHemdpaXB6bmdpaS1zdkRmaUIzbnVNX3JiRzdraEdITkNKemlpSWZEeXNDckE2a1FPY3Vpdmh4UWNJbUNnQm5Jc29pT0ZIV19KVzFaVUJESDltYjVhRS1GTmJlNi1CQXZ4Z2FfOGFZNEJRYXpxWVdSNWZnbnFYZmdwZjlrNnI4MGpJT3djZ3FxcW1yY0Q0TmVqN2ZrMkVJa0YxQnNMYnBlTWZ4aGVZMENiOXhEU0UxSG5Xd1Z5d0JNZUxRR1R0UUpneURYNXFsWjlVa0hhVzhZVWNscDBPOXBwSmtwQzI2UHlpS1lpOTV5Qzh4ZWkwRGplUEQzNlRXejZzRnFiOFZp0gGeAkFVX3lxTE1qZWUxVW56bEFlcVRLTHFRRDAwTlk4Nm5pWFZsVVBnV0lQaThEUjB1NThpNkoxM21vVjFxc1BuQlpGNkplckcyWm1zSUpDcGN6QXJkOEcxa1BKMUJKbldlTFNKWTlyYUltMElYcXU0Y0g3V2xvbk5HMEtJdXQwMUVBNmhtZ2VkNV83Z0tvcE1Da0o1N29WTTdJYkYzR3g1RGpNY2NyZXZfS1F2LVEzSWhWX2R0ZTN1YzdDd1FOR2R6VGhpb1pTQVBDQWktN2d3NVExeGZCR2NReEJDU0NQcldCSUtMTThvU0s5RzBsdVRWeUlGb3lTdGVMTXR6RTBmWUR1YWlUck9pdXF2M0FiMU9EaVp6WnVIYi1OMU5kbHc?oc=5",
+    "source": "El Tiempo",
+    "language": "es",
+    "published": "2026-12-22T18:20:21+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (Español)",
+    "thinkers": [
+      "Geoffrey Hinton",
+      "Hinton & Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "Geoffrey Hinton, padrino de la IA, alerta que los bancos tienen altas probabilidades de ser hackeados: ‘No creo que el sistema bancario sea seguro’",
+    "summary_es": "Geoffrey Hinton, padrino de la IA, alerta que los bancos tienen altas probabilidades de ser hackeados: ‘No creo que el sistema bancario sea seguro’ El Tiempo"
+  },
+  {
+    "id": "98f7a6245037",
+    "title": "Statement at First Informal Stakeholder Consultation on the Second Global Dialogue on AI Governance",
+    "summary": "Statement at First Informal Stakeholder Consultation on the Second Global Dialogue on AI Governance Center on International Cooperation",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRGRZQlVPOFhmNUdvbVpxU1A3Nk5LWEQ4azBuTnR4TlctZGVJTlNDTWM2S2VwbUI0NFpfZXllUDFaWUlSYWExV2xOR051aXZYd2JDMjFKXy1Ock0xS3RRelpJLVh3SFFrbFNjajc1Unc1REl1aTR0dDdBSDJ0ZnZVWjlIWDNZZ1VvZVdveWJmZDdJRWdtOFdkbm9VMXp2X01YMVdTMEhRMVVmYWdSTVM3cjFBS21xdWhmdklRMWVVWXRSa2lTV04xUGxR?oc=5",
+    "source": "Center on International Cooperation",
+    "language": "en",
+    "published": "2026-12-22T17:19:18+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "Declaración en la primera consulta informal con las partes interesadas sobre el segundo diálogo global sobre la gobernanza de la IA",
+    "summary_es": "Declaración en la Primera Consulta Informal con las Partes Interesadas sobre el Segundo Diálogo Global sobre la Gobernanza de la IA Centro de Cooperación Internacional"
+  },
+  {
+    "id": "16bab0b6bf1a",
+    "title": "Identity and Access: Lessons from Banking KYC for AI Governance",
+    "summary": "Identity and Access: Lessons from Banking KYC for AI Governance orfonline.org",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMVlxakhpcm5JdWVWcHF2RWtDVm9ETFhTYmczd1Y5LVp1M3FPbDlQTTFmTDN6N0NxNVlYdWUxdGJFUmZaMXo4XzhlMHNDNXBrZ2IyN0JGVDB2NjRnaDV2T3dQX2pZTUs2Z0tSSGZ1dVlHNWFOWmRmVjc5ZERfQ2ZoYkZKNU0yQmdEZVpiZ0ZYczRjbGxHdWplN1lKS0xBUERRT0NB?oc=5",
+    "source": "orfonline.org",
+    "language": "en",
+    "published": "2026-12-22T16:37:12+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "Identidad y acceso: lecciones del KYC bancario para la gobernanza de la IA",
+    "summary_es": "Identidad y acceso: lecciones del KYC bancario para la gobernanza de la IA orfonline.org"
+  },
+  {
+    "id": "0f1f2632b1df",
+    "title": "What ‘scares’ Microsoft AI CEO Mustafa Suleyman most about Silicon Valley: ‘Tech bros’ who want to live f",
+    "summary": "What ‘scares’ Microsoft AI CEO Mustafa Suleyman most about Silicon Valley: ‘Tech bros’ who want to live f The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOVWNYaEhyaDBwTjZqdGZ3Rm9vZEJyU2xlTldUYmlYT0VRMnZyd3hHd1ItS0dKblZSbkZRT21BU2dmZ2w2VnIzZ3libGZWMHpLUTBYMU1ILTd3ck5rZ3JGMkxQcE9oX29zQ2o5dnN1N2NlRnNJb3Q0S2tDeGN0M0JYdnNOeDhqTC1Sb3dlVTY4QmVWRzdyNTh5TUVXazNYUjVGT1hfMlQxc3pNNE5GdkdZVUtGd3ZCQzVTN2FZb1ZxRTNaanNqaElTMVV6QjJSaUtvNmF6RmF6dThJejRPYXVkMmFsUUdldVhiS1N4R0ZSYWtrU0xsUzlFNjRSeXlyaUJuRG1obUJDOVlQdUotc3JDOGhKRXdSdHVSWDFPWnJ30gGjAkFVX3lxTE1yaG85WElMV2lGdS1WNHBjbDZDYzQ1SnFYVzJGME44bGdHVmxZMXd0Y0Y1Z0lrbHUxVk01b1BMdDQ5Tm9BZ1BzN2xLRVYwUDB0QTFXemIxYjBXNnk3NWVLRHRhMUF2NXdROVcyZU5CZGItMUM4eml0Y2lGN25VMkd0ZW1ZZVdNREkxQ1B3dnJWYXBzT0VpTWtiRnNoaEhhdHVRM3RpbzIwb2ZIUGxKc0tWLW9fMmN1ejNvUS1uaTJ4WU9RYTBYbDdHT0RISGNESTVfVnFFS3lXN2xyYTFKNVJoQXNVck5wOWFMcURXR3ltNlZMaXhMUUFyeUY1YkNJVml5N3I1bmI4ZVJ2cFlsRFRvemNOX2FLdjBPZmR0X2kwamFDTQ?oc=5",
+    "source": "The Times of India",
+    "language": "en",
+    "published": "2026-12-22T14:49:00+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "Lo que más “asusta” al CEO de Microsoft AI, Mustafa Suleyman, de Silicon Valley: los “tech bros” que quieren vivir f",
+    "summary_es": "Lo que más “asusta” al CEO de Microsoft AI, Mustafa Suleyman, de Silicon Valley: los “tech bros” que quieren vivir The Times of India"
+  },
+  {
+    "id": "16eaf312750c",
+    "title": "8 Best AI Governance Tools",
+    "summary": "8 Best AI Governance Tools Dataconomy",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyWUdOZ2NmU1l3Sl96MmdUcFJuSXduSnlRVmRqZ1dCV0Q4LUFKTlJqZnVSdnZ3T1ctS0lfWG5MSGtSMjNxSzgyUUZjendNZFFTRzQ4T3RabGI3ak5NUmlNN1B5OUFNbFhXMlZZczNR?oc=5",
+    "source": "Dataconomy",
+    "language": "en",
+    "published": "2026-12-22T14:19:45+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "Las 8 mejores herramientas de gobernanza de la IA",
+    "summary_es": "Las 8 mejores herramientas de gobernanza de IA Economía de datos"
+  },
+  {
+    "id": "c65e0c7b7dfa",
+    "title": "LastPass Advances Secure Access Mission with New AI Governance and Product Innovations",
+    "summary": "LastPass Advances Secure Access Mission with New AI Governance and Product Innovations Business Wire",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVE1BSFd6My11RDd1SVk3Xzl2dV9nc3ZTbk1iQ3B2NXVOMVJzTm4ySmh2WXFKdnB0T3NMdURWWXVVVXhfb0MxSGEtWXlISWpQcWxLNW1NMjZfM1RhZEQwWTVqcjZ5aWoxODc1bF9CeW5qMDdvUTRQcHFjVTZFT2dQdm1SV3F1ZHdJWFZPQ0ttbXVVZE1EZUlwOG9zblFuTEJFaWNlanA4Z3hZaFBNWEgwLUJKZzRuZERVeFE3cTZ5NERPWTJtdmRFSlJPbFV6WEpfMTFuY0d0MjA3Nmc?oc=5",
+    "source": "Business Wire",
+    "language": "en",
+    "published": "2026-12-22T14:00:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "LastPass avanza en la misión de acceso seguro con nueva gobernanza de IA e innovaciones de productos",
+    "summary_es": "LastPass avanza en su misión de acceso seguro con nueva gobernanza de IA e innovaciones de productos Business Wire"
+  },
+  {
+    "id": "8ffba4463922",
+    "title": "AI governance for asset managers",
+    "summary": "AI governance for asset managers RSM US LLP",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSDlBcVBjV09xbTdRZmI3eFdFaWtnNkc1b3hLd243N1hKMzBEMEl1RVZENXhXd05WV1dIdmZpb3pzX0tVMlNGM3NOU0QwMzRLWEhCOUtlMHhDa0lRMkw3ZDM1ZVNGVTZnV1h0OEhBYzQwbVVJWENOb1A3SkpydEp3YjJ2anhzTzE3d21yNXhRSGdueDZYWDVNWg?oc=5",
+    "source": "RSM US LLP",
+    "language": "en",
+    "published": "2026-12-22T12:57:04+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "Gobernanza de la IA para gestores de activos",
+    "summary_es": "Gobernanza de IA para gestores de activos RSM US LLP"
+  },
+  {
     "id": "0555f95d03c0",
     "title": "Sudan Urges Greater Role for Developing Countries in AI Governance at Shanghai Meeting",
     "summary": "Sudan Urges Greater Role for Developing Countries in AI Governance at Shanghai Meeting The Diplomatic Insight",
@@ -352,6 +648,26 @@
     "date_added": "2026-12-22",
     "title_es": "La demanda de formación en gobernanza de la IA se disparó en 2026",
     "summary_es": "La demanda de formación en gobernanza de la IA se disparó en 2026 ESG Dive"
+  },
+  {
+    "id": "87fb1c6eb91f",
+    "title": "‘Scary Stuff’: AI Experts Say OpenAI ‘Wedding’ Incident Is Darker Than It Seems",
+    "summary": "‘Scary Stuff’: AI Experts Say OpenAI ‘Wedding’ Incident Is Darker Than It Seems HuffPost",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdlhrZWZfQndNQ1RxLUt5aUc4dGk2T1dCbGtmcmQtUXFHT3RpZ1lhLXVoSXFDZXVrMFlDbEpPNVBTaUFJdC1pRTFyenNWalQ4SnFHdU5XOE94T01iY2FsZEh5VWd6VXZEUm1iQXBKN2h2ZnB6N2ZNdEhiaWpMdDJ2ZEE1TE14Yml5UWF6eDZCRjdlc1RhaGpkU2o1U1BCdXFjSGttYlRsS3RwMnp1aXc1dHdnc29IRXRpUS1oeWhYcEJFU0RPdzZfYTRSeTJNaXlTMnJnYmU3WTXSAd4BQVVfeXFMUDZiOVJSczJYb2lIbFhnWVN0Mk95RnJtSGp3cEVaS21BWHlsNGFIOTd4ZkoyUksxS2xQd0R6OFpleEVwWjdRdVNxQ1FwSU14VDlUM3liWlh2bmZWRnRUT1E1MUdZbDVOZExjdEFxNEc2V0lDLWVYamVhOE8xbzk2bXFnXy0tNFVHQlVmOXRrT0tJVmR0Mk1VMy1kODF3NGo5d3hiYk1xdzJhWjB5dG4zMVRRSEpBcDNlSnBsLVhEUGg3a2dGS1NLUmFaX0ZxTkdVcVg2aXNsYXg2YnBzNWV3?oc=5",
+    "source": "HuffPost",
+    "language": "en",
+    "published": "2026-12-22T00:00:19+00:00",
+    "feed_name": "Stuart Russell (English)",
+    "thinkers": [
+      "Stuart Russell"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "'Cosas aterradoras': los expertos en inteligencia artificial dicen que el incidente de la 'boda' de OpenAI es más oscuro de lo que parece",
+    "summary_es": "\"Cosas aterradoras\": expertos en inteligencia artificial dicen que el incidente de la \"boda\" de OpenAI es más oscuro de lo que parece El HuffPost"
   },
   {
     "id": "696d84104ca7",
@@ -722,6 +1038,26 @@
     "date_added": "2026-12-22",
     "title_es": "Cumplimiento del DPDP y el imperativo de una gobernanza responsable de la IA",
     "summary_es": "Cumplimiento del DPDP y el imperativo de una gobernanza responsable de la IA ET CISO"
+  },
+  {
+    "id": "8492892b3c03",
+    "title": "OpenAI says it paused use of model after it began training ‘daughter’",
+    "summary": "OpenAI says it paused use of model after it began training ‘daughter’ Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY18tcmhDd0NrRVZFcXVvRnIxSHJZOHJUMzFDZ1h1YkhTc2pmZzhTcGRrcHR4em5VamZWU0djMXFRb2ZPSjBhSXNQVy1BdDZtRXlIRm0wRjd5Ymd3Z215ZnkwWS14WjBIM1pLdlpTb3FCdXRPWFAxbWlBclQ1U1NkREh1TVA0cHZOaWhjVkExRmY4TVpsdkVGTG9ZYlhUc241MV8wNnFpSUp5anRLcTBOWFFn0gG3AUFVX3lxTE1oWEQ4YUFlcVNZOW9fYVZUdFQxUE1DLUxqQk11M3JyN1kwRVJsSnVzdENKVXFGcnhvRVRFWHRRd3ExYk5zbGU4dXRKeGYyX0NnbFo2VHBkOUdMQVI1Tkg3cDBNOWlyaUUweFctVElCMjI5Mkh1ZGIxaGpQeTByT2haT0dZV2oyTFJ4VnNBSGJaV3pZNnJPRzNiTjBWNXlXMzA4TzlPdG9Rdm1oUEFnSGdtMWZEOHp4dw?oc=5",
+    "source": "Al Jazeera",
+    "language": "en",
+    "published": "2026-12-21T03:15:13+00:00",
+    "feed_name": "Stuart Russell (English)",
+    "thinkers": [
+      "Stuart Russell"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "OpenAI dice que detuvo el uso del modelo después de que comenzó a entrenar a su \"hija\"",
+    "summary_es": "OpenAI dice que suspendió el uso del modelo después de que comenzó a entrenar a su 'hija' Al Jazeera"
   },
   {
     "id": "fe14ad4b1417",
