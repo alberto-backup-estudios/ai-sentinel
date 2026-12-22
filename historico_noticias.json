@@ -1,5 +1,395 @@
 [
   {
+    "id": "696d84104ca7",
+    "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
+    "summary": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVjk1a3drd0dXZUw5ZUwwVDhiRlNFdjlGRUphREw5UjduV2duYUQ4c21Obk81UXNzSy1JNlRqcWx4ZUdVUEpheGdEOWw3dlZ4WWJld1kzWjVUZWhwQno1dnJsdEY3Z1VGVThxU3NTUGNlU250LTl0dzdrZUQ0MHV2VTlaTUtETE9FcmJ6YnFBRjJ3Mm9Da2NjdmRfX2lid1Qyd1ZrWV9iY1ZBZWVHb2hzZ1YtSWxFaFU?oc=5",
+    "source": "The Motley Fool",
+    "language": "en",
+    "published": "2026-12-21T23:45:01+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "La fusión SpaceX/Tesla está cancelada (por ahora) y Microsoft quiere más seguridad en la IA",
+    "summary_es": "La fusión SpaceX/Tesla está cancelada (por ahora) y Microsoft quiere más seguridad en la IA The Motley Fool"
+  },
+  {
+    "id": "54c28b5b1d47",
+    "title": "Human-AI Governance: Why Governing The Technology Is No Longer Enough",
+    "summary": "Human-AI Governance: Why Governing The Technology Is No Longer Enough Yahoo Tech",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMno5dzdPTnBvMFIxZ2VITk95THJGTHRWdjQxMzg4OHF0STRnS1JZbjlGc0RJZlQtUktlUmFhZkRSYWM5Rk0wbktGTHgxTFZSdFgyeXFqLXViZE9uNnpxN0lRLWk1T3JxNktadmM2bGtfd096VFFhODhNMmtBTFZZdkZjX05CR1kxNVNF?oc=5",
+    "source": "Yahoo Tech",
+    "language": "en",
+    "published": "2026-12-21T23:35:36+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "Gobernanza de la IA humana: por qué gobernar la tecnología ya no es suficiente",
+    "summary_es": "Gobernanza de la IA humana: por qué ya no es suficiente gobernar la tecnología Yahoo Tech"
+  },
+  {
+    "id": "acb754320e99",
+    "title": "What to know about an AI model that veered from directions to create an agent 'wedding'",
+    "summary": "What to know about an AI model that veered from directions to create an agent 'wedding' Dayton Daily News",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZmRxazNHcDVnZzBuTklUWUR6V3NvU1o4SVQzRzRTQVIyV25rcnlBOWJBRDdNRHNaSEt0cEhibWt3S1ZXS2t4ZTZ2Z1hUYmZKaEpYV3FSUDNLYnJ3emJmVEZfMkNmTzBDZWNNMGtRc196aEJ4MXljeTVhUzlxM3duRHVhUXdRU05rS2pKSWVrTU9wRHNDelNXMkpISklyd2FyTElmbmVIUVJ1SVpYWEtWcE5abkpIUEZEZ2VpYWlQbjVNWjV2X0RPMFB2UExPUU9odGFVUnhZZ0hYSTNUWUhvS2xudlZqUVZ2a0xuS0dzVmZ1am9pQjBkZE9PX2lmWnJkOVE?oc=5",
+    "source": "Dayton Daily News",
+    "language": "en",
+    "published": "2026-12-21T23:09:12+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "Lo que hay que saber sobre un modelo de IA que se desvió de las direcciones para crear una \"boda\" de agentes",
+    "summary_es": "Lo que hay que saber sobre un modelo de IA que se desvió de las direcciones para crear una 'boda' de agentes Dayton Daily News"
+  },
+  {
+    "id": "95c6b3c76f1a",
+    "title": "OpenAI agents’ reported virtual wedding draws attention to AI safety risks",
+    "summary": "OpenAI agents’ reported virtual wedding draws attention to AI safety risks Fox News",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wN1ktVzRjVk9iNkZQUzhpVXVWY3pPZEpGdWdvYmtIdjlzSTBCX1cxMXkxaEQzQUNlTEEzT3lEQ1dCUWNCZXdYeEJ0OVgyZFg2YV93dVRB?oc=5",
+    "source": "Fox News",
+    "language": "en",
+    "published": "2026-12-21T22:44:04+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "La boda virtual informada por los agentes de OpenAI llama la atención sobre los riesgos de seguridad de la IA",
+    "summary_es": "La boda virtual de los agentes de OpenAI llama la atención sobre los riesgos de seguridad de la IA Fox News"
+  },
+  {
+    "id": "acb09550ed73",
+    "title": "Open AI AI Safety",
+    "summary": "Open AI AI Safety The Herald Journal",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb0g0MVp0NWpDc1ctUm5Gd0lqdmdoYWZfZkRXRnN6REY5UF9xWjl1emZmb1FiQlI4MnRVSFAyMHNCUnBJak1IZkNVRHJ5RjVRNnNuZXZsTlFHU016YzRCbzJ3bVJfVEJocWFtN2tHVE1TUVEzcnl4SEx3YVFEdTVwd3JrblJQSnhXbWxHRWs5NlpZRWZPUTVZekY4U2Q0UHhlNHp2aA?oc=5",
+    "source": "The Herald Journal",
+    "language": "en",
+    "published": "2026-12-21T19:54:29+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "Seguridad de la IA abierta",
+    "summary_es": "IA abierta Seguridad de la IA The Herald Journal"
+  },
+  {
+    "id": "0f27b16417ff",
+    "title": "Frontier Model Forum Adds NVIDIA and SpaceXSI to AI Safety Work",
+    "summary": "Frontier Model Forum Adds NVIDIA and SpaceXSI to AI Safety Work Unite.AI",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQnpVWG1hNDgzN2tLUHdDRlg5Q1R5T0w3cGY5SzZvZUJjNUp2N01pNGhkeEZsYVFSay1la1lvekhJcHJqTXluRzJQYVlJQlZHZGM4bHhXa0lXWExIem9XbTdrbDk4RjlpQy0xc01zTTNUbkdETi1WUnB4T2pldGFSbFNGazd1b3BqbVNUSW1n?oc=5",
+    "source": "Unite.AI",
+    "language": "en",
+    "published": "2026-12-21T19:52:03+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "Frontier Model Forum agrega NVIDIA y SpaceXSI al trabajo de seguridad de IA",
+    "summary_es": "Frontier Model Forum agrega NVIDIA y SpaceXSI al trabajo de seguridad de IA Unite.AI"
+  },
+  {
+    "id": "23bf1c1a80b9",
+    "title": "Why Data Retention, Privacy Compliance, and AI Governance Are Now a Single Discipline–and a Single Risk",
+    "summary": "Why Data Retention, Privacy Compliance, and AI Governance Are Now a Single Discipline–and a Single Risk JD Supra",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU3lHRkVueWRQV1Bkc3dwRi1LanI4OE5FdzJSdUt4b0ZrSG04RjFqNlA3NU15M1piNE9rV1RCNGpXanN3M2tGLTd2bzVMQTl5eF9Jcml4RmZDVDM4ZXVkRFBfM1htUnk0aDdkWWFXNU9vYlpRVlQ2aG9GUGZtRUpfMzhxTHU3a1E?oc=5",
+    "source": "JD Supra",
+    "language": "en",
+    "published": "2026-12-21T19:40:40+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "Por qué la retención de datos, el cumplimiento de la privacidad y la gobernanza de la IA son ahora una disciplina única y un riesgo único",
+    "summary_es": "Por qué la retención de datos, el cumplimiento de la privacidad y la gobernanza de la IA son ahora una disciplina única y un riesgo único JD Supra"
+  },
+  {
+    "id": "012a5d024e33",
+    "title": "Attorney General Jackley AI safety and privacy in bankruptcy sale",
+    "summary": "Attorney General Jackley AI safety and privacy in bankruptcy sale KELOLAND.com",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYXN6dUVLVHV0STM1T3BBMmVtWmszZUF6c1JtUU1HRElRaTJNbG54Y0w1eFdaRFNDN1dmdzVZUk1lRnBhUnVUQWtwS3d1V1dkdllQdEhnaXlPVzVqd2VkV1FfemdVTjNVX2JnZDAweVZ2MjYtcVlyVkJmOGMyWjZLdDUzXzhEMEVnZGlFNVQ2STNoTWZnUm9wa2ZFczh2UUN5a2dOUkZSX1praknSAbABQVVfeXFMTk13M0Jtbzl2TWFrTTFHUkpIYVdsdHFlMEExYnQ5d0k2NjNUTUJHZHc5WW53dDBBVktZakR3WS0yNy1ZbmpuMThoSG9LRFdkV3VpdFlYNzc1bU4tU0w5VDNvR18zSmxNS2RPTlNmS2FPZEUtbVJzX3V2d2lOOHBBeWlvX255UjdHRG1KeFgxNUJvZTBad0VoenZiaFBGZG1lc0xOdjVhM2FWSXdXSFh5UEU?oc=5",
+    "source": "KELOLAND.com",
+    "language": "en",
+    "published": "2026-12-21T19:27:57+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "Seguridad y privacidad del Fiscal General Jackley AI en la venta por quiebra",
+    "summary_es": "Seguridad y privacidad del Fiscal General Jackley AI en la venta por quiebra KELOLAND.com"
+  },
+  {
+    "id": "91be81e7c5e0",
+    "title": "Google suma otra dimisión por la seguridad de la IA",
+    "summary": "Google suma otra dimisión por la seguridad de la IA MuyComputer",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUkVxYWI3VnVIM2tYaWNwaTRqM253amUwWUFNNk16eWI0WWF0cWpXOWNqZzNXUllIMU1SNndPWk04dWtLSUY3VkhkRUtBbFFjVEl2VWkxbEJicDZSOVA4WXRLbmJaT3d4WjlmbUd2eF9rUEhxQVBOSF9fVlhvZ2hGdmlEQkNNb1BYYjVwelJSaC1ET2EtR1pSVVVIMA?oc=5",
+    "source": "MuyComputer",
+    "language": "es",
+    "published": "2026-12-21T19:14:46+00:00",
+    "feed_name": "Seguridad y Riesgo Existencial (Español)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "Google suma otra dimisión por la seguridad de la IA",
+    "summary_es": "Google suma otra dimisión por la seguridad de la IA MuyComputer"
+  },
+  {
+    "id": "d144c2cc6863",
+    "title": "Attorney General Jackley Secures Privacy and AI Safety Protections",
+    "summary": "Attorney General Jackley Secures Privacy and AI Safety Protections South Dakota State News (.gov)",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUxYOUlEaUR4Q3hoT1ZBYTh1d2VMRk5aWE9YN1NJa09teno2Z1ZqM1Zkem9SRnBkVHNtUmp5Y3NQRWZNNVpnRVJfT0JQejFwXzRWMkp1Mm5KWXItWHI5Ul9LTmdlUVZVVm1mMDM1UmY2U3cwM3hya3pWUGJMZlp5MXpEVnRUdlVteWFBamVxV0V5Zw?oc=5",
+    "source": "South Dakota State News (.gov)",
+    "language": "en",
+    "published": "2026-12-21T19:13:09+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "El Fiscal General Jackley garantiza la protección de la privacidad y la seguridad de la IA",
+    "summary_es": "El fiscal general Jackley garantiza la privacidad y las protecciones de seguridad de la IA South Dakota State News (.gov)"
+  },
+  {
+    "id": "fca9fc6de589",
+    "title": "Google DeepMind researcher resigns, warning of an ‘AI Chernobyl’",
+    "summary": "Google DeepMind researcher resigns, warning of an ‘AI Chernobyl’ NEWS.am TECH",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QYmpxbUc0SjczaTh0bDU1LTM3V1VNV28xY0tuVWplSDRXU2Qxc1F5Zk5kdFNxd0tSMHpXS2gzWEpIdmtSdXQ0bQ?oc=5",
+    "source": "NEWS.am TECH",
+    "language": "en",
+    "published": "2026-12-21T16:20:00+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "Investigador de Google DeepMind dimite y advierte sobre una 'IA Chernobyl'",
+    "summary_es": "Investigador de Google DeepMind renuncia y advierte sobre una 'IA Chernobyl' NEWS.am TECH"
+  },
+  {
+    "id": "34ccf242c602",
+    "title": "Anthropic Sinks 10% on Nasdaq-100 Debut as Index Buying Fades, Yann LeCun Says “Time to Declaude,” Per Unusual Whales",
+    "summary": "Anthropic Sinks 10% on Nasdaq-100 Debut as Index Buying Fades, Yann LeCun Says “Time to Declaude,” Per Unusual Whales TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaHU5dXl3aDhHX0VnQ1FnY1Y3OV9MWU5Ea0JidlgtMTZoU0Q4M2xFVTFXNzBIVWw4X2x2a2kteGNfNGc2NENPZXp6QXoxckEyRWhqZG5rMFFrQi1QSmZtdF8zUHhzbWoxWmdsV0k5NDd6T3M3OXktMkJTYTBYTTVRc1k2LVZGUXBzT25UZzhwXzFMV1l6SzljbTNXakRCYUc4SWN1QlZ2U3hMNDhENGdZTmhOLW8xLWFGdVpwSkpyeTVtY05Ienh3Vjg4ZWJyTmRINzBzbQ?oc=5",
+    "source": "TIKR.com",
+    "language": "en",
+    "published": "2026-12-21T15:22:53+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "Anthropic se hunde un 10% en su debut en el Nasdaq-100 a medida que se desvanece la compra de índices, Yann LeCun dice que es \"hora de declamar\", según Unusual Whales",
+    "summary_es": "Anthropic se hunde un 10% en su debut en el Nasdaq-100 a medida que se desvanece la compra de índices, Yann LeCun dice que es \"hora de declamar\", según Unusual Whales TIKR.com"
+  },
+  {
+    "id": "5aca29e808a9",
+    "title": "Llega #DeClaude, LeCun y más programadores contra Anthropic",
+    "summary": "Llega #DeClaude, LeCun y más programadores contra Anthropic Pasquale Pillitteri",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORXZmeEdUMU9iS05nd3hNLTVvb243T3RRYlpZYXBnQjA0RmtFWnBKT2FPbDczdTB6N3B2VVBkUVZ4VEp2Q3hiQ1pkRHBMU29HajFzN3ZYblpOR3ZpcndaRmNMbElKVmxBTThvZGVNWTg4Zk5zNEY1M0NVQnhacXpEVEdJenZ2bFZGMS1xOXA0dVVaUHBJTUhmU1dMRWdySGR3RXVZ?oc=5",
+    "source": "Pasquale Pillitteri",
+    "language": "es",
+    "published": "2026-12-21T14:45:18+00:00",
+    "feed_name": "Yann LeCun (Español)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "Llega #DeClaude, LeCun y más programadores contra Anthropic",
+    "summary_es": "Llega #DeClaude, LeCun y más programadores contra Anthropic Pasquale Pillitteri"
+  },
+  {
+    "id": "3e722c2eaf6e",
+    "title": "UN General Assembly adopts resolution on AI governance",
+    "summary": "UN General Assembly adopts resolution on AI governance Digital Watch Observatory",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43UjJmUWpYUVpOam1iVUVPa2hzb2Z2TXRXN0ZBS0JfZjFLT0o2OFVvZkNMYzhUZkdMWFRyQnppZ1VQSExudC0xaVlMUmFhbjV6ZUdpcVB5TFZOcEtBMmh1UUh3Q2xNSUtBVERwXzdLZEFjQ0tMS3BsRE13?oc=5",
+    "source": "Digital Watch Observatory",
+    "language": "en",
+    "published": "2026-12-21T14:36:08+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "La Asamblea General de la ONU adopta una resolución sobre la gobernanza de la IA",
+    "summary_es": "La Asamblea General de la ONU adopta una resolución sobre la gobernanza de la IA Digital Watch Observatory"
+  },
+  {
+    "id": "87f8059e248c",
+    "title": "An AI Governance Checklist for Mid-Market Companies",
+    "summary": "An AI Governance Checklist for Mid-Market Companies Charleston Gazette-Mail",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa0VyNkpaRHljRU1MTkxYcDZEX2lFNTZOUFBEc0FReG93NTBDRFhZbkY2T3p4ajV3T095QVo5TXc2Q1hCR3RwU1JUWWgtOWVfaDhwS1ZJZ2o2emR5MWRnQld3ZFlRZzl5TWZaVl9WOWRwTnkya0F3ZnFtemUtbnp3eVI5Q1JuVTcwaGM4NlR3OW5lWnBJbjhQOFYzemYtMllSWVp4WTNraEg4ZmExbTR6Sk5vakN6RUdCZzlnQy1sNWcwQmc3UmU0ZDdOb2EzMVdQQVN0dWlCRUkzaUlkOHRsV0xSYUY?oc=5",
+    "source": "Charleston Gazette-Mail",
+    "language": "en",
+    "published": "2026-12-21T13:36:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "Una lista de verificación de la gobernanza de la IA para empresas medianas",
+    "summary_es": "Una lista de verificación de gobernanza de IA para empresas medianas Charleston Gazette-Mail"
+  },
+  {
+    "id": "0f031aee4e94",
+    "title": "A Chinese robot crushed the world badminton champion, but he found its weak spot",
+    "summary": "A Chinese robot crushed the world badminton champion, but he found its weak spot NEWS.am TECH",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0dmZSX2hSYkU4aHc3bFRuYnJFSjVPam1wUFZMQkw2WHFKX04yTlYyNTNtUW55VTRFVjYtUnJ6ajRCZlYzb01STg?oc=5",
+    "source": "NEWS.am TECH",
+    "language": "en",
+    "published": "2026-12-21T13:01:00+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "Un robot chino aplastó al campeón mundial de bádminton, pero encontró su punto débil",
+    "summary_es": "Un robot chino aplastó al campeón mundial de bádminton, pero encontró su punto débil NEWS.am TECH"
+  },
+  {
+    "id": "3cea93ea3a43",
+    "title": "Gartner Finds Only 41% of Organizations Have Formal AI Governance Frameworks",
+    "summary": "Gartner Finds Only 41% of Organizations Have Formal AI Governance Frameworks Petri IT Knowledgebase",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAySzViZTFUZ2VjRjVZcXMyc0lleEd5d1VQZ2VHOEcwVVFXYUtTY0ItWlhZVnV6czJlMldYZEV0aFgya1pvZmJGeDVkcXV5bS1RNW9nem9aamZRRkdxWUxDU0QyeC1sUQ?oc=5",
+    "source": "Petri IT Knowledgebase",
+    "language": "en",
+    "published": "2026-12-21T12:50:20+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "Gartner descubre que sólo el 41% de las organizaciones tienen marcos formales de gobernanza de la IA",
+    "summary_es": "Gartner descubre que sólo el 41% de las organizaciones tienen marcos formales de gobernanza de la IA Petri IT Knowledgebase"
+  },
+  {
+    "id": "b61d6a0f6a33",
+    "title": "China urges WAICO members to work together on equitable AI governance",
+    "summary": "China urges WAICO members to work together on equitable AI governance 巴士的報",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS08zRXJ3X2I3WlVRanZEZHlqVjNGWTlYMVBZVTgzMG4wYkpWa3ZhYk5ndnh2TWJlWjA0eFFlVWJ0T0w3bEphVkpWbC1UUHV4M1dzWXoyT3RnSHk1WlJmLUhrQ2Nqd2JCLWJmYm5ySW1pUENnWkVLbmJjZ29ZVldRUU9oSlBEa1NwejFzejhjRGZqTEZCYjB5SUpXbm1UMW12eXZnU3E4YjlEdFZBc2RsSUQ2YlRSSmRLcTdGanhR?oc=5",
+    "source": "巴士的報",
+    "language": "en",
+    "published": "2026-12-21T11:41:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "China insta a los miembros de WAICO a trabajar juntos en una gobernanza equitativa de la IA",
+    "summary_es": "China insta a los miembros de WAICO a trabajar juntos en una gobernanza equitativa de la IA"
+  },
+  {
+    "id": "82aa1be1b109",
+    "title": "Resumen semanal: AMD prevé un crecimiento trimestral de la IA y que la demanda supere la oferta hasta el primer semestre de 2028",
+    "summary": "Resumen semanal: AMD prevé un crecimiento trimestral de la IA y que la demanda supere la oferta hasta el primer semestre de 2028 TradingView",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kejRpMG9UMXl6YTJxeUYyQkxwWngyd2JTcGJOeE5faUdBTVVybk44UXBSZjlaY1B6ZTRUa3RaT2xSWWJGTlNGR0VEb093NTQ0c0VOZXh2UWRkTkdtR3RaUTdvQWxiZU9FemhTOQ?oc=5",
+    "source": "TradingView",
+    "language": "es",
+    "published": "2026-12-21T11:00:00+00:00",
+    "feed_name": "Fei-Fei Li (Español)",
+    "thinkers": [
+      "Fei-Fei Li"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "Resumen semanal: AMD prevé un crecimiento trimestral de la IA y que la demanda supere la oferta hasta el primer semestre de 2028",
+    "summary_es": "Resumen semanal: AMD prevé un crecimiento trimestral de la IA y que la demanda supere la oferta hasta el primer semestre de 2028 TradingView"
+  },
+  {
+    "id": "06194c4d14e5",
+    "title": "DPDP Compliance and the Imperative of Responsible AI Governance",
+    "summary": "DPDP Compliance and the Imperative of Responsible AI Governance ET CISO",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ3pXWTBuV0RvOHpKNG54OE5IU1g3V1RKSlhaQ0E3SGNPRy1Md2dqYVoxVXBpalN5NU9xVGQ5WUFhYTFVc1UtNHl5Ti1jaG9rR2t4c05TQi1xZUZhUV9rcy0tTmZjYkx0QlgtLXZtTlhiRWJRd2c2R3ExX1ZqVmQtdE5udk5wQXNjT2FONmtnZXR5dzdteUxDNkk1RjBBU2RjZWdBdkJYQWY0LVNLWlZBb2U3N2hsQ1FTWWFUclJNWdIBxAFBVV95cUxPXzFEZE9wMkZtS1NOaTNjR2lyVDNjZy1xanlQTzdUWUMxNkNNcWRpZ040S3JrendXeWFvLU9qZ3MwdGVGcnRucHA1ejEtZFdLRlZVaGZoMV9oNjlsb2tENV9LNGRITHpad3JseFl6UFEwSzE5eHBya0VINHl4XzVZdnpHSXJsYWljQk9JQ2JZWmFHSUNZYy1hMHJCYXNWbVVhYWh6TDFxWm0zUTNLVzNBUGdlQnhJWUlfdXhuSXh1SGF2c0ZL?oc=5",
+    "source": "ET CISO",
+    "language": "en",
+    "published": "2026-12-21T06:35:53+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "Cumplimiento del DPDP y el imperativo de una gobernanza responsable de la IA",
+    "summary_es": "Cumplimiento del DPDP y el imperativo de una gobernanza responsable de la IA ET CISO"
+  },
+  {
+    "id": "468e94672c6c",
+    "title": "Nobel Peace Prize Winners Urge AI Engineers to Quit If Models Become Too Dangerous",
+    "summary": "Nobel Peace Prize Winners Urge AI Engineers to Quit If Models Become Too Dangerous Novara Media",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPak1RQ3B0NnUxaVl3ZGZwS2RwTGRGdXhJcm93Ym5GQ1hsZjBENFZRQy1CUU1IRUpOZEhMNDJqQWM3T2R0ZDBleHFNOXpGcUhVODM1U3NMbWhPeTByZXEtRnBnay1XS2E0Nk1vZjV4YTJmNGRGQVAwakNNMkhTNl9VV3JpZHd2blRhbGpyZTlIbjdrSkJIUW9lWW4zYUUzNTRaOEYtMy1UU2E1emVCUHZwejBiRmc3c2NlQWc?oc=5",
+    "source": "Novara Media",
+    "language": "en",
+    "published": "2026-12-08T20:03:44+00:00",
+    "feed_name": "Stuart Russell (English)",
+    "thinkers": [
+      "Stuart Russell"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "Los ganadores del Premio Nobel de la Paz instan a los ingenieros de inteligencia artificial a renunciar si los modelos se vuelven demasiado peligrosos",
+    "summary_es": "Los ganadores del Premio Nobel de la Paz instan a los ingenieros de inteligencia artificial a renunciar si los modelos se vuelven demasiado peligrosos Novara Media"
+  },
+  {
     "id": "91ef7f778acb",
     "title": "Scientists develop new graphite that could cut battery charging time to four minutes",
     "summary": "Scientists develop new graphite that could cut battery charging time to four minutes NEWS.am TECH",
