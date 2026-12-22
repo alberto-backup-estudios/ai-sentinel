@@ -1,5 +1,359 @@
 [
   {
+    "id": "0555f95d03c0",
+    "title": "Sudan Urges Greater Role for Developing Countries in AI Governance at Shanghai Meeting",
+    "summary": "Sudan Urges Greater Role for Developing Countries in AI Governance at Shanghai Meeting The Diplomatic Insight",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWY0NnZjZXh4SDF3VFpTWjQyNkt1UG9hUTJ1WXBTUzZmMkZ0aVM5ZmpJRXp6emZ1ai1XazZlTFB0NFhaYU91V2VFNTY2bjNZN1RMMVkyV3VZZHI4U3JHc0FtVVlOd0JGbnNaMndDQjQxY292c0VtTDVyY1g1ZkdYc3lMUHBoaFNXbkU0Ny01b1lUVzV1aFg2cQ?oc=5",
+    "source": "The Diplomatic Insight",
+    "language": "en",
+    "published": "2026-12-22T12:10:30+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "Sudán insta a los países en desarrollo a desempeñar un mayor papel en la gobernanza de la IA en la reunión de Shanghai",
+    "summary_es": "Sudán insta a los países en desarrollo a desempeñar un mayor papel en la gobernanza de la IA en una reunión en Shanghai The Diplomatic Insight"
+  },
+  {
+    "id": "8e63dd750d79",
+    "title": "Senegal strengthens role in global AI governance through WAICO",
+    "summary": "Senegal strengthens role in global AI governance through WAICO Tech Review Africa",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYmNHcldPclFBVlpZYVlSMnpPSTNGNDRVT1JBSDhFT1BUOFBnaEJMMmxhaUowOUtzNVNTTDBiV2ctT0JLbFhlZGRXMFg1ZWF4dzYtOFp3NHVQSnZzc0pkNEoyUHd0SXlZdDlqRDI4allTXzN0akZvV2xmYVF5cVdNR1JrTDd3M1FveFp3MnNXb3RoR2duSlBtdW1sd2Z4MWxJMGVv?oc=5",
+    "source": "Tech Review Africa",
+    "language": "en",
+    "published": "2026-12-22T11:41:23+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "Senegal fortalece su papel en la gobernanza global de la IA a través de WAICO",
+    "summary_es": "Senegal fortalece su papel en la gobernanza global de la IA a través de WAICO Tech Review Africa"
+  },
+  {
+    "id": "3650838add30",
+    "title": "Agentic AI is a new challenge for AI safety. What will it take for monitoring to keep pace?",
+    "summary": "Agentic AI is a new challenge for AI safety. What will it take for monitoring to keep pace? UKTN",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HOEtKWmJZMEFCNU0tUU9PbS11ak5tcDVaTnV6aFJkOHZhRGozdTFQMUJ1dWtmbDZvcUdfUi04SzZiWWE2TE5IZ3NSUC12NlhIallyUWJuWG9IRXZEQmxUZ3ZhUU9Ub05wTUVlY2xsQzJLRVBFblFPUQ?oc=5",
+    "source": "UKTN",
+    "language": "en",
+    "published": "2026-12-22T11:16:27+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "La IA agente es un nuevo desafío para la seguridad de la IA. ¿Qué será necesario para que el seguimiento siga el ritmo?",
+    "summary_es": "La IA agente es un nuevo desafío para la seguridad de la IA. ¿Qué será necesario para que el seguimiento siga el ritmo? Reino Unido"
+  },
+  {
+    "id": "8df62173fc7f",
+    "title": "AI safety researcher discusses OpenAI shutting down one of its models",
+    "summary": "AI safety researcher discusses OpenAI shutting down one of its models NPR",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM29FckV6ODYyVnVzQkpaaUgtT1lZTTN5aVlHbW1zaDJKZXpUNVphcXpteE9NcFlvbmhpdkJ3N3dPREJFTE1SeDdhR19jRU9FS0JmUURjMkRXTXpuMktZQVMxN3lyZmxndjA1ME5xZk9XbDFxczJBR1k4bFpBZGRVMmRLc2FGZUEzOXhuVWFyUXhIcTVhc1JNdjBqWUMyS25OUlZ5ckg0b2FVaGlaR09YQUlFcFA?oc=5",
+    "source": "NPR",
+    "language": "en",
+    "published": "2026-12-22T09:46:08+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "Un investigador de seguridad de IA analiza el cierre de OpenAI de uno de sus modelos",
+    "summary_es": "Investigador de seguridad de IA analiza el cierre de OpenAI de uno de sus modelos NPR"
+  },
+  {
+    "id": "d6ed4d8892e6",
+    "title": "JB Pritzker Signs 'Strongest' AI Safety Legislation in US, Targets Big Tech With Independent Audits — Her",
+    "summary": "JB Pritzker Signs 'Strongest' AI Safety Legislation in US, Targets Big Tech With Independent Audits — Her Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcG5pVkhoWGpkU3Z1TXB5WnhtcG40NGM3QmRZbGJ6VHp1NGVnTEJNZXItNkRfblVIaFRlVTBBODFTY3lhaWxrcnJzbFV5QzhaX3o0REJBYkNaemNXOV9LUDhoX3NGVXVZOHA2QVg4dmFmbEFvdU4ycjBZRlBYR0l6aTBHWWZ4SGpENjBVS1NKTDF2YkJ6aktsbEJYQWVpUUl5c2paRjBFcUdfNGFacFlQclpDU1djMG9KcDN1bWhFcE4xWXBaTllCOFZmUQ?oc=5",
+    "source": "Benzinga",
+    "language": "en",
+    "published": "2026-12-22T09:28:11+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "JB Pritzker firma la legislación de seguridad de IA 'más estricta' en EE. UU. y apunta a las grandes tecnologías con auditorías independientes: ella",
+    "summary_es": "JB Pritzker firma la legislación de seguridad de IA \"más estricta\" en EE. UU. y apunta a las grandes tecnologías con auditorías independientes - Her Benzinga"
+  },
+  {
+    "id": "7d336367a103",
+    "title": "Microsoft CEO criticizes AI companies for fueling cyber threats and trying to profit from defending against them",
+    "summary": "Microsoft CEO criticizes AI companies for fueling cyber threats and trying to profit from defending against them NEWS.am TECH",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1pU0NobFNWbWk4eDBNeW5HUG9IRTltSGdSVlhfZmI5djZiMmItQ3llTFpXdndmZGw5ZFN5Vi1oZWR2WUg0ZXlDNg?oc=5",
+    "source": "NEWS.am TECH",
+    "language": "en",
+    "published": "2026-12-22T09:27:00+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "El director ejecutivo de Microsoft critica a las empresas de inteligencia artificial por alimentar las amenazas cibernéticas y tratar de sacar provecho de la defensa contra ellas",
+    "summary_es": "El CEO de Microsoft critica a las empresas de inteligencia artificial por alimentar las amenazas cibernéticas y tratar de sacar provecho de la defensa contra ellas NEWS.am TECH"
+  },
+  {
+    "id": "865c1f3137af",
+    "title": "OpenAI eases restrictions on AI models used by cybersecurity professionals",
+    "summary": "OpenAI eases restrictions on AI models used by cybersecurity professionals NEWS.am TECH",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01ZmdOWVRCQTI3Rl84T1NQM3Z3MHNBSTJOS0M0RzQ0ZjZhUHpyUzNpcDdEQk9JQjJHVTZqT08tLWFEZEp2NHFIMQ?oc=5",
+    "source": "NEWS.am TECH",
+    "language": "en",
+    "published": "2026-12-22T08:24:00+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "OpenAI alivia las restricciones a los modelos de IA utilizados por los profesionales de la ciberseguridad",
+    "summary_es": "OpenAI alivia las restricciones a los modelos de IA utilizados por los profesionales de la ciberseguridad NEWS.am TECH"
+  },
+  {
+    "id": "477b17b08b6e",
+    "title": "Key facts: Anthropic IPO filing cites losses; agrees Nscale deal; faces AI safety suit",
+    "summary": "Key facts: Anthropic IPO filing cites losses; agrees Nscale deal; faces AI safety suit TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb1ZVcG9HZkx5ME8xSXB0d2JOaFg3N1FvNEFWUkZ4NzVkcHJOXzFjY0IxSEpOcUlJMi1DZlFZbTV2RHpaT0lPS0NCaUFlSDg1Nm9QUnl4aFJyLWpLTzJWcjZZUi1OZmI1RFM1LWF3NDRYV1JWSHptMDY0UWFGUTlpRFRoT05nWThreDE4Sk1TbkpxRkNvM210ZVpkcXRTdjVQcU0zdDJCS3JYNkpuQTE3Qng1SGVIYjNYa2lyY0JxMHVDalAtM1prZkU0RkY2Tmxibk1xVkJlVGI2dXlSblE?oc=5",
+    "source": "TradingView",
+    "language": "en",
+    "published": "2026-12-22T08:00:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "Hechos clave: La presentación de una oferta pública inicial de Anthropic cita pérdidas; acepta el acuerdo con Nscale; se enfrenta a un traje de seguridad de IA",
+    "summary_es": "Hechos clave: La presentación de una oferta pública inicial de Anthropic cita pérdidas; acepta el acuerdo con Nscale; se enfrenta a un traje de seguridad de IA TradingView"
+  },
+  {
+    "id": "82eb6ebd815a",
+    "title": "Kunal Sood honours AI pioneer Yann LeCun at AudacityAI 100 Disruptors Summit exploring AI’s implications f",
+    "summary": "Kunal Sood honours AI pioneer Yann LeCun at AudacityAI 100 Disruptors Summit exploring AI’s implications f The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOWjV5UFpaTnM4MVoyWjdqZzQwYlJDNElrcVBRbFNBTjRRYmdlUlgtOE42T0JBWXRrb2J2YkF1aFpLVVg5emtuMjUyZlROaERaUmMteVdVWGxkRzdEMVFsTVVSVm03djBDT00yYTlRZC0wUS1XaVpYQWR5ZzJQN3dVbnZNMUxzU3cxX2xGMmZIejFueElvdENhVDJrVkVqTnhnU1BLWEt0Rl9YTm9WcVJkTWdTMDE1eFotTkFZMm1HSzM2Z1lEUkNtS0NjY2w1aHNYYXQxNVpsWGtwQzlWcjg4WkhySnlWcDV2RGkzSjhiUVJxb0pEcThJeExNLThuaU9STS1TYld2MkpQNEVuY2JJNF9UamN2TkNBa3JqYkVTTUotNkZ3bTFJRENKU294Z9IBswJBVV95cUxNWDBJbW1ienNNdWo5SXhJZDg0U0NydWFzb0EwWGE5Y290QzJ3ZVVMaXdfVlNmdEdEVldxSWc4SmpzMmgyUEdLaEl5dWtNWjBja1VBLWdKcVgtRUwtN1MwRFV1WnoyWmxaWjJBOEdOakxIVGVZOHdFRWhSWi10RzIxdTlzWEQta2JIUnpvUFFhQ1hTQ0NkZzdEdGk2TVFBU0w1Q1BTd05YaHBjb2pJV3hqTmJSaEtnRjJUY3cyQU1waGR6em00M1AzVTlUeVUyNVg2NkJxTmtqcWhIOGRoUEoycnI0V2tMMGt5WmdXNm5IUVc0Ri0wRU5uSlVSRVJqUGxNZHJBWUNSYm9ydmx3WDh4WTJYcVJGTUF3MEdiajZfTVZiM1BwNXZVaHcxa0p5OGtyZ2pR?oc=5",
+    "source": "The Economic Times",
+    "language": "en",
+    "published": "2026-12-22T07:58:43+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "gobernanza",
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "Kunal Sood rinde homenaje al pionero de la IA Yann LeCun en la Cumbre AudacityAI 100 Disruptors que explora las implicaciones de la IA",
+    "summary_es": "Kunal Sood rinde homenaje al pionero de la IA Yann LeCun en la Cumbre AudacityAI 100 Disruptors que explora las implicaciones de la IA para The Economic Times"
+  },
+  {
+    "id": "6199ac6829ce",
+    "title": "US senators oppose Nvidia-Hugging Face deal, AI godfather blames Anthropic",
+    "summary": "US senators oppose Nvidia-Hugging Face deal, AI godfather blames Anthropic India Today",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY0lDZTktNmQ1OURqNjRscFl2bG1ySXBycVAycEpaUGtWMng1ZndrNlJwSEVhTmVXRGxhN1RiR24yTXlmMGJ0TXY0X3FYcXFOOS00S2l4RVh4RUpmRlZJZTVQb2NvdkNrc2p2dlVPbDJsVUY4R25BRjA2cFdlNUVqWEtpSzB6TndxY1dGdDN3a2lHVm9PRmpLbEFDTmI4RXl3MnFkVVpHUmpzRjBwaUYyV2FsSTBud0JkSjE1eHR6RlVtUdIBxwFBVV95cUxPaWJWdXgyV2t6OXFkVjVoaUJhbms5YndUT1dkOVFiLTlBZEhFSVhRYVhRckE2UGRWaXMtU29nNjE3b281Vi1qSS11RHBOYnZnTHJfVFEzMUhsM01oTGNKWGJtNGgyVDNodXJ1aVpUWmYzODdSeloxZGQ1NVN6b2tqWmVuUFF5b3d0U3o1RWRPa041MGNqQ0Q3dG1kODA1TnNfV2VUV2l0LXNpY2QybFJsOVJyR2xxck9zRnMxSnFfeEVObzh5WFI0?oc=5",
+    "source": "India Today",
+    "language": "en",
+    "published": "2026-12-22T07:36:53+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "Los senadores estadounidenses se oponen al acuerdo entre Nvidia y Hugging Face, el padrino de la IA culpa a Anthropic",
+    "summary_es": "Los senadores estadounidenses se oponen al acuerdo Nvidia-Hugging Face, el padrino de la IA culpa a Anthropic India Today"
+  },
+  {
+    "id": "b81f6f3a78cd",
+    "title": "Illinois sets AI safety rules for the largest developers, starting Jan. 1",
+    "summary": "Illinois sets AI safety rules for the largest developers, starting Jan. 1 Mahomet Daily",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbkFTVHRJTmxUV2lCbDhKUnZFVWhmTVE0NkJKRWxDWDJKMmRfaHNxN0JpcDJCSUg3eG94Y3FEdmhyNzM4emxLSGQzdDhqVlZsYkZXcEdrTjhXRXMwQU1UTG0xOHpNMGk0VmJNQ1ZDWWYySlpwR3V5WUIzeW9sc0xqcGxXcE1kNVQxZ3BnNThsVUFQcU0yTF9aSnNlZ3hMQQ?oc=5",
+    "source": "Mahomet Daily",
+    "language": "en",
+    "published": "2026-12-22T04:57:46+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "Illinois establece reglas de seguridad de IA para los desarrolladores más grandes a partir del 1 de enero",
+    "summary_es": "Illinois establece reglas de seguridad de IA para los desarrolladores más grandes a partir del 1 de enero Mahomet Daily"
+  },
+  {
+    "id": "65b38eb99a05",
+    "title": "UN highlights importance of global cooperation in AI governance",
+    "summary": "UN highlights importance of global cooperation in AI governance 巴士的報",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUjNlVnplZFJnc0h3dDlHNkVVcGQ5aXc1eWhDRnJ5anlJZUtPYklCZTlKR0JLWktzZWNxY0Jad1R6YnhOMGFPcTktWFRLczJqa3ZyRG5tQmdFZG1XMVFQWlhPdGY5bng4a2RsVUp1bmF6bkR4S3o5UTV4U2VENFNfREx2SXdSMC1BbzdCT3FUZTl3a3gtd3BuR01NbUs3UU9adXlvS1FaYXpDbTg3aVpwUXdua0tTQQ?oc=5",
+    "source": "巴士的報",
+    "language": "en",
+    "published": "2026-12-22T04:05:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "La ONU destaca la importancia de la cooperación global en la gobernanza de la IA",
+    "summary_es": "La ONU destaca la importancia de la cooperación global en la gobernanza de la IA Informe de Bus"
+  },
+  {
+    "id": "bcf37bf3509d",
+    "title": "Anthropic's Claude Opus 5.6 And Sonnet 5.6 Arrive Amid AI Safety Concerns: Here's What's New?",
+    "summary": "Anthropic's Claude Opus 5.6 And Sonnet 5.6 Arrive Amid AI Safety Concerns: Here's What's New? Mashable India",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeGdZZWs2czQ4VjE1VC00S0hqcmd6d0VfWmJFTEt3LUp3ZklLZGlIVHBUNWd6Yms5MXphaEY4emJxN0JnOXZVTXFXTGxBaDFrVk9NZTNqSGVibW9QSk5xUWJqRVhTT3E4MW1LRDVWZ3JWYllYMlYtUjZTbk1fQ1FBRDZiN0o4Ni0yUzdGY0VhSU5Lc3FEUEpsRGNuaG9GRDI4Q1JtNGpoSWM2MDl3LXRXTHBqdE5vTExVY2s0REdLcw?oc=5",
+    "source": "Mashable India",
+    "language": "en",
+    "published": "2026-12-22T03:59:20+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "Claude Opus 5.6 y Sonnet 5.6 de Anthropic llegan en medio de preocupaciones sobre la seguridad de la IA: ¿qué hay de nuevo?",
+    "summary_es": "Claude Opus 5.6 y Sonnet 5.6 de Anthropic llegan en medio de preocupaciones sobre la seguridad de la IA: ¿qué hay de nuevo? India triturable"
+  },
+  {
+    "id": "e0c7ea4cc9d8",
+    "title": "An OpenAI model took it upon itself to write poems and plan a wedding. Here's what to know",
+    "summary": "An OpenAI model took it upon itself to write poems and plan a wedding. Here's what to know Springfield News-Sun",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNcVRGU2NmOGc0VlJaWmF0QlRnRGpQaWNFd3Z0RURtZWkwRXZ4RUM5dU9sQjR3UXNsRk1XQ3czM09URzdvaWxkdVFkVElrSnZlT0hsOUgyenJyWXRXVTg0VFhDWTBSajhmbWMxeTV5VkF6MWwyXzBZMXh6V0ZHdzkzeURjZERMdEpGbUJnSE4wUXhKSGRiVEZKS1N3bmUxZUhOZjZVU085X29PTjB3WnJaeEltNTdvYlk4WTdxcHRxdVdLZHk1VU94U0RVWHBDZXlKSlkzNDUtX1dKQjh6N0txNjZ6RVRiTU9MMzdyenBId2NxWE1jb2FiX1U1ZldGRzNYelF3?oc=5",
+    "source": "Springfield News-Sun",
+    "language": "en",
+    "published": "2026-12-22T01:50:13+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "Un modelo OpenAI se encargó de escribir poemas y planificar una boda. Esto es lo que debes saber",
+    "summary_es": "Un modelo OpenAI se encargó de escribir poemas y planificar una boda. Esto es lo que debe saber Springfield News-Sun"
+  },
+  {
+    "id": "e62aa9c05411",
+    "title": "AI safety concerns",
+    "summary": "AI safety concerns KTVN",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOU5HQjhwdUEteTVocFlkWFdWOWtnellTbUpvNTF6ZHl5TXZPUmMzREVTV3JZSWc1bmpOcE90bFlGQlBjSkxxOVpNLXJ3ak1Sd3otYTgwS1ppTkJ6aUk5UHV5NHZIbzBJazFsTF9SdU95bVc3ellES1ZldmI1QTZlUnkzMUNzenFLRExxekswbVI5Tmg3R2xYWXRVcjNHMEFhaFJmNA?oc=5",
+    "source": "KTVN",
+    "language": "en",
+    "published": "2026-12-22T01:27:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "Preocupaciones por la seguridad de la IA",
+    "summary_es": "Preocupaciones por la seguridad de la IA KTVN"
+  },
+  {
+    "id": "ec1297cb723f",
+    "title": "'We Should Not Have Transition of Value From One Generation to the Next,' Says Microsoft AI CEO Mustafa Suleyman, Who Just Called for a Massive Inheritance Tax Increase. A 68-Year-Old Widow With $2 Million Owes No Federal Estate Tax Today - 24/7 Wall St.",
+    "summary": "'We Should Not Have Transition of Value From One Generation to the Next,' Says Microsoft AI CEO Mustafa Suleyman, Who Just Called for a Massive Inheritance Tax Increase. A 68-Year-Old Widow With $2 Million Owes No Federal Estate Tax Today 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQUnlVRVc4U3hod3MwMEdmbXlsa1lqVWRRVFdzYUlRRERTUkJhZnlkaDNfWXhzVk5jTEp6aklrUUJKVzBjYTNDbTJqemN4RW56Rmg2ckVDQ0NIOTZSRjdvNGhYMkpyWWxXamhOZHlBUHBnMUNzUXB1TEgtQ0x5WlZpUXI0Y3FXMEZTMnZEMU11VHJOUUd2ZFA0S200dkNYTnZoTHlyNm5nSXp4SUVuVTI2cDdLS2pTRXE4YTl5YlBUWEVSTjhCbDJsdlJIdXVRSzRXQ2tPMWx2SHJ1MXN1RjVjZTg0ODdFNjYxaFRoUGN1TTh0NHlXSnR1YS0zcXJPX0JSc1JweUxvRXBCWjhQNl9qNkFOWlI1MzhzMkNyWHJBNGlQYjlJU2hKZlpEdDVNWEZTRjRzbFpDekZZYV95dzlVM2xudVF5cWFudnhvN0lEMkloa3B4UXc?oc=5",
+    "source": "Mustafa Suleyman (English)",
+    "language": "en",
+    "published": "2026-12-22T01:17:00+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "\"No deberíamos tener una transición de valor de una generación a la siguiente\", dice el director ejecutivo de inteligencia artificial de Microsoft, Mustafa Suleyman, quien acaba de pedir un aumento masivo del impuesto a la herencia. Una viuda de 68 años con 2 millones de dólares no debe hoy ningún impuesto federal sobre el patrimonio - 24/7 Wall St.",
+    "summary_es": "\"No deberíamos tener una transición de valor de una generación a la siguiente\", dice el director ejecutivo de inteligencia artificial de Microsoft, Mustafa Suleyman, quien acaba de pedir un aumento masivo del impuesto a la herencia. Una viuda de 68 años con 2 millones de dólares no debe impuestos federales sobre el patrimonio hoy 24 horas al día, 7 días a la semana Wall St."
+  },
+  {
+    "id": "61f7b4f7ef92",
+    "title": "La falta de gobernanza de la IA frena su retorno financiero",
+    "summary": "La falta de gobernanza de la IA frena su retorno financiero PR Noticias",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNXBwZlhOVWNsTERCbTJwaWltRWlPdjh5Y25WWHJHeXFBMGVGQklnN1JZYktOSzRBYTBBM20xTlBWR1BtaVNzZDRGcjBkbnBLWjYyRkV5SlVTWHBTV2NhRzlTMkRvM24xMkJieHdwbHVTUjJhSV9yc2FOYVdUN04yTWZqeXBRVGVja1pPTU9VRWU2bEJVZ0dVYTJR0gGaAUFVX3lxTE81cHBmWE5VY2xMREJtMnBpaW1FaU92OHljblZYckd5cUEwZUZCSWc3UlliS05LNEFhMEEzbTFOUFZHUG1pU3NkNEZyMGRucEtaNjJGRXlKVVNYcFNXY2FHOVMyRG8zbjEyQmJ4d3BsdVNSMmFJX3JzYU5hV1Q3TjJNZmp5cFFUZWNrWk9NT1VFZTZsQlVnR1VhMlE?oc=5",
+    "source": "PR Noticias",
+    "language": "es",
+    "published": "2026-12-22T00:36:00+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "La falta de gobernanza de la IA frena su retorno financiero",
+    "summary_es": "La falta de gobernanza de la IA frena su retorno financiero PR Noticias"
+  },
+  {
+    "id": "95a99ed05a00",
+    "title": "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
+    "summary": "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount CSO Online",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2hYTHdsb3E3a24wVTcycVNnV0V3VWpSTE5fX0g3V0d2cUVVbXhoRk51UTN6VDl4SEV0bHM5dm5VbElQd21ianF1N2pYZ2dxbXZOdUZ5M0lBOWxqQy1xQXRsTmI1dkFNbDhKUHdnbVFHQ1FWMlRpTFVSV2g4aFpMYVFXR2JJWEJKMWlGLTgtRHhjQXRadmJDSW1DWlo2UDV1dnl6RnFUeHkzWGhMdXFQTW9rcw?oc=5",
+    "source": "CSO Online",
+    "language": "en",
+    "published": "2026-12-22T00:34:38+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-22",
+    "title_es": "OpenAI lanza el potente GPT-6.2 Cyber ​​a medida que aumentan las preocupaciones sobre la seguridad de la IA",
+    "summary_es": "OpenAI lanza el potente GPT-6.2 Cyber ​​a medida que aumentan las preocupaciones sobre la seguridad de la IA CSO Online"
+  },
+  {
+    "id": "cf7feaa98932",
+    "title": "Demand for AI governance training boomed in 2026",
+    "summary": "Demand for AI governance training boomed in 2026 ESG Dive",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOUtxaTlfWEVjLV9JcHhfWDBnQ0JadW5SbFZhZHdnQXFIUXU1Wmo5STY4TG9MTjlqbklCU29oR28zUXdzUE4yalBkcDRqZU5peDZ1MURKRjM5SHN1R3Jsc0xEdGRham9WVXRkUnU3UkxXNWlTMm14RGJNOV90MlZIZGd4RmxvUExJYkUyS2l3?oc=5",
+    "source": "ESG Dive",
+    "language": "en",
+    "published": "2026-12-22T00:05:25+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-22",
+    "title_es": "La demanda de formación en gobernanza de la IA se disparó en 2026",
+    "summary_es": "La demanda de formación en gobernanza de la IA se disparó en 2026 ESG Dive"
+  },
+  {
     "id": "696d84104ca7",
     "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
     "summary": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety The Motley Fool",
@@ -368,6 +722,26 @@
     "date_added": "2026-12-22",
     "title_es": "Cumplimiento del DPDP y el imperativo de una gobernanza responsable de la IA",
     "summary_es": "Cumplimiento del DPDP y el imperativo de una gobernanza responsable de la IA ET CISO"
+  },
+  {
+    "id": "fe14ad4b1417",
+    "title": "Daron Acemoğlu: \"If AI sidelines workers and concentrates power, liberal democracy will collapse\"",
+    "summary": "Daron Acemoğlu: \"If AI sidelines workers and concentrates power, liberal democracy will collapse\" Agenda Pública",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU3ozdlBLRm9zUElIYnZjQlNRNWFNTktOdFFFQzRoZHpOck9DeXd2b2F5WEdFalM4RUJCcXN5ckJkZG1xRG5NbmZDcnFnVjNsVENzWHllZkRXcldCaUQzVHVSQnJIbmIxZ1hHaE9pVjdUeDF1c09NSGV6VnZXWDNfNTZ2NWRxRXg1UzdXdkZJYmlyYkw0YzVhbktOMHBKa1RHTENudHJXUjRadjFmNzZNbTFqTXBqQnozZENTaGRUVFc4bUt2SlZpNlFZa0M?oc=5",
+    "source": "Agenda Pública",
+    "language": "en",
+    "published": "2026-12-20T04:55:20+00:00",
+    "feed_name": "Daron Acemoglu (English)",
+    "thinkers": [
+      "Daron Acemoglu"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-22",
+    "title_es": "Daron Acemoğlu: \"Si la IA deja de lado a los trabajadores y concentra el poder, la democracia liberal colapsará\"",
+    "summary_es": "Daron Acemoğlu: “Si la IA deja de lado a los trabajadores y concentra el poder, la democracia liberal colapsará” Agenda Pública"
   },
   {
     "id": "468e94672c6c",
