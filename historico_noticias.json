@@ -1,5 +1,118 @@
 [
   {
+    "id": "f01626d20eec",
+    "title": "My personal takes on METR’s alignment assessment of Anthropic models",
+    "summary": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted . The control report is going to generate much less discussion than the alignment report . It paints a picture that’s only moderately ...",
+    "link": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
+    "source": "Alignment Forum (Técnico)",
+    "language": "en",
+    "published": "2026-12-23T03:38:42+00:00",
+    "feed_name": "Alignment Forum (Técnico)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-23",
+    "title_es": "Mi opinión personal sobre la evaluación de alineación de modelos antrópicos por parte de METR",
+    "summary_es": "Hoy, METR publicó sus informes sobre el estado de alineación y control en Anthropic. A diferencia de la actualización de I+D de IA de hace unos meses, la mayor parte de la evidencia que afectó las conclusiones de los investigadores no fue redactada. El informe de control va a generar mucha menos discusión que el informe de alineación. Pinta un cuadro que es sólo moderadamente..."
+  },
+  {
+    "id": "20065e81da2a",
+    "title": "Artificial: Geoffrey Hinton critica a Sam Altman y Musk",
+    "summary": "Artificial: Geoffrey Hinton critica a Sam Altman y Musk MUNDIARIO",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdkxjcEhCaWRVVjQ5MUE5TlJWaUJNNENHUVBPd2Q1UVFBRjlxWnI5V3ZXVWFubUpRQWNIZ1Nmb0dMeHg3YjBZNy1BNnQ2NGhiTjd5Ums0Rkh1MW9HVmwzbjNNYkFYYlc2UlJaWExVcVhmYjJhbWdRRk4xY2xVT21VZTFWTUs1eWFOWDVCUF9nLXRyb1AyZTYyMVdjRk8xcHV5Q1N4NHJWMVQ3Zy1ZX055MUJmWWpqUdIBuwFBVV95cUxOeWtteHBwTnFaQnFCaklSNEl4X05mblRscTFLNmU4Q1RRa080am5QeFZuRXpxVjNtZjFBM29vNFNobndGYjRMV3g0MDl6MHltQ3p0TEhJN3FmY3NZTmRzU2dVME84bjlZXzZRaTV4NEZPYlRYc2ZMc1pKTktGN0tGYTFDcG9zcG4tdENhQmN1ZzdwS3ZQaC14NjlzaHZkNkFMUjZsTURpZ216YlBFWlN2X00waG4zdlBTMGJB?oc=5",
+    "source": "MUNDIARIO",
+    "language": "es",
+    "published": "2026-12-23T01:48:01+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (Español)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Geoffrey Hinton"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-23",
+    "title_es": "Artificial: Geoffrey Hinton critica a Sam Altman y Musk",
+    "summary_es": "Artificial: Geoffrey Hinton critica a Sam Altman y Musk MUNDIARIO"
+  },
+  {
+    "id": "59d542d676cd",
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
+    "summary": "Authors: David Rein , Asa Cooper Stickland , and Hjalmar Wijk Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal ; for this report, we elected to focus on four of the five questions in that scope ( details ). Access: Anthropic pr...",
+    "link": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
+    "source": "Alignment Forum (Técnico)",
+    "language": "en",
+    "published": "2026-12-23T00:45:09+00:00",
+    "feed_name": "Alignment Forum (Técnico)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-23",
+    "title_es": "Evaluación independiente de los sistemas de monitoreo y control de agentes de Anthropic [METR de mediados de octubre a principios de diciembre]",
+    "summary_es": "Autores: David Rein, Asa Cooper Stickland y Hjalmar Wijk Ventana de evaluación primaria: mediados de octubre – principios de diciembre Alcance: Anthropic acordó un alcance más amplio que el alcance total de nuestra propuesta de evaluación de monitoreo y control; Para este informe, elegimos centrarnos en cuatro de las cinco preguntas en ese ámbito (detalles). Acceso: pr..."
+  },
+  {
+    "id": "42b23825acb8",
+    "title": "Yann LeCun and Andrew Ng fight bill demanding your name and phone number to download Chinese AI models",
+    "summary": "Yann LeCun and Andrew Ng fight bill demanding your name and phone number to download Chinese AI models Bushwick Daily",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVlAtdUJzdWRIUXdqQnV3OHVLMWRkZW9CVll4LTVYSy1xQVVhd0ppR0tUYTJ2N19nc2VuY25IY1Q0bnlBelZPVXBtazloT21kZ0RqSWZvRFNZRkZCa2lWMUpHLWV4T0VWX283b1FORjcxaExlWmRBNmVPaXZSSU02c0NpTno1SHVNcE9PNnpnVjFSS1l6NWlMTlgzSlhBYUwzSXRFZ0JfYnZHbXVyTzJGOVVVQ3VTSjhkWGpxaWZIWm04Q1NxZGdzQmRvSEhGcFU?oc=5",
+    "source": "Bushwick Daily",
+    "language": "en",
+    "published": "2026-12-23T00:29:14+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-23",
+    "title_es": "Yann LeCun y Andrew Ng luchan contra un proyecto de ley que exige su nombre y número de teléfono para descargar modelos de IA chinos",
+    "summary_es": "Yann LeCun y Andrew Ng luchan contra un proyecto de ley que exige su nombre y número de teléfono para descargar modelos de IA chinos Bushwick Daily"
+  },
+  {
+    "id": "d7d5caeb83f2",
+    "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]",
+    "summary": "Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal ; for this report, we elected to focus on the scope of our proposal ( details ). Access: Anthropic provided the access we described as necessary, most of the access...",
+    "link": "https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment",
+    "source": "Alignment Forum (Técnico)",
+    "language": "en",
+    "published": "2026-12-22T23:39:44+00:00",
+    "feed_name": "Alignment Forum (Técnico)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-23",
+    "title_es": "Evaluación independiente de la posible desalineación en el peor de los casos en modelos antrópicos [METR; Octubre-principios de noviembre]",
+    "summary_es": "Ventana de evaluación primaria: 28 de septiembre de 2026 – principios de noviembre (modelo de frontera: Modelo 4) Alcance: Anthropic acordó un alcance más amplio que el alcance completo de nuestra propuesta de evaluación de alineación; Para este informe, elegimos centrarnos en el alcance de nuestra propuesta (detalles). Acceso: Anthropic proporcionó el acceso que describimos como necesario, la mayor parte del acceso..."
+  },
+  {
+    "id": "90c11688d3c2",
+    "title": "Bailey Part Of Group Crafting State’s AI Safety Vision",
+    "summary": "Bailey Part Of Group Crafting State’s AI Safety Vision The UC Now",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSmVKMXgxbmc1M290T2taTFV5SDlCS2p1VlYxZzBRRzRfaFljQ3Jub2t3TFhhdXljX1dyWld1WUFuZmk0ekVTUU5Jak9SWmZkVkxSX01UNXZDVFB5ekhReXBQaGsxRDRQMDd2bUtHQkhJck45QmZja3F2OXgxQ0NoZmtROEtvUXRpd3NsTjdhOA?oc=5",
+    "source": "The UC Now",
+    "language": "en",
+    "published": "2026-12-22T23:35:13+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-23",
+    "title_es": "Bailey forma parte de la visión de seguridad de la IA del estado de Group Crafting",
+    "summary_es": "Bailey forma parte del grupo que elabora la visión de seguridad de la IA del estado The UC Now"
+  },
+  {
     "id": "e0c2ee9b35c4",
     "title": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment",
     "summary": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment Gizmodo",
