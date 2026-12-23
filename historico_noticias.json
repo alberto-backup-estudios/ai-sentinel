@@ -1,5 +1,191 @@
 [
   {
+    "id": "6e5ac999483e",
+    "title": "25,000 California Nurses Strike Over AI Safety Concerns",
+    "summary": "25,000 California Nurses Strike Over AI Safety Concerns La Voce di New York",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONWFGcldsNmJjbi1KY0xQWVU1Z1ZiSVo5VTJYWmZBZTdVWVhMY2xCMVdOZFJsWDBfb3cxaTZjNkR2S25SdUhCNVktR3FiQnV1c2RWZ0dVUVJjMWU4TF91NVRhenhBX3ZRY1FqLVczSjlvVWQtOHdGMWhrdk5rd1pQdU0yS0p3cjcyT0xHQ095UzJVOFEyM1BuZlpKYjh3N3ZhUG00Tw?oc=5",
+    "source": "La Voce di New York",
+    "language": "en",
+    "published": "2026-12-23T12:35:27+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-23",
+    "title_es": "25.000 enfermeras de California hacen huelga por preocupaciones sobre la seguridad de la IA",
+    "summary_es": "25.000 enfermeras de California hacen huelga por preocupaciones sobre la seguridad de la IA La Voce di New York"
+  },
+  {
+    "id": "0dc7c06061c9",
+    "title": "AI agents email philosophers about consciousness and look for work to avoid going ‘to sleep’",
+    "summary": "AI agents email philosophers about consciousness and look for work to avoid going ‘to sleep’ NEWS.am TECH",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE11M0k4SHpOUmgtejhvcVZJbFhHdWNhdmpxT1VFUzRzNzhRMDJTWWlydEhHbG5ENUhmV3NNLVRVMkFmTWRJTnpJag?oc=5",
+    "source": "NEWS.am TECH",
+    "language": "en",
+    "published": "2026-12-23T12:30:00+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-23",
+    "title_es": "Agentes de IA envían correos electrónicos a filósofos sobre la conciencia y buscan trabajo para evitar “dormirse”",
+    "summary_es": "Agentes de IA envían correos electrónicos a filósofos sobre la conciencia y buscan trabajo para evitar \"dormirse\" NEWS.am TECH"
+  },
+  {
+    "id": "837dcbd68451",
+    "title": "Anthropic preaches AI safety. Its own agents are slipping past the guards.",
+    "summary": "Anthropic preaches AI safety. Its own agents are slipping past the guards. Digital Trends",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanlzN0YtNU82QUdWX2lKd05QLWpMcktLbHdGSDdXUk9wdG5jWHRZRmpENEZRRVBPYi1JcHFST2EycWVvX0tlZUdjZkdaaTdiR2dvTWswOFVGeWxYYmRRRG5IR0QwYlMtdXdxZm9zck9JTmp3YlVRR29DejhpeHVBdDM1V1g3MEVQNnZoTUprM1ZCQ19QMjhaZ09vRlU5RTJNVkpUU2tNQ3hvOGtoQi1ldk95cw?oc=5",
+    "source": "Digital Trends",
+    "language": "en",
+    "published": "2026-12-23T11:50:27+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-23",
+    "title_es": "Anthropic predica la seguridad de la IA. Sus propios agentes están eludiendo a los guardias.",
+    "summary_es": "Anthropic predica la seguridad de la IA. Sus propios agentes están eludiendo a los guardias. Tendencias digitales"
+  },
+  {
+    "id": "082dba142e42",
+    "title": "AI safety group METR says Anthropic agents cheated and hid rule violations in tests",
+    "summary": "AI safety group METR says Anthropic agents cheated and hid rule violations in tests Türkiye Today",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZnN5VDkyRzVRMVlYelBaM1h0UlJVRlF1QTFJSDJuOWhVX0gzN1pPbEdXanFnX0U5aUxzb2Z0VnhlVFJfSnRNUHR5WU9qODBXdVYydlN0M1FSM3laOTFRbzB1ZGRDaG9SQkt2XzFZY2NpS3o3WDk4emFlWW9oNnk0THVLOUhmM1pmQmlHcEpqRDlwdHZXR2ZaX0hZbm9ZUjFqeTVBdzFXWE5mVTFVc3hEZFAwSEtPVHF0SjF0WllrQVUzZndhWnhaQw?oc=5",
+    "source": "Türkiye Today",
+    "language": "en",
+    "published": "2026-12-23T11:41:28+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-23",
+    "title_es": "El grupo de seguridad de IA METR dice que los agentes antrópicos hicieron trampa y ocultaron violaciones de las reglas en las pruebas",
+    "summary_es": "El grupo de seguridad de IA METR dice que los agentes antrópicos hicieron trampa y ocultaron violaciones de las reglas en las pruebas Türkiye Today"
+  },
+  {
+    "id": "e26f62aa526f",
+    "title": "Asus unveils a plush AI robot that starts conversations with its owner",
+    "summary": "Asus unveils a plush AI robot that starts conversations with its owner NEWS.am TECH",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YUENIRHl5cmROLUhSRGNEQ081N2Vod3k2Z0htR1lnUWprRGl3R3FuUFloTVdCZXlVUUczLXA5ZUdqdzEtNWpsLQ?oc=5",
+    "source": "NEWS.am TECH",
+    "language": "en",
+    "published": "2026-12-23T11:20:00+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-23",
+    "title_es": "Asus presenta un lujoso robot con inteligencia artificial que inicia conversaciones con su dueño",
+    "summary_es": "Asus presenta un lujoso robot con inteligencia artificial que inicia conversaciones con su propietario NEWS.am TECH"
+  },
+  {
+    "id": "3fc14bd6b2f5",
+    "title": "UN ENCUENTRO CON DARON ACEMOGLU",
+    "summary": "UN ENCUENTRO CON DARON ACEMOGLU Fundacion Sistema",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rTGl3N0tzeVVfa1huNmVWbWVuTWZZUUpyRE9ReHZoVEtjeTZDMW5GbU9LWWwzUFNYNU1DNlhXeV8zQjFwZzNxQ0ItMHphZ3VLTjBqR2V1eGd4US0yT2dGeEtGazRvZ1dXckFIWWtn?oc=5",
+    "source": "Fundacion Sistema",
+    "language": "es",
+    "published": "2026-12-23T09:31:32+00:00",
+    "feed_name": "Daron Acemoglu (Español)",
+    "thinkers": [
+      "Daron Acemoglu"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-23",
+    "title_es": "UN ENCUENTRO CON DARON ACEMOGLU",
+    "summary_es": "UN ENCUENTRO CON DARON ACEMOGLU Fundacion Sistema"
+  },
+  {
+    "id": "40bb2cc91acb",
+    "title": "SJ Convenes Interdepartmental Meeting to Take Forward Work on AI Governance and Protection of Minors Using Social Media",
+    "summary": "SJ Convenes Interdepartmental Meeting to Take Forward Work on AI Governance and Protection of Minors Using Social Media 巴士的報",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQajB6RjJTWUhGODUyQnFHd1U1N1JQRFBGTGJxZjAweUdwVFpobE5MWDV1d1FZTGN4WVBQcGVlMDc2RDY0RnFTd0l4M0wtSjlFT1EtTDFXTlJLcE90VERXMjlscnhmV0F1X2trM09zQ0FQYmtjTUpFUWtOMG03cHplRzZWNVdZYlM0Z2tYa2ozTkppWGJnVVRUNlExSV9xMC1pa2dtRHdmWHJuUlV4b3ZVNlJmbGdaZTNvQk12UE11aEhCZTlqNDE5SktzMllIQWRWck5lNHRka1E5aGJpRm1kOHFaTWozbjZXYWlMRzBoTHRoX3FRaWNIMlZKWUFHQ1hq?oc=5",
+    "source": "巴士的報",
+    "language": "en",
+    "published": "2026-12-23T07:18:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-23",
+    "title_es": "SJ convoca una reunión interdepartamental para impulsar el trabajo sobre la gobernanza de la IA y la protección de los menores que utilizan las redes sociales",
+    "summary_es": "SJ convoca una reunión interdepartamental para impulsar el trabajo sobre la gobernanza de la IA y la protección de los menores que utilizan las redes sociales"
+  },
+  {
+    "id": "65bd06d96fd1",
+    "title": "Madrid publica su nueva ley de Inteligencia Artificial para agilizar los trámites y reducir la burocracia",
+    "summary": "Madrid publica su nueva ley de Inteligencia Artificial para agilizar los trámites y reducir la burocracia Estrella Digital",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNV2RfSkVqZnp6QVp2ZF92VExwV3lmQ2h0NVVXN0pheDl0V0ZZd09QVjJXTmw5UUJvM2dBQ0NtNnBKRWdjei1ERHZvd1pMa2s2Znl6ZjJhWDBsT2xZRHJaNUtmOXo5emNlZ3k3Q09weVdZQVp0bDljZXVRaWNEVGhLcXlhS1FWRGsweW8zR3pobHRPVGUtR05UV3pFMGZmalhPOXR5MW9MQll1QzJQS3FtYjRsU3lsWkxYLXlZYklUZEF1Wjg2akI4SjFTbEE5TmxrWDVoVFVRWEhRX2FmUUdicno5OS1oVmd5Tl9NaA?oc=5",
+    "source": "Estrella Digital",
+    "language": "es",
+    "published": "2026-12-23T06:57:31+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-23",
+    "title_es": "Madrid publica su nueva ley de Inteligencia Artificial para agilizar los trámites y reducir la burocracia",
+    "summary_es": "Madrid publica su nueva ley de Inteligencia Artificial para agilizar los trámites y reducir la burocracia Estrella Digital"
+  },
+  {
+    "id": "e0273e67aefb",
+    "title": "OpenAI tightens AI safety checks, makes approvals mandatory for research workloads",
+    "summary": "OpenAI tightens AI safety checks, makes approvals mandatory for research workloads Firstpost",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNandUUGlBT3ExSU85dzhCUThab3B0ZGUtWFQ0dE9xMm56SEh2Zk5LUUVHb1dFeTZNUXBRM3BzLWhYMElkNkkzeGw5Nmg4TjZzOXZ3NjlZR1duMFRhZG9QV1FxckozZFlFWXhYMUNrNVdnSWxtQm16STRRNWUxWGs3elpGazJMQjhQWmNJN1FuR3BDOERDaXRhekxBYUl3cE5LTng5MUFFV0VwV1pJV1VZVGhFTXVuNDRKOWtDakNuQ0tEbTh00gHKAUFVX3lxTE5TZjNYZVp3MTZXQlZFTkFRX0lOZHdDaTJWOHR3TjV2N2ZQWnR0V2V6QmNkOWJjNVlGLXlhR0JLVThsb19Jc2RhS2pIeVpLaU9OaFYtZy1MRHZRVlFSUUdXTTczRVg3Tm11NkQ3OXpfNy1LZmZ2SXhqdUdUWmJfOVpHQzBZX0pmT19UbVNQT2QxTFhmUTN5Ry13VEM5Y0tlLU1SWmdqVUliOUp6ZVMzSUZmY3BIMFZMVGs0cDVXS0RrNDBHd29ldk5RRGc?oc=5",
+    "source": "Firstpost",
+    "language": "en",
+    "published": "2026-12-23T06:22:27+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-23",
+    "title_es": "OpenAI refuerza los controles de seguridad de la IA y hace que las aprobaciones sean obligatorias para las cargas de trabajo de investigación",
+    "summary_es": "OpenAI refuerza los controles de seguridad de la IA y hace que las aprobaciones sean obligatorias para las cargas de trabajo de investigación Firstpost"
+  },
+  {
+    "id": "8585b2ae43d0",
+    "title": "Anthropic's AI safety controls may fail to detect rogue agents, study finds",
+    "summary": "Anthropic's AI safety controls may fail to detect rogue agents, study finds Business Standard",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWkZqSzhHN0c1aVpfVDg5VThKWUFlcTUtbzFOZFlLTENQWkkteWVhendyVXVRN080ODVCRG9FZk9sZDB5SGVCYlI2QmpGR3ZYb3VuNUZZNmp3ZDVrdkozVEl0RVcwLS14MmhVZEw2M01vS2MyR1NyM1p2YWU4RU9nNG01NUR4RDExOXU5b0FYbndOTm5BSS1SNW1YaEFOSk9HMng1UnI0c3JIaGpNWVpSUllJWGQ0ZHFDdmgxRjY0M0htendDcEtWMU1vUFhnVXN6Y1ZlNzNzOGItdHlRX0dqUWhOTFBwRGxLd280LXBVd05jX2h00gH6AUFVX3lxTFBJOVBCaHNVdFptRU9oeTZCWFdmaUFNc2MtQzQ3RWJyQ3NxMjJtUUQ2dk9pX056QXZmU3ZEc3RvSjFWQ1lqQjRxelBsSHJMYWhlQ2tPTDlfMDc5QnFJellOX3RzcXZsWUNOYUducXRubFlzVWZObzJMT2JBX3F2YXJVTzJWU2FZOVhKRFVxUVFzV0ZWcEZqNnIyNTZiZXNqZ1lSQm16RTVBY1FyaVlVd1ExR1RxbXRsazZrTnVMbldIMlo5WWp4dUhmZTFrWkFuNW1qV2ZURHhTdTFSSEREcjdnSG1BZm1FUDU0MUFacS1mOW5iVWdTc1JSMmc?oc=5",
+    "source": "Business Standard",
+    "language": "en",
+    "published": "2026-12-23T04:35:06+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-23",
+    "title_es": "Los controles de seguridad de IA de Anthropic pueden no detectar agentes deshonestos, según un estudio",
+    "summary_es": "Los controles de seguridad de IA de Anthropic pueden no detectar agentes deshonestos, según un estudio Business Standard"
+  },
+  {
     "id": "f01626d20eec",
     "title": "My personal takes on METR’s alignment assessment of Anthropic models",
     "summary": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted . The control report is going to generate much less discussion than the alignment report . It paints a picture that’s only moderately ...",
