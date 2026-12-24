@@ -1,5 +1,175 @@
 [
   {
+    "id": "ea0fa2d66c39",
+    "title": "Attorney General secures privacy and AI safety protections in Character.AI bankruptcy sale",
+    "summary": "Attorney General secures privacy and AI safety protections in Character.AI bankruptcy sale Rapid City Journal",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHFEbWdzX1JiNjc4RnpWMWp6R19Yc3M4QzZiVnhRQjNDX0szSGpDdS1sQ0F0aXNrNXMxOEFyOTlVaDNfMUJ5QnVBQ0w5VmNYdmhKTVNrajZoamdkaUJKR0ZtQmVUX0c0S2E2M0pRZWVKeW55MlprWk80TGYxZjFUeFhHZGsxdEdKdzhVbTlNVG1wc2dwS1R5OFZsVDVVUksxYm5Zbg?oc=5",
+    "source": "Rapid City Journal",
+    "language": "en",
+    "published": "2026-12-24T22:00:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-24",
+    "title_es": "El Fiscal General garantiza la protección de la privacidad y la seguridad de la IA en la venta por quiebra de Character.AI",
+    "summary_es": "El Fiscal General garantiza la privacidad y la seguridad de la IA en la venta por quiebra de Character.AI Rapid City Journal"
+  },
+  {
+    "id": "63353d3bc402",
+    "title": "Geoffrey Hinton on AI Deception, Open Weights and Why Consciousness Won't Save Us",
+    "summary": "Geoffrey Hinton on AI Deception, Open Weights and Why Consciousness Won't Save Us Dealroom",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmJQdXNkc3Q4Zi11TEo2TVhVWFlfVHQ2czE1Q3BtbE5FdUtYZ2dBVjd5Szh5UkJINUt4eE50VmRLM1Q3Y2NNbU55dlNTWWxsaEFoZnlYYzlXWGdQMmNJb3FRUl9xWU9NSE9HUDVFN1BCLWtlclNKQlRwcDlydl9lMGZlN1VBVnRMTWZ3Z01yaE9tLWZoamhydWVxd2ZiN0xxQzEteHNCMEc3allLWVVzdlBCX1Y?oc=5",
+    "source": "Dealroom",
+    "language": "en",
+    "published": "2026-12-24T20:24:42+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Geoffrey Hinton"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-24",
+    "title_es": "Geoffrey Hinton sobre el engaño de la IA, los pesos abiertos y por qué la conciencia no nos salvará",
+    "summary_es": "Geoffrey Hinton sobre el engaño de la IA, los pesos abiertos y por qué la conciencia no nos salvará Dealroom"
+  },
+  {
+    "id": "0d0d4ad803e3",
+    "title": "Facebook cofounder-backed nonprofit awards $5.47 million for career switches into AI safety",
+    "summary": "Facebook cofounder-backed nonprofit awards $5.47 million for career switches into AI safety Yahoo",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUFNOZFVVMXNSX3FTYzNjWjZjcHpGbVE5Qm42X1h4MnlWRXV6T1ExNkpobk8tNHpuTHFDOFMyNFlVRkFvSUs3cEtISko3b3NYRlNmTTRrTDRZUzJJa3k0UjY3Q3VENVZxVzBwaUg0UkpQVktmSU4zTW5aSG8yVkpHRDVVdU9meHVPd1VqbDN4Y1JoaWVRRmctLVFVZDB0Vmw3MmFF?oc=5",
+    "source": "Yahoo",
+    "language": "en",
+    "published": "2026-12-24T18:20:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-24",
+    "title_es": "Una organización sin fines de lucro respaldada por el cofundador de Facebook otorga 5,47 millones de dólares para cambios profesionales en la seguridad de la IA",
+    "summary_es": "Una organización sin fines de lucro respaldada por el cofundador de Facebook otorga $5,47 millones para cambios de carrera hacia la seguridad de la IA Yahoo"
+  },
+  {
+    "id": "4c05628aca5d",
+    "title": "CEO de OpenAI pide a Washington crear una agencia que vele por la seguridad de la IA",
+    "summary": "CEO de OpenAI pide a Washington crear una agencia que vele por la seguridad de la IA El Informador Venezuela",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQlBVUVE3NUpkMmJJWFpycWtpMlhqY2xaN3dSX0hGQl9VODQwa25TNVFOaEZzcDZYcFo4TUhGbW55NnpsMnh3TTE4a1RHVVZSZEZsT2YxcmlmTzN1ZkRiV0lLdDFYQ1Y3NkRpSEl3M1pHOUswQTZPWDZibU9JOEg5bXBMOUc2YmJMLWI4TGo0RWItejNCeS1GUjRGMGtpZWRUcEVzQnJNM0JhSHlDUTFIUWVudVlZMUJGcEVTODh2cXNaYUFJbDZqTzhnQXRWVzA?oc=5",
+    "source": "El Informador Venezuela",
+    "language": "es",
+    "published": "2026-12-24T16:15:41+00:00",
+    "feed_name": "Seguridad y Riesgo Existencial (Español)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-24",
+    "title_es": "CEO de OpenAI pide a Washington crear una agencia que vele por la seguridad de la IA",
+    "summary_es": "CEO de OpenAI pide a Washington crear una agencia que vele por la seguridad de la IA El Informador Venezuela"
+  },
+  {
+    "id": "159a70e0c3a2",
+    "title": "Sam Altman pide crear una agencia para la seguridad de la IA: «Los modelos ya son más inteligentes que los seres humanos en algunos aspectos»",
+    "summary": "Sam Altman pide crear una agencia para la seguridad de la IA: «Los modelos ya son más inteligentes que los seres humanos en algunos aspectos» La Voz de Galicia",
+    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPN1JEVDkzbGxDNy0xMmZ2SUdxRGNYNDFwem9mX051bFc1dlBDbllrRm1Wd3NkdFl6NGJmNHJPT1JIbDZPMjNld21XUzVnMXVoeTdPd3pNdFZQSlNqLVIwTC1ZNDk4aW9SRVRDaURuSnZPazAwSko5b1JuV2ZvQ1RFdDRQeVE3R2Z4ZVFhdW5iZDZrbXBLallVQzNXbk1VVE9XVWlpaHg3MklkZUpTR0RTcW9IeV80Rms3NGU3YUUzTVdrRWJmM3FSY3lvM3dPbnc4TGlWR19qcElkWjk4QnhUNFZwc2VfY1FhemJhYUVYakNveFFwS0RDY2o1UllIdDF5alIzLWxvNzY4MGdiVjFHSUNn0gGuAkFVX3lxTE8zQjB0Y1NNRnRNbDFLT01MVVVwbmhMTlNFT1FzWm4xMGkzQmtmVDg0Q0NPakNrU05uRGpHM0w3aFEtQmluYzg1eXNnSV9GRGZWZ05EZFYwalpBdjBVVERBVndXLXlfZXJiaktBUnhEbEIyTGtrS1VPaFZncjU0QWFFcmRqWU9fbU4zSlExSXFTR1ZiYmZkYkNZV2RQbXFfanl4VmZHNjFKZGsySUJHM3d4NTJGR2FobHVTZ19MUkJUdHdfWUk2aHM5NXZLTXBsZWgxYjd1cV9hcS1DTThQQ0VsbmNjWTRBNkVlbnZFaG1RVXJXMEd6d0dQcmdMby1MUGxvUDZYQXQ2Xy1DVl9TeklhYkNwSXB5dzhuRU9KY3ZwLXVEaVNyVWV3MnVyd01R?oc=5",
+    "source": "La Voz de Galicia",
+    "language": "es",
+    "published": "2026-12-24T15:58:20+00:00",
+    "feed_name": "Seguridad y Riesgo Existencial (Español)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "sociedad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-24",
+    "title_es": "Sam Altman pide crear una agencia para la seguridad de la IA: «Los modelos ya son más inteligentes que los seres humanos en algunos aspectos»",
+    "summary_es": "Sam Altman pide crear una agencia para la seguridad de la IA: «Los modelos ya son más inteligentes que los seres humanos en algunos aspectos» La Voz de Galicia"
+  },
+  {
+    "id": "eff9ab437e9a",
+    "title": "Should India’s AI Safety Institute Get Powers To Test AI Models Before Launch? Govt Seeks Views",
+    "summary": "Should India’s AI Safety Institute Get Powers To Test AI Models Before Launch? Govt Seeks Views NDTV Profit",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZnN1ckNIYVFjb3hjSXloeG5LRnZURE5YWlN2VjhTVHhmYy13aXQ3ME1mZ0RVNVJkUXFwQk9namtQNkZMQWpvME5xekxOVHJBT0VVTWV6ejlkLThxZHZMUXl2ckFfOXZTUzNHTGRNQnp4X3VEeFd3N2pVcjZ3NmNERW0zeXNUNjlQdVNLR3lSYlNxWVBjUE1vUjZuV3hLbUVreVpUakYtdFBaYkRYbnlLU1g4QzU1eFB2UzBfT191d18yekZaUUJ3dEE5cjNaWHhUQWZVdndfMnA?oc=5",
+    "source": "NDTV Profit",
+    "language": "en",
+    "published": "2026-12-24T14:55:34+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-24",
+    "title_es": "¿Debería el Instituto de Seguridad de la IA de la India obtener poderes para probar modelos de IA antes de su lanzamiento? El gobierno busca opiniones",
+    "summary_es": "¿Debería el Instituto de Seguridad de la IA de la India obtener poderes para probar modelos de IA antes de su lanzamiento? El gobierno busca ver las ganancias de NDTV"
+  },
+  {
+    "id": "6f042e26beb1",
+    "title": "Nvidia, SpaceX Join Frontier Model Forum as Trump Administration Seeks Stronger AI Safety Work",
+    "summary": "Nvidia, SpaceX Join Frontier Model Forum as Trump Administration Seeks Stronger AI Safety Work marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeWFsSDI2MXJKczd3UU9hcmdIOUtfb0x4dkhkWElKd19DR1JLRXl0ZVpDN3R2QS1JM0NESm5mbVV4TU82dmUtSWpoWW9zVDV4SVU4azlGNEJRbUNlR1diOHkyXzNlODUyZU1QUWZXMnB5RXRhazVfRjBKczJOek9CN3NuY2lFdFNjbTVDMEM1b0loX29IY3FYMm5CRjV3eUJsT0JnM0l2eFdUX0U4UmlWRWdSSTRMM1pZRm44MUdacXJmNTNmcXNpMlJoLUpGUkJpdkJjSWtlUHFnTFFpRHFZ?oc=5",
+    "source": "marketscreener.com",
+    "language": "en",
+    "published": "2026-12-24T14:50:12+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-24",
+    "title_es": "Nvidia y SpaceX se unen al Frontier Model Forum mientras la administración Trump busca un trabajo más sólido en seguridad de la IA",
+    "summary_es": "Nvidia y SpaceX se unen al Frontier Model Forum mientras la administración Trump busca un trabajo de seguridad de IA más sólido marketscreener.com"
+  },
+  {
+    "id": "a258d1730968",
+    "title": "Geoffrey Hinton, el 'padrino de la IA', advierte sobre el riesgo de ciberataques a los bancos",
+    "summary": "Geoffrey Hinton, el 'padrino de la IA', advierte sobre el riesgo de ciberataques a los bancos Portafolio.co",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUVl3M29ZcEgwS0M5QnB6YjFvQWN5bEM2aHI2QkRVSzBhZXJHbEtXYXpmS3YyZlpBN3UtNVNfWE12Q1NBdVVlaE1DWTB1VThWVjNJRW1WR0lkc25VWGMtNlYwNUdSTW9NWHV1VkhpWjVTaEsydDlzenNlbTdpM05zMDl2OHVtbWNwUmZkXzg3a1R2ejBBMTBhQVlZZzdKRlY0aXFfOVZpakZWMmFvM1VUTC0xbWFfLVFjdzJPRlozd0dFLW1sbm50ZWlGUkJMZ9IB0wFBVV95cUxNVjIzdVlmU0dGZnYzVGVvaHV3TDNIRlhNV09fa1FmeURRUnZ3eDBaWlJXSlRmQkJxWHhmR2pjUnVRVXRBY2FXc3p4enMyR3JSVmJKYUVLWDVEcHBMaTZuQl9jUkN3NmV0RXNnUWI1ckpuS1k1b3dObkp0Ujh3OUdxdFhFNFVlR3NFSGt5TUlZQUhzZnVzNXZYNEpwMjJPd2xVVnlvaHdPRVBHaFdFMWRxcU5ZUnI1VmJadjA0bXNqbWNnQkQ5UUQ3SDFZWHczdzVKd21R?oc=5",
+    "source": "Portafolio.co",
+    "language": "es",
+    "published": "2026-12-24T14:42:53+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (Español)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Geoffrey Hinton"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-24",
+    "title_es": "Geoffrey Hinton, el 'padrino de la IA', advierte sobre el riesgo de ciberataques a los bancos",
+    "summary_es": "Geoffrey Hinton, el 'padrino de la IA', advierte sobre el riesgo de ciberataques a los bancos Portafolio.co"
+  },
+  {
+    "id": "8a22589ffba0",
+    "title": "Sam Altman propone una agencia federal para supervisar la seguridad de la IA en EEUU",
+    "summary": "Sam Altman propone una agencia federal para supervisar la seguridad de la IA en EEUU Demócrata",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjZOdjl6YkI3RndNUDlTd1lnRGFDSlRxTE42Zm5XbEhjUURwaURPZzlxQ3JmeDBiblZsX1VBSktVSnY0VjFCbFM0NFJlbkhCZUJ1bDlzY2c0QmpMaVp6UVBOUGlBa0hvU1VUWThNZEJKeGViR3M3aDFaQmVVR1NudzlCYXY1Mm5iOEppX1RERE01NnhQa3FWbWdlbXNfRHdmZVVuR3dDM0R4YUhkM2xxUFgxZjZwX1BhQmNR0gHAAUFVX3lxTFBWLXpfWS1Dc215VENtekxfeEl2MGdPbmh6YjV2OERSQ3hvRzJoNHNSRER0SXlvVWZQVXhGR3hlVDBaTXFMQWQxa05fYnVOd0JMamdlQTV0MnFKYnNfbXM0OGhabk95ZlJLOUM2aGR6djdDNVRlX2lnQXF0Mzk5Y3lhVmN1NXBKTXlwOWJyR1NGaUFibUloNlB4N3I5TE51ZXlWOXprRmk2RlRQREUxd1Y0VFhlT0dPbXRwMk9fRURVeQ?oc=5",
+    "source": "Demócrata",
+    "language": "es",
+    "published": "2026-12-24T14:12:32+00:00",
+    "feed_name": "Seguridad y Riesgo Existencial (Español)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-24",
+    "title_es": "Sam Altman propone una agencia federal para supervisar la seguridad de la IA en EEUU",
+    "summary_es": "Sam Altman propone una agencia federal para supervisar la seguridad de la IA en EEUU Demócrata"
+  },
+  {
     "id": "2c9da6996628",
     "title": "Egypt, Malaysia discuss cooperation in Islamic finance, AI governance in financial markets",
     "summary": "Egypt, Malaysia discuss cooperation in Islamic finance, AI governance in financial markets الهيئة العامة للاستعلامات",
@@ -242,6 +412,26 @@
     "summary_es": "Un encuentro con Daron Acemoglu El Obrero"
   },
   {
+    "id": "da1d41f65cca",
+    "title": "Un encuentro con Daron Acemoglu",
+    "summary": "Un encuentro con Daron Acemoglu El Obrero",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0amp5YXFaWlYzbHdlcnVGRTBSOC05dXJVWk1uMEdiMmhsdFh2dkNmMHZMMzhTMlItSDZlZTNTRFZqTkhtRzlFUTJFNXpfVzA2WnJLWVVfX201Ykx6NlYtTGozemVlVUNiQVBkRUpKYlVpYzFvTHk1U0hzczc5Zw?oc=5",
+    "source": "El Obrero",
+    "language": "es",
+    "published": "2026-12-23T23:05:44+00:00",
+    "feed_name": "Daron Acemoglu (Español)",
+    "thinkers": [
+      "Daron Acemoglu"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-24",
+    "title_es": "Un encuentro con Daron Acemoglu",
+    "summary_es": "Un encuentro con Daron Acemoglu El Obrero"
+  },
+  {
     "id": "9c1d96138247",
     "title": "Altman Proposes Federal Agency for AI Safety Oversight",
     "summary": "Altman Proposes Federal Agency for AI Safety Oversight Emergent",
@@ -258,6 +448,26 @@
     "date_added": "2026-12-24",
     "title_es": "Altman propone una agencia federal para la supervisión de la seguridad de la IA",
     "summary_es": "Altman propone una agencia federal para la supervisión de la seguridad de la IA"
+  },
+  {
+    "id": "0c7c446374f2",
+    "title": "Anita Anand | Whether AI Brings Scarcity or Abundance Is All Up to Us",
+    "summary": "Anita Anand | Whether AI Brings Scarcity or Abundance Is All Up to Us Deccan Chronicle",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2pRWkdQUm5yenU5ZjFPY0twSFlnLXdhS1RDYnRnMXhIa0JScllZbDFEQUVpeU5tNGhlbnJnUENraW1BNTJTbVJYQm5PLUZnZlczdFNnaWJrUlU5UERwRjB4NkV6cUNKTTdMM2RsczdpeEtVWEdkdmQ4ZEdEZDM2RV9PZzlnNUo0bHllS3dvNWVaSXUyQ2tuVVVURDl6ZlZxN0xNSzhRcWQ3cFFNQ3FRT0w3a2wweXZyNkVYQ0VkMWNlRTBW0gHKAUFVX3lxTE1nZHBSV0V4UnNIbjhGRk5ORnBPaGFmVGtFQXJLSTZKeWFlQ2lXODVvc3R4ZmQ3dndjLXhVZU9UR2ROdF9IcVVhSUtMeDdNZTJtU1VnODl6OWo2dkFvZXdSQnBQUFlxVlM4bHZFZnA4Vlg2cnhoY0VnR25UdkxEV2hrX0ZERUVvT0dIRDZLVHJfd0ZlT1NRaXFwcUxhaTMyVml2dzlpbC13ckU2SXN4bXFYYU9FTFJnNHNkRmg1bFFfclBad3FmZlJuZHc?oc=5",
+    "source": "Deccan Chronicle",
+    "language": "en",
+    "published": "2026-12-23T14:25:30+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-24",
+    "title_es": "Anita Anand | Depende de nosotros si la IA genera escasez o abundancia",
+    "summary_es": "Anita Anand | Depende de nosotros si la IA traerá escasez o abundancia Deccan Chronicle"
   },
   {
     "id": "566f069b27a6",
