@@ -1,5 +1,23 @@
 [
   {
+    "id": "bfdb8f2b82b4",
+    "title": "Towards Scalable Weight-Sparse Models",
+    "summary": "TLDR We introduce SEAM (Sparse wEight Associative Memory), a weight-sparse sequence modeling architecture which maintains an forwards/backwards pass as network width is scaled. In preliminary experiments, SEAM outperforms data-matched weight-sparse transformers ( Gao et al. (2025) ) on both cross-entropy loss and interpretability evaluations. Li...",
+    "link": "https://www.alignmentforum.org/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models",
+    "source": "Alignment Forum (Técnico)",
+    "language": "en",
+    "published": "2026-12-19T05:46:17+00:00",
+    "feed_name": "Alignment Forum (Técnico)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-26",
+    "title_es": "Hacia modelos escalables con poco peso",
+    "summary_es": "TLDR Presentamos SEAM (Memoria asociativa de peso disperso), una arquitectura de modelado de secuencias de peso disperso que mantiene un paso hacia adelante/hacia atrás a medida que se escala el ancho de la red. En experimentos preliminares, SEAM supera a los transformadores de peso disperso con datos coincidentes (Gao et al. (2025)) tanto en la pérdida de entropía cruzada como en las evaluaciones de interpretabilidad. Li..."
+  },
+  {
     "id": "6b4de8970554",
     "title": "Daron Acemoglu, Nobel de Economía, sobre la IA: \"Cuando los dejas actuar libremente, van a hacer muchas cosas imprevisibles. Eso es algo que no quieres en muchos puestos de trabajo\"",
     "summary": "Daron Acemoglu, Nobel de Economía, sobre la IA: \"Cuando los dejas actuar libremente, van a hacer muchas cosas imprevisibles. Eso es algo que no quieres en muchos puestos de trabajo\" El Confidencial",
