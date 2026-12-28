@@ -1,5 +1,147 @@
 [
   {
+    "id": "d0da6c62c08d",
+    "title": "Most organisations lack formal AI governance, Gartner finds",
+    "summary": "Most organisations lack formal AI governance, Gartner finds IT Brief Australia",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNy12NHhGaDg4V3B0RkR3ZkVvcWhuS3czTzh3Q3lvTmktaG4wbV82YTI1b3h2dnZWSWM4Z1dmMjYxVWhTSHpSMFowbUQtYU1iS1JSUmduZ3RGSUtPYkoyQjJ3VDMwWGlVbVBueFczX1d1a1h1TWtyMDJmX3RtRm1uLXRpVVo4alBTTVlENm9INi0?oc=5",
+    "source": "IT Brief Australia",
+    "language": "en",
+    "published": "2026-12-28T03:29:00+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-28",
+    "title_es": "La mayoría de las organizaciones carecen de una gobernanza formal de la IA, según Gartner",
+    "summary_es": "La mayoría de las organizaciones carecen de una gobernanza formal de la IA, según Gartner IT Brief Australia"
+  },
+  {
+    "id": "f3c58aea1704",
+    "title": "Geoffrey Hinton warns of Chernobyl-level AI disaster by 2027",
+    "summary": "Geoffrey Hinton warns of Chernobyl-level AI disaster by 2027 DongA Science",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rT3JKbERHd2ZzSGRCdWZJamVrMkdnLVl4UElqUmpHek5ZcFNYbFM1dzN5YWFMNDh4MnROc3dwRm9UMnowR2txNXhFY0NuakEyRlFyVg?oc=5",
+    "source": "DongA Science",
+    "language": "en",
+    "published": "2026-12-28T00:28:00+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Geoffrey Hinton"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-28",
+    "title_es": "Geoffrey Hinton advierte sobre un desastre de IA al nivel de Chernobyl para 2027",
+    "summary_es": "Geoffrey Hinton advierte sobre un desastre de IA al nivel de Chernobyl para 2027 DongA Science"
+  },
+  {
+    "id": "194403595583",
+    "title": "China Submits Comprehensive AI Bill for First Review",
+    "summary": "China Submits Comprehensive AI Bill for First Review The Defiant",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEFyWG1hTXhjalNkVTZ4ZWJXS29tZlZoblVJMjlhTjItd1RHMEZiU2Y2cUp6WWZva0xGSUxldjJqMmVubVpFUXdhVU9tRFB0dmI0OW9hZnpBVGx1R3NGOS1YYjFvRmZialVBOXR4M3ZrLTR1M1JmZWM1TTdsUjgxNGNKOVd2dVJuRlQwN2VLcjN3WVM3TWZYSldB?oc=5",
+    "source": "The Defiant",
+    "language": "en",
+    "published": "2026-12-28T00:25:08+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-28",
+    "title_es": "China presenta proyecto de ley integral sobre inteligencia artificial para su primera revisión",
+    "summary_es": "China presenta proyecto de ley integral sobre inteligencia artificial para su primera revisión The Defiant"
+  },
+  {
+    "id": "e1c497d02e7c",
+    "title": "Geoffrey Hinton Says 2027 Could Bring an AI Chernobyl After Hugging Face",
+    "summary": "Geoffrey Hinton Says 2027 Could Bring an AI Chernobyl After Hugging Face Startup Fortune",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdVlzVDNFOTFLZEdXUXJXSDNDRmJsaklfaW1IRDZDR0NiY1prbFdZQzljMDlNZjJmX1M0NTduMEkyN255M2J1UzVJZ0cwX1N3TEpERWlScWU2bUZ6OFhFOHZPa3otQk1QZFBlLU15cTVxX0VuWUhSLXp6ODY1SktfWHV4M1d5MTNNUGg2OVBIOG5oVHZaTFlYOWRCRzYwR25Ddmc?oc=5",
+    "source": "Startup Fortune",
+    "language": "en",
+    "published": "2026-12-28T00:16:08+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Geoffrey Hinton"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-28",
+    "title_es": "Geoffrey Hinton dice que 2027 podría traer una IA a Chernobyl después de abrazar la cara",
+    "summary_es": "Geoffrey Hinton dice que 2027 podría traer una IA a Chernobyl después de abrazar la cara de la startup Fortune"
+  },
+  {
+    "id": "9c57ae537188",
+    "title": "\"AI Godfather\" Geoffrey Hinton Warns of \"Chernobyl-like\" AI Catastrophe",
+    "summary": "\"AI Godfather\" Geoffrey Hinton Warns of \"Chernobyl-like\" AI Catastrophe news.sbs.co.kr",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zZkVuTE1lenFuLWtFQnUwNTdIWkVGRHNOOTZ4RXozSHg2NFZrZHBOUXdwaFhUUF93QXpkOUJzck9fWkFSSU9sTzJYa0lqcGpGamhPOFE4ZHBxWmNiWF9KNWhOeHltbjY0Tk1IWjNR?oc=5",
+    "source": "news.sbs.co.kr",
+    "language": "en",
+    "published": "2026-12-27T22:03:57+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Geoffrey Hinton"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-28",
+    "title_es": "El \"padrino de la IA\" Geoffrey Hinton advierte sobre una catástrofe de la IA \"similar a la de Chernobyl\"",
+    "summary_es": "El \"padrino de la IA\" Geoffrey Hinton advierte sobre una catástrofe de la IA \"similar a la de Chernobyl\" news.sbs.co.kr"
+  },
+  {
+    "id": "b0b885403e50",
+    "title": "AI Godfather Geoffrey Hinton Warns of Possible Chernobyl-Scale AI Disaster in 2027",
+    "summary": "AI Godfather Geoffrey Hinton Warns of Possible Chernobyl-Scale AI Disaster in 2027 파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JU1RIWlQ3OGNOTDl2aXRvMnh5NnFUMXgyS2x5blRBdm50YjRwRmNxMHdkZ1JRUnFlUHhCMkFsTHBjeFU5Q3l2SXJlcURDaFduN0h1X2QxVnY?oc=5",
+    "source": "파이낸셜뉴스",
+    "language": "en",
+    "published": "2026-12-27T21:44:22+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Geoffrey Hinton"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-28",
+    "title_es": "El padrino de la IA, Geoffrey Hinton, advierte sobre un posible desastre de IA a escala de Chernobyl en 2027",
+    "summary_es": "El padrino de la IA, Geoffrey Hinton, advierte sobre un posible desastre de IA a escala de Chernobyl en 2027"
+  },
+  {
+    "id": "bc7ae84be858",
+    "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances",
+    "summary": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances WCNC",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOenBhbWJMa0NvdlZzRjF0M0V5QmJ6NTVfXzVZTlNlUlY5V1FNTlZUcUJrLUZmSVdDekJvQXNNc0otRktlck5rQlVyOVA5bno0Rlh3WTVzTlJiU1dRQm5DUmI5Z0lmYWVYWHZqMlJvN1FTcXZYR0JPa2RNZlc4TWdqME9EeExlVlVKRm1kRmEtZm9BYkxUbGZ2Q0FmdUFZd3kyU2VQNmZGZTB3M3V6WU40T2FpU2F3M01aa211cEZCUzRUWW5MS0poSkQzUUNsQ0U?oc=5",
+    "source": "WCNC",
+    "language": "en",
+    "published": "2026-12-27T19:45:00+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Geoffrey Hinton"
+    ],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-28",
+    "title_es": "El 'padrino de la IA' Geoffrey Hinton advierte sobre los riesgos de la IA e insta a la regulación a medida que avanza la tecnología",
+    "summary_es": "El 'padrino de la IA' Geoffrey Hinton advierte sobre los riesgos de la IA e insta a la regulación a medida que avanza la tecnología WCNC"
+  },
+  {
     "id": "2e7879538635",
     "title": "Razón por la que la humanidad podría extinguirse, según Geoffrey Hinton, Nóbel de física",
     "summary": "Razón por la que la humanidad podría extinguirse, según Geoffrey Hinton, Nóbel de física Minuto60",
