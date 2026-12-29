@@ -1,5 +1,285 @@
 [
   {
+    "id": "0b6f84f272dd",
+    "title": "New Year, New Laws: From A.I. Safety to Caps on Legislators’ Pay",
+    "summary": "New Year, New Laws: From A.I. Safety to Caps on Legislators’ Pay The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb21KcnJTOUstS2tCTHlrSzV5aDNjcFZBcVhSZUJOZUpGRkJWeEFaenBYVkYteEx2QW9JUFVHLWdDSGlrbjFPeXBoS29OclhGR3hCd1BpMTI3UHJNQ2psTnhOMm9XRi1SdXRHNGl3WHRrczFOTEtfMHdENURBTzRUbEY1NlRsajdxTUs1QV9SRDM?oc=5",
+    "source": "The New York Times",
+    "language": "en",
+    "published": "2026-12-29T13:58:49+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-29",
+    "title_es": "Año nuevo, leyes nuevas: de A.I. Protección de los topes salariales de los legisladores",
+    "summary_es": "Año nuevo, leyes nuevas: de A.I. Seguridad en los topes salariales de los legisladores The New York Times"
+  },
+  {
+    "id": "2a7c33197553",
+    "title": "AI Safety Standards: What Insiders Told a Court",
+    "summary": "AI Safety Standards: What Insiders Told a Court Technology Org",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQVpoM25iRG1VZTRpQUJQNG9PVzZ4UHZoTF9vdDZPWG5vTE5PcUJBX0NOaXlqZFV5V3ZuSk1VVmJ3a1AxclMxQjVjcVAxcmtVR3R5MjNHNmVMd2gtVW9BMEZGY3NJSDMtcnB6UE9abE9hZXFYTnFMUFUwODJXczRyOURESUtsRFJBdHZycVpJb2V2TVMtVVRlVlRTOXRRZ0pMYXZ3bjJLRkZ5UTBpeXFv?oc=5",
+    "source": "Technology Org",
+    "language": "en",
+    "published": "2026-12-29T13:03:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-29",
+    "title_es": "Estándares de seguridad de IA: lo que los expertos dijeron a un tribunal",
+    "summary_es": "Estándares de seguridad de IA: lo que los expertos dijeron a una organización de tecnología judicial"
+  },
+  {
+    "id": "beb21e930834",
+    "title": "How Health Systems Can Demonstrate Responsible AI Governance",
+    "summary": "How Health Systems Can Demonstrate Responsible AI Governance www.hospitalnews.com",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPemd5Tmh4OWRYWElDZmgtYW1NRzdaNHNpRk5qcWVkcEhMQWNMdkM1Y2VzU3I1MjhJT1VDZW1qZkM2cFFPZ3JUMTcyNVdHLUkwcFdjYjBBWXZlV0tPcGxZekdXZkRjc0U2Uy01R1hzMmxDVmtzay1NdHQzc1Q3NDRwcnhDbm1vME9xVkk3aXZkeHNHODNF?oc=5",
+    "source": "www.hospitalnews.com",
+    "language": "en",
+    "published": "2026-12-29T12:52:25+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-29",
+    "title_es": "Cómo los sistemas de salud pueden demostrar una gobernanza responsable de la IA",
+    "summary_es": "Cómo los sistemas de salud pueden demostrar una gobernanza responsable de la IA www.hospitalnews.com"
+  },
+  {
+    "id": "03c5bd4d6dfc",
+    "title": "Uber Co-Founder Travis Kalanick Takes Aim at Anthropic, Warns AI Safety Rules Could Create ‘AI Overlord Class’",
+    "summary": "Uber Co-Founder Travis Kalanick Takes Aim at Anthropic, Warns AI Safety Rules Could Create ‘AI Overlord Class’ Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZ0dycmFwWUdZS0Y3SUpuNHFrdlM1c0Jsdkg2ZHFtc1BMQkV6NmxjMnFLLXZpOC01THpGWEEyN3FhMDlUeHlVODNON3lzWTV0aHRQRTdRbE1Jbmh2YXYzQU5HQUg0QTl5MHc0S1VfYWJJZ2huVjBGcHh0SHpTMWEtcUpSZkQwdXo0UUtncDA1amZfMnJsdmRtSDNRUy1ocGF6aDVtYzZYNTJ1eDJzMFhQZlAtQ1pldkl6VVFRdFdqTDV3ZDhUeGtVTl9BVmJpdW5acENSMTc5LWU2WjVBTy11UUpLT1JHeHdBeTlyVVBoUWJCZw?oc=5",
+    "source": "Benzinga",
+    "language": "en",
+    "published": "2026-12-29T12:13:43+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-29",
+    "title_es": "El cofundador de Uber, Travis Kalanick, apunta a lo antrópico y advierte que las reglas de seguridad de la IA podrían crear una \"clase suprema de la IA\"",
+    "summary_es": "El cofundador de Uber, Travis Kalanick, apunta a lo antrópico y advierte que las reglas de seguridad de la IA podrían crear una \"clase suprema de la IA\""
+  },
+  {
+    "id": "57e6736c9f3f",
+    "title": "New state laws target AI safety, pet custody",
+    "summary": "New state laws target AI safety, pet custody The Arkansas Democrat-Gazette",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRkVJSGNaVDYwaTRJbnpRVG1fQktBejBqei1UZTQ3Ql9NakhzdkdqUV9LLTRQcG9XaFo4VmhoRUVmSGwxTU43VmV0aGNUX2NEQ0tYTEJyRjEwT1pLazVob1hUaDFjQlN4a2ppZzlNeW5sbkg4RUFLeWQtVnFVNXpUQlQ3NmMyUnJSdFlncHRueUlOblVRem9j?oc=5",
+    "source": "The Arkansas Democrat-Gazette",
+    "language": "en",
+    "published": "2026-12-29T10:30:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-29",
+    "title_es": "Nuevas leyes estatales apuntan a la seguridad de la IA y la custodia de mascotas",
+    "summary_es": "Nuevas leyes estatales apuntan a la seguridad de la IA y la custodia de mascotas The Arkansas Democrat-Gazette"
+  },
+  {
+    "id": "3e461627a871",
+    "title": "China presenta en Pekín el borrador de la ley de inteligencia artificial",
+    "summary": "China presenta en Pekín el borrador de la ley de inteligencia artificial Pasquale Pillitteri",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2RfdE5CbG9CbkcwWmN3LW1jcjQ0Yl9ZcmZOeFF5S3ZlczY0TjdzUTFMeEFSNVJRXzU5SF9zS3BBM3hkakVkNDRMTHJOcloxRWtiQ3Jaekx5U0hlbEFUdWRaTnNTVUp1VmhLTUhqQklmdXA0OGROMjNEUXhsTGNZdWRISnMwQ0VNQWVnUkhjclpuV281TXNIUkxQTQ?oc=5",
+    "source": "Pasquale Pillitteri",
+    "language": "es",
+    "published": "2026-12-29T09:50:22+00:00",
+    "feed_name": "Gobernanza y Regulación IA (Español)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-29",
+    "title_es": "China presenta en Pekín el borrador de la ley de inteligencia artificial",
+    "summary_es": "China presenta en Pekín el borrador de la ley de inteligencia artificial Pasquale Pillitteri"
+  },
+  {
+    "id": "027a2d96afa1",
+    "title": "Building Enterprise-Ready AI: How Apptunix Addresses Data Security, Scalability, and AI Governance in the UAE",
+    "summary": "Building Enterprise-Ready AI: How Apptunix Addresses Data Security, Scalability, and AI Governance in the UAE Mena FN",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWXROV0ZWeERqV1RQaGxTem8yc2ZFbzlrWDZrVXQzb3lHNDczTVExMnpyX0w4QWdiTmRQYlhiU0FwRnJuckJzSkRKaW84bnVaMG41NTZrbDJkR2JxTE1YNnpuZ3gwSzBrM3JUZUl4QWF1RUlQXy1PTk9lZUZseG9wSEtKbGRKQldWU2Z2cTlEeDBkaHlSV2lYOXh6eXNaOUxLSWh2NHJXTzJoLV9SRzRvVEd3NlFFeXV0OGdrZ1NlbVVQUC1BWFd6NGdGWlpHU3kzNkE?oc=5",
+    "source": "Mena FN",
+    "language": "en",
+    "published": "2026-12-29T07:50:52+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-29",
+    "title_es": "Creación de IA preparada para la empresa: cómo Apptunix aborda la seguridad de los datos, la escalabilidad y la gobernanza de la IA en los EAU",
+    "summary_es": "Creación de IA preparada para la empresa: cómo Apptunix aborda la seguridad de los datos, la escalabilidad y la gobernanza de la IA en los Emiratos Árabes Unidos Mena FN"
+  },
+  {
+    "id": "93ce2da499f7",
+    "title": "OpenAI, Anthropic ex-staff allege AI safety failures in sworn statements",
+    "summary": "OpenAI, Anthropic ex-staff allege AI safety failures in sworn statements digitimes",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXUGh2cUJyaHduenBVMFJ2QXNIaTFFUHZ2U05jR2pwMms5VmRVa0FLX2hJOFJ6eUFjNUFaMmozMXB5aldQMTFQZ0dOdFRsN2twWFowS2ZxRklEN2RQSUNyNDRlMVRnLXVBWmZmbldtVlpXLUZoc2c?oc=5",
+    "source": "digitimes",
+    "language": "en",
+    "published": "2026-12-29T07:50:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-29",
+    "title_es": "OpenAI y ex empleados de Anthropic alegan fallas de seguridad de la IA en declaraciones juradas",
+    "summary_es": "OpenAI y ex empleados de Anthropic alegan fallas de seguridad de la IA en declaraciones juradas digitales"
+  },
+  {
+    "id": "c6201ad611ba",
+    "title": "Former OpenAI, Anthropic researchers allege AI safety lapses in race to launch products",
+    "summary": "Former OpenAI, Anthropic researchers allege AI safety lapses in race to launch products ET Enterprise AI",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdzNlOGF0Mm5QZHM2dVJFUktDUzM4S0NrOUQzanNHVE1DVWVudDdHc1JHNi1YUzRkSDczUjB4OHNya0c1WTR3dTZVa0QyN051bWtyOTFDMnd4ZTNPRTRLS1ZMWWRUZDlZbzVPQU12MkZXclM4UW5QSTVQcWxKd1BkT01LQlNZNkZBWFRIZXlpSDY1UVR3by1IZDhkcWRBNGo1UUZURDJDZTB2MjYyZ253N2U3VzVUVzVHSklabU9sVG15QmhVVkRoTGQzb183QnBScWxlbklRdlZDMUx5U0ZxZUJyc3dmd19FRU1xNDNDQURiQdIB9wFBVV95cUxORVJ3bF9Ib3phMEI2b0xSWXBTT0FoR2ZaWXVOZWxxQVRuT3BiWjMtMWM1RF9VUnk0TzdXcUFqX2JIMkdQYTJKQzl1Y01INGVRalRRWE54TEVyb2tuMU1CRnkxY3drSk5KbDhtNzNIdDFlbUo0QmJFZzlaYkkzS0d3a1pIdEVPRFAtbTRyWFJNSGJJY20yeFlGek4zd2MtUjV4RWdvMkhMX1dqN0dqQUNzZlRVMkZ5ZWJkZVBpbkVjQ3NiZ1RhMmsyQ1VLZ3h6ejVNZTh2RGdvVFlYZjFUQmkzU3lOSjdzV3BQc0dHQjF0bDdoakF3MUNv?oc=5",
+    "source": "ET Enterprise AI",
+    "language": "en",
+    "published": "2026-12-29T06:35:01+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-29",
+    "title_es": "Ex investigadores de OpenAI y Anthropic alegan fallos de seguridad de la IA en la carrera por lanzar productos",
+    "summary_es": "Ex investigadores de OpenAI y Anthropic alegan fallos de seguridad de la IA en la carrera por lanzar productos ET Enterprise AI"
+  },
+  {
+    "id": "d5286309d946",
+    "title": "Do you need a standalone AI governance tool, or can your GRC platform handle it?",
+    "summary": "Do you need a standalone AI governance tool, or can your GRC platform handle it? HackerNoon",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb0wyY2s4cVFrRU5fWTVwQ0FHWHJUNEV6YlZuMVNoWi0tU1J3M3VBV3ZCNjJaT1hEM3M1TWVXU2liR1RDTTR4RlFjc0dkam5qcXE3RmQxYnJfOGE4TjhWMU1QWTM2R2xpWFhPTWZDWjNXTUtSSjBBa05rYU0yeDlDbjJid3dnYzNHc1BWY2d1djR6VG45QzJzQ0Z4amV4d2diWERz?oc=5",
+    "source": "HackerNoon",
+    "language": "en",
+    "published": "2026-12-29T05:45:17+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-29",
+    "title_es": "¿Necesita una herramienta de gobernanza de IA independiente o su plataforma GRC puede manejarla?",
+    "summary_es": "¿Necesita una herramienta de gobernanza de IA independiente o su plataforma GRC puede manejarla? HackerMediodía"
+  },
+  {
+    "id": "04b8dd7cc6cd",
+    "title": "Post attributes open-weight AI ban call to Geoffrey Hinton",
+    "summary": "Post attributes open-weight AI ban call to Geoffrey Hinton Digg",
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5OeEdTZExEd2VlZGh5ajZSOEJnZEI5NlBqTlNNQlFWTGxZZ2t2UGl6R2VoaUREZDNNdVpwWEl5UGgzQQ?oc=5",
+    "source": "Digg",
+    "language": "en",
+    "published": "2026-12-29T05:21:48+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Geoffrey Hinton",
+      "Hinton & Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-29",
+    "title_es": "La publicación atribuye la prohibición de la IA de peso abierto a Geoffrey Hinton",
+    "summary_es": "La publicación atribuye la prohibición de la IA de peso abierto a Geoffrey Hinton Digg"
+  },
+  {
+    "id": "ee7d4a39ce8a",
+    "title": "Microsoft Tests Fool’s Gold Defense Against Open-Weight AI Safety Bypasses",
+    "summary": "Microsoft Tests Fool’s Gold Defense Against Open-Weight AI Safety Bypasses Windows Forum",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUmtDOXYzUlFUZVNBWHFkWkxFbFJwaXd5cjZwRk9ZZnB6ODBKaG1vTDFoeVVIaExTSV9LWkpuRHgwRnJiZzlZaWVFOXl2WnJxQlJkZnZleGRyWnJzcUdGdjJoUGRCS1AtQUFFUTVnY1Bfb3YzV05yRk9rMFZOQlVHc09tTWhXYmwzNnNJVjJuc0lqZ1E1X0pack9KVVNPQXN1bURYNFY4MkR5NGZGY2pnZA?oc=5",
+    "source": "Windows Forum",
+    "language": "en",
+    "published": "2026-12-29T04:32:20+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-29",
+    "title_es": "Microsoft prueba la defensa Fool's Gold contra las evasiones de seguridad de la IA de peso abierto",
+    "summary_es": "Microsoft prueba la defensa de oro de los tontos contra la IA de peso abierto La seguridad pasa por alto el foro de Windows"
+  },
+  {
+    "id": "08151c85bf68",
+    "title": "Geoffrey Hinton: La industria de la IA enfrenta una crisis equivalente a Chernobyl en 2027",
+    "summary": "Geoffrey Hinton: La industria de la IA enfrenta una crisis equivalente a Chernobyl en 2027 IDNFinancials",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSUFnVXpxR2JlaW9XM25OZXBIOWZvbUZET3BoaFlGS3p2dkR0SktJWVBEQ2RaTGVKbWoxdjBPbV9mb0dDUmtaVnBqWDFBdHpTc3E0WTZvV1JhMjdCSWM3UWlUTUo0UHFtQ2NXdFFDdEZISWQ5UE1GTlZOREFVRDRVN0QxQjg0N2RHRG1KYkZZOGNmMENhOVdtQzllNTdPNWRFUmpIcF83MU5ZdlhnRUEtaXFEaklteV9ZYVN5OElrRjE4R0RHMy11eTRXQUcyQQ?oc=5",
+    "source": "IDNFinancials",
+    "language": "es",
+    "published": "2026-12-29T02:40:00+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (Español)",
+    "thinkers": [
+      "Geoffrey Hinton",
+      "Hinton & Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-29",
+    "title_es": "Geoffrey Hinton: La industria de la IA enfrenta una crisis equivalente a Chernobyl en 2027",
+    "summary_es": "Geoffrey Hinton: La industria de la IA enfrenta una crisis equivalente a Chernobyl en 2027 IDNFinancials"
+  },
+  {
+    "id": "ce5ccf870b93",
+    "title": "Geoffrey Hinton advierte que la IA podría tener su propio Chernóbil en 2027",
+    "summary": "Geoffrey Hinton advierte que la IA podría tener su propio Chernóbil en 2027 https://fomoera.com/",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxWWVSbEd6a05rV1AtUVZsNmhQLXdZWmladnVrQmJ5MFN4dGlYam9XbzA4aFh0NmVGSjZqVC1PV0tlY1B6alZxY20yT3NYa00tWEtrREtMTkJoT25tdEUyenA4TUw?oc=5",
+    "source": "https://fomoera.com/",
+    "language": "es",
+    "published": "2026-12-29T02:00:00+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (Español)",
+    "thinkers": [
+      "Geoffrey Hinton",
+      "Hinton & Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-29",
+    "title_es": "Geoffrey Hinton advierte que la IA podría tener su propio Chernóbil en 2027",
+    "summary_es": "Geoffrey Hinton advierte que la IA podría tener su propio Chernóbil en 2027 https://fomoera.com/"
+  },
+  {
+    "id": "2133655f9693",
+    "title": "JB Pritzker Signs 'Strongest' AI Safety Legislation in US, Targets Big Tech With Independent Audits — Here’s What OpenAI, Google and Anthropic Could Face",
+    "summary": "JB Pritzker Signs 'Strongest' AI Safety Legislation in US, Targets Big Tech With Independent Audits — Here’s What OpenAI, Google and Anthropic Could Face Yahoo",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOHVNUEMtMlhfOHphUkxnQ1FtZ3FydXRSU3RJXzlqdFFpZFoxazRiTDNqb08xMm5rbzc5UlZDUHprenJtOFVSTmV5M25BTEJXRUFSS25MVWh3UHlOaVUtWXR2dUZGV3F3ZENaY1hpUXVpU3FlMkhwbngzakltMDhGQzZycktIckVfZzN1YzJ1Ukl2NXZm?oc=5",
+    "source": "Yahoo",
+    "language": "en",
+    "published": "2026-12-29T01:30:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-29",
+    "title_es": "JB Pritzker firma la legislación de seguridad de IA \"más sólida\" en EE. UU. y apunta a las grandes tecnologías con auditorías independientes: esto es lo que OpenAI, Google y Anthropic podrían enfrentar",
+    "summary_es": "JB Pritzker firma la legislación de seguridad de IA \"más estricta\" en EE. UU. y apunta a las grandes empresas tecnológicas con auditorías independientes: esto es lo que OpenAI, Google y Anthropic podrían enfrentar Yahoo"
+  },
+  {
     "id": "83b5cf5ca602",
     "title": "Former OpenAI, Anthropic Researchers Testify in Court That AI Safety Reviews Were Cut Short",
     "summary": "Former OpenAI, Anthropic Researchers Testify in Court That AI Safety Reviews Were Cut Short BigGo Finance",
@@ -152,6 +432,26 @@
     "summary_es": "Documentos judiciales revelan denuncias de revisiones apresuradas de seguridad de la IA en OpenAI Últimas noticias de Azerbaiyán"
   },
   {
+    "id": "33cdf0e5d66d",
+    "title": "Meta chief AI scientist Yann LeCun leaving for startup",
+    "summary": "Meta chief AI scientist Yann LeCun leaving for startup New Age BD",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zMEQxTTNYclRqazhYUHZzTjdIakdrVXVYVVJpWjExNDBPa2JhQUpuT09QcFBoUjB2WHBubFp4QVEtNXo4N3dGZUxTalZzNTBQOEZxbTJPRERlTEhWY2VaVGI2eVhCSEs4VVhRWmR4RQ?oc=5",
+    "source": "New Age BD",
+    "language": "en",
+    "published": "2026-12-28T18:28:58+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-29",
+    "title_es": "El científico jefe de IA de Meta, Yann LeCun, se marcha para iniciar una startup",
+    "summary_es": "El científico jefe de IA de Meta, Yann LeCun, se marcha a la startup New Age BD"
+  },
+  {
     "id": "af867e3cfa1b",
     "title": "OpenAI, Anthropic face AI safety allegations as 7 researchers flag concerns over model releases and safeguards | Hindustan Times",
     "summary": "OpenAI, Anthropic face AI safety allegations as 7 researchers flag concerns over model releases and safeguards | Hindustan Times Hindustan Times",
@@ -186,6 +486,24 @@
     "date_added": "2026-12-29",
     "title_es": "OpenAI y Anthropic enfrentan acusaciones de seguridad de IA en documentos judiciales de EE. UU.",
     "summary_es": "OpenAI y Anthropic enfrentan acusaciones de seguridad de la IA en documentos judiciales de EE. UU. The News International"
+  },
+  {
+    "id": "490fc66c04b1",
+    "title": "EU AI Act Compliance Roadmap: What to Document | Kovrr",
+    "summary": "EU AI Act Compliance Roadmap: What to Document | Kovrr Security Boulevard",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTzhtSkVWZkF4THAwMm1ROVlCUzFvZ1ZqTnBUWkVhd0lSb2ZEcm1aVE9yX2NJOFl1bkRweTBoMGNqZWdXOUFwU0dIQlhJWndveEJldlJxQVduYkdWN1AxTnR1c1A4b3J4aURUUE9TTFhDU2lFclVwQ3dsQTBaT21jQ0hZa01kN2hDWVgwRm11eG5nSjdxSWow?oc=5",
+    "source": "Security Boulevard",
+    "language": "en",
+    "published": "2026-12-28T18:07:43+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-29",
+    "title_es": "Hoja de ruta para el cumplimiento de la Ley de IA de la UE: qué documentar | Kovrr",
+    "summary_es": "Hoja de ruta para el cumplimiento de la Ley de IA de la UE: qué documentar | Bulevar de seguridad Kovrr"
   },
   {
     "id": "eea2c85139a4",
