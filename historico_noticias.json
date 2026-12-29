@@ -1,5 +1,215 @@
 [
   {
+    "id": "83b5cf5ca602",
+    "title": "Former OpenAI, Anthropic Researchers Testify in Court That AI Safety Reviews Were Cut Short",
+    "summary": "Former OpenAI, Anthropic Researchers Testify in Court That AI Safety Reviews Were Cut Short BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UeTR5UzNaSDhDak5RVnk5QTJ3OXpjejdzVWVmQ3JVVDhnWUtmSm5fMTMwaU9VQnU5VUJCQ0pCejBCX1Jwc2YwamRMRDZqNkx3LXFBUXdpMU0zU3ZDTEpjMmdrTXJNODYtR1BwRDZaeXZBX1QtSnc?oc=5",
+    "source": "BigGo Finance",
+    "language": "en",
+    "published": "2026-12-29T00:25:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-29",
+    "title_es": "Ex investigadores de OpenAI y Anthropic testifican ante el tribunal que las revisiones de seguridad de la IA fueron interrumpidas",
+    "summary_es": "Ex investigadores de OpenAI y Anthropic testifican ante el tribunal que las revisiones de seguridad de la IA fueron interrumpidas BigGo Finance"
+  },
+  {
+    "id": "f38999c10b2d",
+    "title": "AI Safety: Are we moving too fast?",
+    "summary": "AI Safety: Are we moving too fast? The Pioneer",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tejZpSDFkdHNaOGs5a0hiRUFVQ1NWb25xWTg1OVZERzNjVkJPekZlMGVPalBFYnZJT2hTNlVWb2NUU1FCeENJQnBUeWVsMVBhR1hOeXZTdDJHS0d3X25iYVg5c3dNR21BdVZIM20yYUdLX3M2TGJV0gGEAUFVX3lxTE9QbE1USktUelRLSmRja3hjLXFOM1F6MHQwWWFLNEF6alJlbTBrNk9FZWNmRGhBRXpxb3BrdEVjSVZpQkdqWmJKUEpzM2dJS0pobllYRHp4YmhvekpoZ2xFQ2FZRzZTVTFGQzFBRnJ6X3VCQTk4eUd6M0xMbm4yOHJpWEs1Sg?oc=5",
+    "source": "The Pioneer",
+    "language": "en",
+    "published": "2026-12-28T23:30:53+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-29",
+    "title_es": "Seguridad de la IA: ¿Estamos avanzando demasiado rápido?",
+    "summary_es": "Seguridad de la IA: ¿Estamos avanzando demasiado rápido? El pionero"
+  },
+  {
+    "id": "a05587ea1b93",
+    "title": "OpenAI, perplexity y los límites de la seguridad de la IA",
+    "summary": "OpenAI, perplexity y los límites de la seguridad de la IA KarloBag.eu",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZENXTEx6dmZpSHhxVnVyeUNFR3BJbDZraG0wazQtMDA5cnhuQ1l5VHRTWDV2SjhwOGhnMkI5VFMyY1pJZmd4WGd0MFNtQXpWXzN6Q0JTZC10aDZpT0VuUjlWcTZJcGxjSTFjTlNjV2dWUHY0Y2QzU3ZzaVVXQTI1RXRNVjNSZDEtTllMam5YZXFXVUc3TzNTSEZzMlYzc2hPZjlVRUNXUDlPNEZxTnp2dzZFdHp3Y3NDQ2JZZ2FB?oc=5",
+    "source": "KarloBag.eu",
+    "language": "es",
+    "published": "2026-12-28T22:06:52+00:00",
+    "feed_name": "Seguridad y Riesgo Existencial (Español)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-29",
+    "title_es": "OpenAI, perplexity y los límites de la seguridad de la IA",
+    "summary_es": "OpenAI, perplexity y los límites de la seguridad de la IA KarloBag.eu"
+  },
+  {
+    "id": "c94519780b3b",
+    "title": "Court Filings Expose Internal Clashes Over AI Safety at OpenAI and Anthropic",
+    "summary": "Court Filings Expose Internal Clashes Over AI Safety at OpenAI and Anthropic PYMNTS.com",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVmttVU14VGpLdWtwdmlIcEpDNlJLTmZvTFZyemdEYmtwd0ZnM1RVZEpLSjlqOWQ1UUVXaW93S0VPd3hTMkNUdHhnZVVxazJZN3ZDT0ZBeThSSTBMR2tGMmJ6UXZuS1pDeno3U3M4ZkpTV3BfR0p4cS1YS2xJbko3ZFhJVHZoMTVWaDhPdHVBd2x2dEFuSW82bGh3Nmp5R043b1VXUlR4V19QMW5kTmN0UUFOdmR1aFdFeDdfamtWUVpRdHFQUUozY3RiSG5NT0U?oc=5",
+    "source": "PYMNTS.com",
+    "language": "en",
+    "published": "2026-12-28T21:44:39+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-29",
+    "title_es": "Presentaciones judiciales exponen enfrentamientos internos sobre la seguridad de la IA en OpenAI y Anthropic",
+    "summary_es": "Presentaciones judiciales exponen enfrentamientos internos sobre la seguridad de la IA en OpenAI y Anthropic PYMNTS.com"
+  },
+  {
+    "id": "64bb1dacb86d",
+    "title": "\"As long as there is life, there is hope,\" says Yoshua Bengio at NeurIPS 2026",
+    "summary": "\"As long as there is life, there is hope,\" says Yoshua Bengio at NeurIPS 2026 HackerNoon",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMWRuZDBsbFF0ZWpqRFZjUlpGd1hHeHgxcEZBejk3Ny0wQnV3OXo5V2tpR1VkVTdyWU55ZDM4Y1lnUGJzbXNxdm9uZlZORVlXMzBUdlA0dmxRSVJqN1o0S2w1Y1Z5SHRPNVp6eFJxUVR2VUZ0M0VjLWttVjJzVHVDa3JhUzhJYWFDNVUwMklHMlBNalNFbzZabzVXZlc?oc=5",
+    "source": "HackerNoon",
+    "language": "en",
+    "published": "2026-12-28T20:00:15+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Yoshua Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-29",
+    "title_es": "“Mientras haya vida, hay esperanza”, dice Yoshua Bengio en NeurIPS 2026",
+    "summary_es": "\"Mientras haya vida, hay esperanza\", dice Yoshua Bengio en NeurIPS 2026 HackerNoon"
+  },
+  {
+    "id": "a3a5b0d879db",
+    "title": "Geoffrey Hinton calls for a ban on open-weight AI models",
+    "summary": "Geoffrey Hinton calls for a ban on open-weight AI models MLQ.ai",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXBEcDhZUGcxTEdmZVJNb2RsMm1zQnNYMHdBU0Z1bElDVS11WFN2UmZweVN6clJldGhiYkcxMGlNNi1pOXZtZ2NsSUhQX3lleld0cTFtWldsb2FCb2RmZDFscnBSTnZ4OEdwRklBbzA5NHBScVZmVjg0aGU0cjNYeTNsXy1zb3F5V3JqS2ZUQkpTSUZMTE1jYmdjYXM2Q3luNXl6UkNVT3JTMC1vazBsbHRn?oc=5",
+    "source": "MLQ.ai",
+    "language": "en",
+    "published": "2026-12-28T19:35:51+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Geoffrey Hinton"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-29",
+    "title_es": "Geoffrey Hinton pide la prohibición de los modelos de IA de peso abierto",
+    "summary_es": "Geoffrey Hinton pide la prohibición de los modelos de IA de peso abierto MLQ.ai"
+  },
+  {
+    "id": "7034c264492b",
+    "title": "hilosopher Harari: Feelings still set humans apart from rapidly advancing AI｜Archive｜朝日地球会議2025",
+    "summary": "hilosopher Harari: Feelings still set humans apart from rapidly advancing AI｜Archive｜朝日地球会議2025 朝日新聞",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHFxVjhqVkdnRXQ3bS0yMzJyYW5fclMyQjRiTmJpZzM3b1J0SVhMUGNLbDVZOEpzcWNUdGxwNXp2aEdDSVFyR2poNUVHZlVYQkVVck1KcG9uNzRWRGZxYzMtVG5nOGZQV1dhdXo4cHMwOUFqS2NsVUlfRU9CdUlRZk9UTjV0WjA?oc=5",
+    "source": "朝日新聞",
+    "language": "en",
+    "published": "2026-12-28T19:30:17+00:00",
+    "feed_name": "Yuval Noah Harari (English)",
+    "thinkers": [
+      "Yuval Noah Harari"
+    ],
+    "categories": [
+      "sociedad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2026-12-29",
+    "title_es": "Filósofo Harari: Los sentimientos aún distinguen a los humanos del rápido avance de la IA｜Archivo｜Asahi Earth Conference 2025",
+    "summary_es": "Filósofo Harari: Los sentimientos aún diferencian a los humanos del rápido avance de la IA｜Archivo｜Asahi Earth Conference 2025 Asahi Shimbun"
+  },
+  {
+    "id": "0bfc4f254326",
+    "title": "Court filings reveal claims of rushed AI safety reviews at OpenAI",
+    "summary": "Court filings reveal claims of rushed AI safety reviews at OpenAI Latest news from Azerbaijan",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQk5TZU1RbGxGZDVwUG85YW9UdU5BNzJqNVNSU1NmckdiUGs3cFRkbG5tbW9sdTFlSlh3LUw4Y2gyZndmNFhfdGIxNTNoZFN3am9JdUJveGNZQ3ZvNDk4Yy1wR0Rsb25YbVpONWQ5WG1kZEs5LS13TEhraHF2b3ROWGl0RHFNZV9sdk1ZSThJNA?oc=5",
+    "source": "Latest news from Azerbaijan",
+    "language": "en",
+    "published": "2026-12-28T19:10:38+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-29",
+    "title_es": "Documentos judiciales revelan afirmaciones de revisiones apresuradas de seguridad de la IA en OpenAI",
+    "summary_es": "Documentos judiciales revelan denuncias de revisiones apresuradas de seguridad de la IA en OpenAI Últimas noticias de Azerbaiyán"
+  },
+  {
+    "id": "af867e3cfa1b",
+    "title": "OpenAI, Anthropic face AI safety allegations as 7 researchers flag concerns over model releases and safeguards | Hindustan Times",
+    "summary": "OpenAI, Anthropic face AI safety allegations as 7 researchers flag concerns over model releases and safeguards | Hindustan Times Hindustan Times",
+    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObUlDZ0h5ZW0yb3BaNTRRMkVJU0tTU0twNjVrdEsweVBSQlpsNnJaU2JtR3V4d082UG96SzZPNE82YkYxY29Ed01DZFAzQ2tGVGtUQndnbFVBTVJHZlVvaE8zcndEakxyTXpJWmZRNjh6d0RiajVnTExIMF91SVNnYURDbzB3eDRSTUFvTUR0bDY5YnZQVnlYT1o2MnFMVXNlR2V6ME94NVYxRUZyS2xUQVhhc000MEJZWEVjeXJkTGpXZ2dleTlVbE55V0Ezb01tNnMyOHBtU0JzU1Q1M0U0aVlXTURUMEJwRzVBSFQzbm1qc01xOXRaNVk5eE13ZFhfU3FHQlVqQlFlTlBz0gGSAkFVX3lxTE1nT3B1bjFYazNxLTlSb3h4SzhvUnJnVzhMd0k3dDlRWVBFdzlsbEdELWxEZ0lrcEI0NWIxdDhnNkU1M1c0Y3JWeWNpYnBid1RqS0VlN0E0aTBFQ3JQUXRzelFlQnRhUkZJbVloS3lMOFhUOFc5NFplSFJlWnpBUGFkWXBJWUhJWnF0Q1ZJeTBIQjZSUmU3bFlqZENneGVUek5hM0pTVjVPMjRhZzdBTU9oZW9YUXB3N3U1YmxZNXJFd0pqb0xaZVo0dExnZFVoTE9DOU5HajVkWTlKZnhrZ0lPMlZlV0pzcHpyMjB6UXFTSEtSbFFQZWZqM1BzUThZYWJmV2FYUFV1Ykdra1NHX2dxU2c?oc=5",
+    "source": "Hindustan Times",
+    "language": "en",
+    "published": "2026-12-28T18:13:01+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-29",
+    "title_es": "OpenAI y Anthropic enfrentan acusaciones de seguridad de la IA mientras siete investigadores señalan preocupaciones sobre los lanzamientos de modelos y las salvaguardias | Tiempos del Indostán",
+    "summary_es": "OpenAI y Anthropic enfrentan acusaciones de seguridad de la IA mientras siete investigadores señalan preocupaciones sobre los lanzamientos de modelos y las salvaguardias | Tiempos del Indostán Tiempos del Indostán"
+  },
+  {
+    "id": "29d12827bf19",
+    "title": "OpenAI, Anthropic face AI safety allegations in US court filings",
+    "summary": "OpenAI, Anthropic face AI safety allegations in US court filings The News International",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd0pPZkNmS2FLN1YtS3Q5QnlXZEVJb3d4b2ZZVkdtaDZkTjVBbnVXdXRRSDV1N2s2U1EtazBybm1nNGx5MG9pN3dTZXcxYllGYmVmVDZzN29peEtxZmxYSzZFUjNTeU04d2x6VXhBREo0THJKVEw2czZ2MFVwN05YNXpweFZuaktBZTd0VGt1NVI3S2ZoSFI3Mm1rVmZhTlQxQl9rQnprVHPSAaQBQVVfeXFMT0E5X1dnLTJzcDI2THNpSW9DR2JENC1MYXFSNnhIaGFadDFxaGpqZndDdzRvMm11Z0tVMWpOYUdyWjRNNUF2aHY5RGZaVUlISkx4U0xzYzhfX1ZsaXlSYUNiQzFCQW5VdzRKcWZPMWpJV3FxQXExdmFfckY2M1FlTG02d3JJTnVMdlpsYUswUzZDMUU5NkVkTzVldFZrVmJLMy1ya3Y?oc=5",
+    "source": "The News International",
+    "language": "en",
+    "published": "2026-12-28T18:13:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2026-12-29",
+    "title_es": "OpenAI y Anthropic enfrentan acusaciones de seguridad de IA en documentos judiciales de EE. UU.",
+    "summary_es": "OpenAI y Anthropic enfrentan acusaciones de seguridad de la IA en documentos judiciales de EE. UU. The News International"
+  },
+  {
+    "id": "eea2c85139a4",
+    "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances",
+    "summary": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances ABC10",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRjBkLWE4eXlMbG1wUGp2bmdldWxlazBpblFXRVo5RUYxN01BUG1XRXZrNzVjcm5oVTk3TWRrX1BCTUIxOTlwVTdTYVRtS1k3Q2dTVi00U0hhaUhlT05DaTlMMEpHMjl2N0hKbHJBYW1lRmh6ZDRmaTNNUV9Jd3pGeTcyYU10SU5HUnlSQmNRMUwzcHViS19oWnlLZHFieGl4eXFRSDVZdjZ4T2xiUzViOFNBWkZ5YUt3VjUzZngwYkdvU3R4cVYzRnNRRHpYa2Zn?oc=5",
+    "source": "ABC10",
+    "language": "en",
+    "published": "2026-12-27T19:45:00+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Hinton & Bengio",
+      "Geoffrey Hinton"
+    ],
+    "categories": [
+      "seguridad",
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2026-12-29",
+    "title_es": "El 'padrino de la IA' Geoffrey Hinton advierte sobre los riesgos de la IA e insta a la regulación a medida que avanza la tecnología",
+    "summary_es": "El 'padrino de la IA' Geoffrey Hinton advierte sobre los riesgos de la IA e insta a la regulación a medida que avanza la tecnología ABC10"
+  },
+  {
     "id": "82fa76c4e836",
     "title": "Watch Geoffrey Hinton warns of potential AI takeover by 2027 - Big Money in the Morning",
     "summary": "Watch Geoffrey Hinton warns of potential AI takeover by 2027 - Big Money in the Morning FOX One",
