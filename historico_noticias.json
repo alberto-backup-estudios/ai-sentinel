@@ -1,5 +1,99 @@
 [
   {
+    "id": "1c414bf2be51",
+    "title": "El futuro de la IA en 2027: robots, empleos automatizados y riesgos para la humanidad",
+    "summary": "El futuro de la IA en 2027: robots, empleos automatizados y riesgos para la humanidad Ovaciones",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNb3RKYTBJTHlQZUZCQXcteTFfQkx6ZXNXVnppeWVQZlF0Q2NZOEhkMWhKQXdtbFVLUS1uQXhBQ0xuS2NfbXpudmVDdlpYNWJPWTdQcUNVVEw2ZjN4QnRiVVNFTkVDNWtCSWFhZHcxYzFLWUtZcjE3cm9CeG5hRzNVd0J1bkJBYUszQW43TWJ6eWo1eTY4MnN1SkhwMDVwc3lUaHBVRWlSMngwbldaMW5pY2dpcUc4Tnl5SVFYOG9jNkthc0JxWW14Q0hmNHItUUF2eGlTY1hMc1otYUVPT1dXaFlTb2JGdHE5eTRhc0tMYTRKUQ?oc=5",
+    "source": "Ovaciones",
+    "language": "es",
+    "published": "2027-01-01T22:11:00+00:00",
+    "feed_name": "Mustafa Suleyman (Español)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2027-01-01",
+    "title_es": "El futuro de la IA en 2027: robots, empleos automatizados y riesgos para la humanidad",
+    "summary_es": "El futuro de la IA en 2027: robots, empleos automatizados y riesgos para la humanidad Ovaciones"
+  },
+  {
+    "id": "1f9db7d670d6",
+    "title": "EU AI Act 2027 Deadline: What Firms Must Do by December 2",
+    "summary": "EU AI Act 2027 Deadline: What Firms Must Do by December 2 FourWeekMBA",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QY0R0U1hUaTNMRkZFZjdrMkgzZlliRnlYaXZqcENPbm1nRjE2c1k0ZjlCYVRmZ3JPYmluUDdfWThsWjU4LTFLTnkxcVpBX1JXczZ6cHFFaExaOENBWE5JWTFkQ3V0VDFqQTR4OUZnallVTGVoeHN4d0RKaEFrUQ?oc=5",
+    "source": "FourWeekMBA",
+    "language": "en",
+    "published": "2027-01-01T21:46:22+00:00",
+    "feed_name": "AI Governance & Policy (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2027-01-01",
+    "title_es": "Fecha límite de 2027 de la Ley de IA de la UE: qué deben hacer las empresas antes del 2 de diciembre",
+    "summary_es": "Fecha límite de 2027 de la Ley de IA de la UE: qué deben hacer las empresas antes del 2 de diciembre FourWeekMBA"
+  },
+  {
+    "id": "e572263b6d68",
+    "title": "New York opens online reporting for suspected AI safety incidents",
+    "summary": "New York opens online reporting for suspected AI safety incidents nny360.com",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbEVhTlpVYl9faHRheDZRblVKZk9zcVNHZkZJQWl1ZkFfamtMUkVpcDUzRU9Sb3dEWl9YWjA2RXlBdGNaajNfbGszUDZOLUtuWXVwZ1dBb25WNXVZb3ZQdGFIRWU4SnFyY1Y5YUQ4ZXIwUF9JOHI1Y1Q5RmlmdUVaZmtxX2RVQlRTaGRoR3NwdjcxeGVSMGZzTkROaHd4eFRZQ0FuS3dfQS1tVTJfcUE5UlBDdjVqa3BwV0l2WjBpZ1JWNGlYY1NPTXdZOVhaOTNpWlpCMWQtcWxXckxhMFY3emhJZlg?oc=5",
+    "source": "nny360.com",
+    "language": "en",
+    "published": "2027-01-01T18:30:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2027-01-01",
+    "title_es": "Nueva York abre informes en línea sobre presuntos incidentes de seguridad de IA",
+    "summary_es": "Nueva York abre informes en línea sobre presuntos incidentes de seguridad de IA nny360.com"
+  },
+  {
+    "id": "522fd7c61997",
+    "title": "OpenAI, Google And Meta Are Now On A 72-Hour Clock. New York's AI Safety Law Has Just Taken Effect.",
+    "summary": "OpenAI, Google And Meta Are Now On A 72-Hour Clock. New York's AI Safety Law Has Just Taken Effect. International Business Times",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BR0ZxVnVzQlhpY3k0TW9IcEVPZnc5aUJMUzFmeTN1cUFtMEZxaXM0WktoLTdTYnowNDdYbFFna09CQ0k2SzZsdERad1VKSEdaMzMySlVCZTd1bzRleFNabG9vOWNwT0hMaTY2WXNXZDFhNTU1cmtrSVFB?oc=5",
+    "source": "International Business Times",
+    "language": "en",
+    "published": "2027-01-01T16:46:47+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "opensource",
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2027-01-01",
+    "title_es": "OpenAI, Google y Meta ahora tienen un horario de 72 horas. La ley de seguridad de la IA de Nueva York acaba de entrar en vigor.",
+    "summary_es": "OpenAI, Google y Meta ahora tienen un horario de 72 horas. La ley de seguridad de la IA de Nueva York acaba de entrar en vigor. Tiempos de negocios internacionales"
+  },
+  {
+    "id": "3cde1cd2bcae",
+    "title": "Governor Hochul Holds AI Developers Accountable As New York’s Nation-Leading Raise Act Now In Effect",
+    "summary": "Governor Hochul Holds AI Developers Accountable As New York’s Nation-Leading Raise Act Now In Effect DFS.NY.gov",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zdWFYZVQ5YXlhT0xlMWstS3pLNUJDQXE3d29PekxodTBaVUVWajhZamJPazBDQzJteS1TTHZJN0N2MEFBWFdOLVh1aXotMzRkR3gtc0dpSExoWDlSUG1iT0JxNHllOENqYkdZOUdUQ2hPSk04bEtHRVU4cXc1dw?oc=5",
+    "source": "DFS.NY.gov",
+    "language": "en",
+    "published": "2027-01-01T15:40:55+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2027-01-01",
+    "title_es": "El gobernador Hochul responsabiliza a los desarrolladores de inteligencia artificial mientras la ley de aumentos de salarios líder en el país de Nueva York ya está en vigor",
+    "summary_es": "La gobernadora Hochul responsabiliza a los desarrolladores de IA mientras la ley de aumentos de salarios líder en el país de Nueva York ya está en vigor DFS.NY.gov"
+  },
+  {
     "id": "de6e271cce00",
     "title": "OpenAI, Anthropic, and SpaceX face 72-hour AI safety reporting deadline under New York law",
     "summary": "OpenAI, Anthropic, and SpaceX face 72-hour AI safety reporting deadline under New York law Cryptonews.net",
@@ -54,6 +148,24 @@
     "date_added": "2027-01-01",
     "title_es": "Sanciones por aplastamiento, libros infantiles gratuitos y seguridad de la IA: las nuevas leyes de Oregón entran en vigor hoy",
     "summary_es": "Sanciones por aplastamiento, libros infantiles gratuitos y seguridad con IA: las nuevas leyes de Oregón entran en vigor hoy Oregon Capital Chronicle"
+  },
+  {
+    "id": "39be96f39fbb",
+    "title": "A Chinese New Year - did Beijing’s audacious NYE proposal just set 2027 on a more promising AI safety track?",
+    "summary": "A Chinese New Year - did Beijing’s audacious NYE proposal just set 2027 on a more promising AI safety track? Diginomica",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUFFYc3A4b1dGd2NxallmNWNncmZBbFQyTTAyMFlyZ29LalN2MXFtNmxvcG5OcHUxeGlrYUhUTDc0M2ZyM21zZ09WbGFuZWphX1ZvX2hEaENyQWt2U1Y1N0JfSWEwdm9VN2xKZ21ubnJyRmNKc0VrcVp5SDY1Z0NlLXI5SlNjMFlYd3h2eWdEMmhtYVY1REdYUUViTTFDUTRZeE9rS1gyaENfWEM2WHFGdTlzclRXX2owa01lcQ?oc=5",
+    "source": "Diginomica",
+    "language": "en",
+    "published": "2027-01-01T13:43:18+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2027-01-01",
+    "title_es": "Un Año Nuevo chino: ¿la audaz propuesta de Año Nuevo de Beijing acaba de colocar el año 2027 en una vía de seguridad de la IA más prometedora?",
+    "summary_es": "Un Año Nuevo chino: ¿la audaz propuesta de Año Nuevo de Beijing acaba de colocar el año 2027 en una vía de seguridad de la IA más prometedora? Diginomica"
   },
   {
     "id": "6f7bc3014a69",
@@ -113,6 +225,25 @@
     "summary_es": "Las predicciones para el 2027 de Mustafa Suleyman, ejecutivo de Microsoft: “Llegará una inteligencia artificial alienígena” TN"
   },
   {
+    "id": "714cc34969dc",
+    "title": "New York’s AI safety law: Why developers must report critical incidents within 72 hours",
+    "summary": "New York’s AI safety law: Why developers must report critical incidents within 72 hours The News International",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNmI0alVCWDBUMDdGTUg0UEE2Y2R3TGg0M0MtTE9sZnZBRHRBNXZHVXNsdnpKQmxmMm56cGJEUENWWHFNU1Q1Um15NUJxZlNMV0ZtV2RuY29GU3g1bk1LZ29KTHVlWmZlVGNwR01Db3plXzdmTUpyejJkMGY0YzVtWmtkbU1nUXR4dDcyN2xKS1daSlc3Q2Z5VzJWRkQwQ0tOSzJQQ3BuZTRaV0l5ZmJpVEdFYnhaREZKZFFkeDdzWGQ1enpwekHSAcIBQVVfeXFMTy1nX3FhMWNmZDNkLVRISlplUExZdUZUcVZXMlhUX3ExY3FWZVlCamg5ai1TeVEtQ1FvWUhsTHFERndudXdneGppWUtxQzJJV1U0dVNZa283Vk5WdTlrS25yOXQxblVCNGdKWmpRa3ZCSkN0VmFzRjVmbHc1TGZPRThLbW9qc0R6dk1zRlFhMVpVcGFTS216SFdoSW9WZmM2MDhmRVBTZnZ4TUNjSl9STEtUdFdxLW9qQTl4V291c1lXUWc?oc=5",
+    "source": "The News International",
+    "language": "en",
+    "published": "2027-01-01T12:21:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2027-01-01",
+    "title_es": "Ley de seguridad de IA de Nueva York: por qué los desarrolladores deben informar incidentes críticos dentro de las 72 horas",
+    "summary_es": "Ley de seguridad de IA de Nueva York: por qué los desarrolladores deben informar incidentes críticos dentro de las 72 horas The News International"
+  },
+  {
     "id": "760e3c5ee5ff",
     "title": "AI safety law takes effect in New York (ANT)",
     "summary": "AI safety law takes effect in New York (ANT) Seeking Alpha",
@@ -168,6 +299,25 @@
     "date_added": "2027-01-01",
     "title_es": "La nueva ley de seguridad de IA de Nueva York exige que los desarrolladores informen de incidentes críticos en un plazo de 72 horas",
     "summary_es": "La nueva ley de seguridad de IA de Nueva York exige que los desarrolladores informen sobre incidentes críticos en un plazo de 72 horas The Straits Times"
+  },
+  {
+    "id": "122136d75379",
+    "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours By Reuters",
+    "summary": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours By Reuters Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRXNEODdKaGh0VHBUOEtGb0hQc0dLZmtJR2tBVzNzTUVsODdrQWkzbXJGMzBfMndKOFBvb0pQNGdNZE5pT1k1RjRRckZwNVZyeF9ubFVKazczaXJtQnZfWFl1YUZIbi1VZlBEZzd6UWZpY2l0RG5xa1B1ei1rSW5CeDY4b3Jyc2Z5WElJUkFmY2R2TlJEM2dQZy1BQUhNcWNyMW0ybU9Qell2eUxjV1lDU0JSS1RSbmY4N00xbGQzOTBJOXJHbHdrTEVjbWpTNnc3T3kwZlR3RlpMaGJxU1k5YXRObzQzWC1WRmtzZkhMTVE?oc=5",
+    "source": "Investing.com",
+    "language": "en",
+    "published": "2027-01-01T11:15:05+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2027-01-01",
+    "title_es": "Entra en vigor la ley de seguridad de IA de Nueva York, que exige a los desarrolladores informar incidentes críticos en un plazo de 72 horas Por Reuters",
+    "summary_es": "Entra en vigor la ley de seguridad de la IA de Nueva York, que exige a los desarrolladores informar sobre incidentes críticos en un plazo de 72 horas Por Reuters Investing.com"
   },
   {
     "id": "18267762101c",
