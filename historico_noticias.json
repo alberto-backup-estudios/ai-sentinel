@@ -1,5 +1,159 @@
 [
   {
+    "id": "a5727f952f51",
+    "title": "New York's new AI safety law is now in force, with fines of up to $3 million for repeat violations",
+    "summary": "New York's new AI safety law is now in force, with fines of up to $3 million for repeat violations Latin Times",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GbGpJZ29YbW1DTUxCY2FYanN5Y19zamUtUHdWU1B5X1BhRHl6SFRHSjM1STBMcHBYSnBFR18zbXpOaXZqamJDSHp6eTJVUGkzS1pKUVFzdmM4THdNNnZ6d1dZTlVld1lYQ0ZndFB3eE56b3N4YTM4SmRlaVNWNnM?oc=5",
+    "source": "Latin Times",
+    "language": "en",
+    "published": "2027-01-02T03:24:25+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "gobernanza",
+      "seguridad"
+    ],
+    "slot": "gobernanza",
+    "date_added": "2027-01-02",
+    "title_es": "La nueva ley de seguridad de la IA de Nueva York ya está en vigor, con multas de hasta 3 millones de dólares por violaciones repetidas",
+    "summary_es": "La nueva ley de seguridad de la IA de Nueva York ya está en vigor, con multas de hasta 3 millones de dólares por violaciones repetidas Latin Times"
+  },
+  {
+    "id": "17163d962535",
+    "title": "China vincula la seguridad de la IA con contramedidas ante restricciones extranjeras",
+    "summary": "China vincula la seguridad de la IA con contramedidas ante restricciones extranjeras remio",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQkZndXFxU0xkY0l4VW1QUEcxZGFFMFZVaGNueE5CSGRpbWtMU3EycnM4OUllbkpXenppVW9STlJIUnZkSVdCTDNXRE5oYzg4eDYya2NXY0UwVjUzaGExMTVuUFZnYlNXNnlRWjlLb2k2c2sxVFozenAyZEFUa2MyMmlqQ1RmQVU?oc=5",
+    "source": "remio",
+    "language": "es",
+    "published": "2027-01-02T02:50:38+00:00",
+    "feed_name": "Seguridad y Riesgo Existencial (Español)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2027-01-02",
+    "title_es": "China vincula la seguridad de la IA con contramedidas ante restricciones extranjeras",
+    "summary_es": "China vincula la seguridad de la IA con contramedidas ante restricciones extranjeras remio"
+  },
+  {
+    "id": "a62c31e58c4f",
+    "title": "Gov.-elect Becerra faces pressure to prioritize AI safety as he prepares to take office",
+    "summary": "Gov.-elect Becerra faces pressure to prioritize AI safety as he prepares to take office CBS News",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS2wxV0ZWRjRYZU1KS0s3ZWxZeGJSQTBCR3lzbzBTRzA2LTNVd2ktMG9EZ29rQlh6R3liT3BMck41cEg1TW5zUVBwN1hyMWp3bkVNdDFBcmZQTlM3T1NIcDl5MF9sdDN4U0hjdmxnQVV2dTBQczNoQmNqeU5DcDhSeHc4UQ?oc=5",
+    "source": "CBS News",
+    "language": "en",
+    "published": "2027-01-02T02:45:34+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2027-01-02",
+    "title_es": "El gobernador electo Becerra enfrenta presión para priorizar la seguridad de la IA mientras se prepara para asumir el cargo",
+    "summary_es": "El gobernador electo Becerra enfrenta presión para priorizar la seguridad de la IA mientras se prepara para asumir el cargo CBS News"
+  },
+  {
+    "id": "efef1a75137d",
+    "title": "Musk and LeCun Find Common Ground: Embodied AI Can’t Be Forced Into Large Models",
+    "summary": "Musk and LeCun Find Common Ground: Embodied AI Can’t Be Forced Into Large Models WEEX",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc1JPSUpKazBIXzBPWi00TXFJeGI2RUVVa3lGejF5TVZKQURfUGlfTjAtMnN3YWxjd3BFaDBDOEk5RWFYNUs5bkJ4THRNVzdNZEViR3ExTzQzSVVmLUxGd3RjVFlScW9Va3BDVThnZkVXNHhMd29aZnZVZklWU3JMY3hLeFAzVmFPcG5IcFJ6a01HNGdRaDhFb2NjZEcxN2F0dUpsRTJjbHJuZE1aQmtDMWdXaTlCMFpGamhjZHZOTk5BSW9XanNzVFJ6V2RYV1laN3c?oc=5",
+    "source": "WEEX",
+    "language": "en",
+    "published": "2027-01-02T01:49:53+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2027-01-02",
+    "title_es": "Musk y LeCun encuentran puntos en común: la IA incorporada no se puede forzar en modelos grandes",
+    "summary_es": "Musk y LeCun encuentran puntos en común: la IA incorporada no se puede forzar en modelos grandes WEEX"
+  },
+  {
+    "id": "bae74bf0e57a",
+    "title": "Thinking AI Is a Person Isn’t Just Weird—It’s Risky",
+    "summary": "Thinking AI Is a Person Isn’t Just Weird—It’s Risky WSJ",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYV2llb01QQ1lUaTVlU241b0NES2ZIam9pUkRHbWN3bFNzYjUycmhBTWZFTjZtMXVVZzBQeFprRHRXWXQ3SlNOejdIbzBoUUhUREVSWENXdUxrRkNmZDZJYzcwdE8xTjZLcnl5Szk4QXhtWHd1cmhjVlZR?oc=5",
+    "source": "WSJ",
+    "language": "en",
+    "published": "2027-01-02T01:00:00+00:00",
+    "feed_name": "Mustafa Suleyman (English)",
+    "thinkers": [
+      "Mustafa Suleyman"
+    ],
+    "categories": [
+      "gobernanza"
+    ],
+    "slot": "pensadores",
+    "date_added": "2027-01-02",
+    "title_es": "Pensar que la IA es una persona no sólo es extraño: es arriesgado",
+    "summary_es": "Pensar que la IA es una persona no sólo es extraño: es arriesgado WSJ"
+  },
+  {
+    "id": "696cdcf3af2b",
+    "title": "Uber Co-Founder Travis Kalanick Takes Aim at Anthropic, Warns AI Safety Rules Could Create ‘AI Overlord Class’",
+    "summary": "Uber Co-Founder Travis Kalanick Takes Aim at Anthropic, Warns AI Safety Rules Could Create ‘AI Overlord Class’ Yahoo",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeVduSlBDSksyRW4wZGJlaGtVVDNiMV9OeU4wWWxnWUxJdW1DODFyakZsUi1KU0kwV005SjN2TmFzYTd0dzhpYmc3ell3djRPeTV3RXhPYnhYWl9Nem1GeFV2NjVQclJsTkZ1ZU5FYUphaU55bXUtTmUwUGd0QjlUTlZwbzhHTm1WMXB6R1FqazYzaThiMFE?oc=5",
+    "source": "Yahoo",
+    "language": "en",
+    "published": "2027-01-02T00:30:00+00:00",
+    "feed_name": "AI Safety & Alignment (Global)",
+    "thinkers": [],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "seguridad",
+    "date_added": "2027-01-02",
+    "title_es": "El cofundador de Uber, Travis Kalanick, apunta a lo antrópico y advierte que las reglas de seguridad de la IA podrían crear una \"clase suprema de la IA\"",
+    "summary_es": "El cofundador de Uber, Travis Kalanick, apunta a lo antrópico y advierte que las reglas de seguridad de la IA podrían crear una \"clase suprema de la IA\" Yahoo"
+  },
+  {
+    "id": "63764fb5ad62",
+    "title": "Yoshua Bengio warns AI could game its own oversight",
+    "summary": "Yoshua Bengio warns AI could game its own oversight Digg",
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBlTFFaMFNKdWxSMTJfTmFmRHpiNjdaU3VuQk1QTVJNczRJMVZIeGh2eWEwcXF4dm5YRXhUY3JpR19ZZw?oc=5",
+    "source": "Digg",
+    "language": "en",
+    "published": "2027-01-01T19:39:18+00:00",
+    "feed_name": "Geoffrey Hinton & Yoshua Bengio (English)",
+    "thinkers": [
+      "Yoshua Bengio",
+      "Hinton & Bengio"
+    ],
+    "categories": [
+      "seguridad"
+    ],
+    "slot": "pensadores",
+    "date_added": "2027-01-02",
+    "title_es": "Yoshua Bengio advierte que la IA podría engañar a su propia supervisión",
+    "summary_es": "Yoshua Bengio advierte que la IA podría engañar a su propia supervisión Digg"
+  },
+  {
+    "id": "e9ada801cf04",
+    "title": "Yann LeCun Cites Research Constraints in Meta Exit",
+    "summary": "Yann LeCun Cites Research Constraints in Meta Exit The Defiant",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSmo1X2tDd0lHR21fcFBiWWJIUVBxdDh0Vjg1TmNjT2ZCNzdnay1mUEhiQmFNbDZIeTA1ZTRnRzJMc2xPNGpWSkZCa0NsOWh0U0QwdTNnOU05cnZ2MHZiVG4tNW54U1pPV2VzczVFVVg3VDlrWUhsMlE1Rm9DQThJa3dzYWtheGJydXE0UA?oc=5",
+    "source": "The Defiant",
+    "language": "en",
+    "published": "2027-01-01T15:53:51+00:00",
+    "feed_name": "Yann LeCun (English)",
+    "thinkers": [
+      "Yann LeCun"
+    ],
+    "categories": [
+      "opensource"
+    ],
+    "slot": "pensadores",
+    "date_added": "2027-01-02",
+    "title_es": "Yann LeCun cita limitaciones de investigación en Meta Exit",
+    "summary_es": "Yann LeCun cita limitaciones de investigación en Meta Exit The Defiant"
+  },
+  {
     "id": "1c414bf2be51",
     "title": "El futuro de la IA en 2027: robots, empleos automatizados y riesgos para la humanidad",
     "summary": "El futuro de la IA en 2027: robots, empleos automatizados y riesgos para la humanidad Ovaciones",
